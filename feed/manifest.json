@@ -55,8 +55,8 @@
       "sha256": "1df6822ce30dcaace785bfbe597832b6dc1319521984bca475877d09810ff443"
     }
   ],
-  "generated_at": "2026-11-01T10:00:50Z",
-  "pipeline_commit": "a2ecff1d2ed0e41590e5c29ba36e3b34b8000d82",
+  "generated_at": "2026-12-01T20:21:47Z",
+  "pipeline_commit": "10e25829f339b2f4d2b014c403deda1442111483",
   "schema_version": "1.0.0",
   "source_repository": "https://github.com/gasyoun/IndologyArchiveAtlas"
 }

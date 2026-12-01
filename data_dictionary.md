@@ -78,8 +78,8 @@ Human-facing review fields include `curation_status`, `review_track`, `review_de
 | `data/processed/authors_needing_review.csv` | 890 | Ambiguous author strings retained without identity merging. |
 | `data/processed/case_review_queue.csv` | 250 | English-only review queue for all generated case-study candidates. |
 | `data/processed/case_review_queue_infrastructure.csv` | 16 | Review packet for case-study candidates suggested as infrastructure history. |
-| `data/processed/case_review_queue_philological.csv` | 36 | Review packet for case-study candidates suggested as philological substance. |
-| `data/processed/case_review_queue_unassigned.csv` | 198 | Review packet for case-study candidates without an automatic track suggestion. |
+| `data/processed/case_review_queue_philological.csv` | 37 | Review packet for case-study candidates suggested as philological substance. |
+| `data/processed/case_review_queue_unassigned.csv` | 197 | Review packet for case-study candidates without an automatic track suggestion. |
 | `data/processed/case_score_components.csv` | 250 | Generated atlas output. |
 | `data/processed/case_study_candidates.csv` | 250 | Data-driven thread candidates for close reading and human curation. |
 | `data/processed/count_mismatch_audit.csv` | 11 | Documentation of months where archive index and mbox counts differ. |

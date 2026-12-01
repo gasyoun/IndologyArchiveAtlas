@@ -173,9 +173,9 @@
 
 | packet | rows | exists |
 | --- | --- | --- |
-| case_review_queue_philological.csv | 36 | yes |
+| case_review_queue_philological.csv | 37 | yes |
 | case_review_queue_infrastructure.csv | 16 | yes |
-| case_review_queue_unassigned.csv | 198 | yes |
+| case_review_queue_unassigned.csv | 197 | yes |
 - Review packet rows total: 250/250
 
 - First review shortlist rows: 25
@@ -188,13 +188,13 @@
 
 | suggested_track | rows |
 | --- | --- |
-| (unassigned) | 198 |
-| philological_substance | 36 |
+| (unassigned) | 197 |
+| philological_substance | 37 |
 | infrastructure_history | 16 |
 
 | curation_status | effective_track | case_type | thread_count |
 | --- | --- | --- | --- |
-| candidate |  | general discussion | 187 |
+| candidate |  | general discussion | 186 |
 | candidate |  | announcement | 3 |
 | candidate |  | bibliographic rescue | 3 |
 | candidate |  | debate/controversy | 3 |
@@ -204,7 +204,7 @@
 | candidate | infrastructure_history | general discussion | 6 |
 | candidate | infrastructure_history | bibliographic rescue | 2 |
 | candidate | infrastructure_history | philological debate | 2 |
-| candidate | philological_substance | identification/help request | 14 |
+| candidate | philological_substance | identification/help request | 15 |
 | candidate | philological_substance | general discussion | 13 |
 | candidate | philological_substance | philological debate | 7 |
 | candidate | philological_substance | philological discussion | 2 |

@@ -172,7 +172,7 @@ Case-study curation is English-only. Rows remain `candidate` until a human revie
 
 | curation_status | effective_track | case_type | thread_count |
 | --- | --- | --- | --- |
-| candidate |  | general discussion | 187 |
+| candidate |  | general discussion | 186 |
 | candidate |  | announcement | 3 |
 | candidate |  | bibliographic rescue | 3 |
 | candidate |  | debate/controversy | 3 |
@@ -182,16 +182,16 @@ Case-study curation is English-only. Rows remain `candidate` until a human revie
 | candidate | infrastructure_history | general discussion | 6 |
 | candidate | infrastructure_history | bibliographic rescue | 2 |
 | candidate | infrastructure_history | philological debate | 2 |
-| candidate | philological_substance | identification/help request | 14 |
+| candidate | philological_substance | identification/help request | 15 |
 | candidate | philological_substance | general discussion | 13 |
 | candidate | philological_substance | philological debate | 7 |
 | candidate | philological_substance | philological discussion | 2 |
 
 - Review queue rows: 250
 - First review shortlist rows: 25
-- Philological review packet rows: 36
+- Philological review packet rows: 37
 - Infrastructure review packet rows: 16
-- Unassigned review packet rows: 198
+- Unassigned review packet rows: 197
 - Review import audit rows: 25
 - Unified human review index rows: 1,926
 - Interpretive guardrail rows: 7
@@ -213,14 +213,14 @@ Case-study curation is English-only. Rows remain `candidate` until a human revie
 | infrastructure history track | HTML Based Email (AOL 6.0) | infrastructure_history | general discussion | 46 | 19 | 44 | threads/017-023602-html-based-email-aol-6-0.html |
 | infrastructure history track | Update 2 to Pali Canon online | infrastructure_history | digital resource/tool | 39 | 22 | 38 | threads/025-006983-update-2-to-pali-canon-online.html |
 | infrastructure history track | Vedic Website | infrastructure_history | digital resource/tool | 27 | 14 | 26 | threads/070-006442-vedic-website.html |
-| infrastructure history track | INSA email address? | infrastructure_history | general discussion | 29 | 12 | 28 | threads/076-016462-insa-email-address.html |
+| infrastructure history track | INSA email address? | infrastructure_history | general discussion | 29 | 12 | 28 | threads/073-016462-insa-email-address.html |
 | infrastructure history track | Manuscript collections on archive.org | infrastructure_history | philological debate | 28 | 14 | 27 | threads/082-057928-manuscript-collections-on-archive-org.html |
-| debate or controversy case type | Vicious Debate |  | debate/controversy | 35 | 10 | 33 | threads/067-014354-vicious-debate.html |
+| debate or controversy case type | Vicious Debate |  | debate/controversy | 35 | 10 | 33 | threads/066-014354-vicious-debate.html |
 | debate or controversy case type | "samsara" meaning "life" | philological_substance | philological debate | 23 | 15 | 21 | threads/090-032536-samsara-meaning-life.html |
-| debate or controversy case type | references to tuLu language in ancient Tamil text | philological_substance | philological debate | 26 | 14 | 25 | threads/109-015333-references-to-tulu-language-in-ancient-tamil-text.html |
+| debate or controversy case type | references to tuLu language in ancient Tamil text | philological_substance | philological debate | 26 | 14 | 25 | threads/110-015333-references-to-tulu-language-in-ancient-tamil-text.html |
 | community memory or announcement case type | Johannes Bronkhorst gone |  | memorial/community memory | 39 | 38 | 38 | threads/012-060627-johannes-bronkhorst-gone.html |
-| community memory or announcement case type | Event announcement: Testing Workshop |  | announcement | 21 | 13 | 19 | threads/099-005629-event-announcement-testing-workshop.html |
-| community memory or announcement case type | New publication |  | announcement/event | 24 | 15 | 23 | threads/139-043031-new-publication.html |
+| community memory or announcement case type | Event announcement: Testing Workshop |  | announcement | 21 | 13 | 19 | threads/097-005629-event-announcement-testing-workshop.html |
+| community memory or announcement case type | New publication |  | announcement/event | 24 | 15 | 23 | threads/140-043031-new-publication.html |
 | high-participation unassigned candidate | questions: hymns, latAveZin, manner of death |  | general discussion | 58 | 20 | 57 | threads/008-015672-questions-hymns-latavezin-manner-of-death.html |
 | high-participation unassigned candidate | Millennium |  | general discussion | 61 | 16 | 60 | threads/009-019623-millennium.html |
 
@@ -242,17 +242,17 @@ The named network tables are public-archive metadata summaries. `direct_reply` r
 | direct_reply | N. Ganesan | Sudalaimuthu Palaniappan | 1990s | General scholarly discussion | thread_inferred | 35 | False |
 | direct_reply | Madhav Deshpande | Christian Ferstl | 2020s | General scholarly discussion | thread_inferred | 28 | False |
 | direct_reply | Madhav Deshpande | Harry Spier | 2020s | General scholarly discussion | exact_in_reply_to | 28 | False |
-| direct_reply | N. Ganesan | Swaminathan Madhuresan | 1990s | General scholarly discussion | thread_inferred | 27 | False |
 | direct_reply | Christian Ferstl | Madhav Deshpande | 2020s | General scholarly discussion | exact_in_reply_to | 27 | False |
-| direct_reply | Lars Martin Fosse | N. Ganesan | 1990s | General scholarly discussion | thread_inferred | 26 | False |
+| direct_reply | N. Ganesan | Swaminathan Madhuresan | 1990s | General scholarly discussion | thread_inferred | 27 | False |
 | direct_reply | Hock, Hans Henrich | Madhav Deshpande | 2020s | General scholarly discussion | exact_in_reply_to | 26 | False |
+| direct_reply | Lars Martin Fosse | N. Ganesan | 1990s | General scholarly discussion | thread_inferred | 26 | False |
 | direct_reply | DEVARAKONDA VENKATA NARAYANA SARMA | Sudalaimuthu Palaniappan | 1990s | General scholarly discussion | thread_inferred | 25 | False |
-| direct_reply | Petr Mares | Swaminathan Madhuresan | 1990s | General scholarly discussion | thread_inferred | 24 | False |
 | direct_reply | Nagaraj Paturi | patrick mccartney | 2010s | General scholarly discussion | exact_in_reply_to | 24 | False |
+| direct_reply | Petr Mares | Swaminathan Madhuresan | 1990s | General scholarly discussion | thread_inferred | 24 | False |
 | direct_reply | Miguel Carrasquer Vidal | N. Ganesan | 1990s | General scholarly discussion | thread_inferred | 23 | False |
 | direct_reply | N. Ganesan | Edwin Bryant | 1990s | General scholarly discussion | thread_inferred | 22 | False |
 | direct_reply | Nagaraj Paturi | Artur Karp | 2010s | General scholarly discussion | exact_in_reply_to | 21 | False |
-| direct_reply | Vidyasankar Sundaresan | Sudalaimuthu Palaniappan | 2000s | General scholarly discussion | thread_inferred | 20 | False |
+| direct_reply | Vidyasankar Sundaresan | N. Ganesan | 2000s | General scholarly discussion | thread_inferred | 20 | False |
 
 | network_type | source_author | target_author | topic | thread_count |
 | --- | --- | --- | --- | --- |

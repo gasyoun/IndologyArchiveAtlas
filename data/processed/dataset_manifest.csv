@@ -10,18 +10,18 @@ author_aliases.csv,data/processed/author_aliases.csv,3294,591025,"Public author-
 author_eras.csv,data/processed/author_eras.csv,4289,110305,Generated atlas output.
 author_participation_cohorts.csv,data/processed/author_participation_cohorts.csv,15,527,Generated atlas output.
 authors_needing_review.csv,data/processed/authors_needing_review.csv,890,188506,Ambiguous author strings retained without identity merging.
-case_review_queue.csv,data/processed/case_review_queue.csv,250,91589,English-only review queue for all generated case-study candidates.
+case_review_queue.csv,data/processed/case_review_queue.csv,250,91649,English-only review queue for all generated case-study candidates.
 case_review_queue_infrastructure.csv,data/processed/case_review_queue_infrastructure.csv,16,6844,Review packet for case-study candidates suggested as infrastructure history.
-case_review_queue_philological.csv,data/processed/case_review_queue_philological.csv,36,15916,Review packet for case-study candidates suggested as philological substance.
-case_review_queue_unassigned.csv,data/processed/case_review_queue_unassigned.csv,198,69545,Review packet for case-study candidates without an automatic track suggestion.
-case_score_components.csv,data/processed/case_score_components.csv,250,24672,Generated atlas output.
-case_study_candidates.csv,data/processed/case_study_candidates.csv,250,118424,Data-driven thread candidates for close reading and human curation.
+case_review_queue_philological.csv,data/processed/case_review_queue_philological.csv,37,16359,Review packet for case-study candidates suggested as philological substance.
+case_review_queue_unassigned.csv,data/processed/case_review_queue_unassigned.csv,197,69162,Review packet for case-study candidates without an automatic track suggestion.
+case_score_components.csv,data/processed/case_score_components.csv,250,24673,Generated atlas output.
+case_study_candidates.csv,data/processed/case_study_candidates.csv,250,118210,Data-driven thread candidates for close reading and human curation.
 count_mismatch_audit.csv,data/processed/count_mismatch_audit.csv,11,2323,Documentation of months where archive index and mbox counts differ.
-curated_case_studies.csv,data/processed/curated_case_studies.csv,250,35811,Review-ready curation table seeded from generated case-study candidates.
+curated_case_studies.csv,data/processed/curated_case_studies.csv,250,35867,Review-ready curation table seeded from generated case-study candidates.
 curated_case_summary.csv,data/processed/curated_case_summary.csv,14,707,"Aggregate counts by curation status, track, and case type."
 excluded_author_artifacts.csv,data/processed/excluded_author_artifacts.csv,2,401,Mail-client/list artifacts excluded from person-level analysis.
 first_review_shortlist.csv,data/processed/first_review_shortlist.csv,25,10473,Balanced first-pass shortlist for starting human case-study review.
-human_review_index.csv,data/processed/human_review_index.csv,1926,485539,"Unified reviewer-facing queue for author, case-study, count, noisy-subject, and reply-network checks."
+human_review_index.csv,data/processed/human_review_index.csv,1926,485559,"Unified reviewer-facing queue for author, case-study, count, noisy-subject, and reply-network checks."
 human_review_summary.json,data/processed/human_review_summary.json,5,500,Machine-readable summary of the unified human review index.
 interpretive_guardrails.csv,data/processed/interpretive_guardrails.csv,7,2812,"Responsible-claims guardrails for interpreting reply, co-participation, volume, archive, and author-normalization outputs."
 list_function_decade_share.csv,data/processed/list_function_decade_share.csv,44,1674,Generated atlas output.
@@ -124,10 +124,10 @@ review_import_audit.csv,data/processed/review_import_audit.csv,25,2618,Audit tra
 review_queue_summary.csv,data/processed/review_queue_summary.csv,6,533,Generated atlas output.
 search_authors.json,data/processed/search_authors.json,3161,1724297,Static search index for conservative author summaries.
 search_messages_sample.json,data/processed/search_messages_sample.json,4068,1533891,Compact metadata-only message sample for static search.
-search_threads.json,data/processed/search_threads.json,250,184871,Static search index for generated thread pages and case-study candidate status.
+search_threads.json,data/processed/search_threads.json,250,184930,Static search index for generated thread pages and case-study candidate status.
 search_topics.json,data/processed/search_topics.json,12,3177,Static search index for topic profiles.
 skipped_mbox_rows.csv,data/processed/skipped_mbox_rows.csv,15,2293,Extra mbox rows skipped during subject-based archive alignment.
-thread_explorer_index.csv,data/processed/thread_explorer_index.csv,250,70968,Index of generated static thread explorer pages for case-study candidates.
+thread_explorer_index.csv,data/processed/thread_explorer_index.csv,250,70958,Index of generated static thread explorer pages for case-study candidates.
 thread_typology.csv,data/processed/thread_typology.csv,24199,2511908,Generated atlas output.
 threads.csv,data/processed/threads.csv,24199,3109011,Reconstructed thread-level metadata.
 topic_decade_counts.csv,data/processed/topic_decade_counts.csv,48,1609,Topic message counts by decade.

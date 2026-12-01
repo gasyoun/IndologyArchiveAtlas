@@ -80,7 +80,7 @@
     "file": "case_review_queue.csv",
     "relative_path": "data/processed/case_review_queue.csv",
     "rows": 250,
-    "bytes": 91589,
+    "bytes": 91649,
     "description": "English-only review queue for all generated case-study candidates."
   },
   {
@@ -93,29 +93,29 @@
   {
     "file": "case_review_queue_philological.csv",
     "relative_path": "data/processed/case_review_queue_philological.csv",
-    "rows": 36,
-    "bytes": 15916,
+    "rows": 37,
+    "bytes": 16359,
     "description": "Review packet for case-study candidates suggested as philological substance."
   },
   {
     "file": "case_review_queue_unassigned.csv",
     "relative_path": "data/processed/case_review_queue_unassigned.csv",
-    "rows": 198,
-    "bytes": 69545,
+    "rows": 197,
+    "bytes": 69162,
     "description": "Review packet for case-study candidates without an automatic track suggestion."
   },
   {
     "file": "case_score_components.csv",
     "relative_path": "data/processed/case_score_components.csv",
     "rows": 250,
-    "bytes": 24672,
+    "bytes": 24673,
     "description": "Generated atlas output."
   },
   {
     "file": "case_study_candidates.csv",
     "relative_path": "data/processed/case_study_candidates.csv",
     "rows": 250,
-    "bytes": 118424,
+    "bytes": 118210,
     "description": "Data-driven thread candidates for close reading and human curation."
   },
   {
@@ -129,7 +129,7 @@
     "file": "curated_case_studies.csv",
     "relative_path": "data/processed/curated_case_studies.csv",
     "rows": 250,
-    "bytes": 35811,
+    "bytes": 35867,
     "description": "Review-ready curation table seeded from generated case-study candidates."
   },
   {
@@ -157,7 +157,7 @@
     "file": "human_review_index.csv",
     "relative_path": "data/processed/human_review_index.csv",
     "rows": 1926,
-    "bytes": 485539,
+    "bytes": 485559,
     "description": "Unified reviewer-facing queue for author, case-study, count, noisy-subject, and reply-network checks."
   },
   {
@@ -878,7 +878,7 @@
     "file": "search_threads.json",
     "relative_path": "data/processed/search_threads.json",
     "rows": 250,
-    "bytes": 184871,
+    "bytes": 184930,
     "description": "Static search index for generated thread pages and case-study candidate status."
   },
   {
@@ -899,7 +899,7 @@
     "file": "thread_explorer_index.csv",
     "relative_path": "data/processed/thread_explorer_index.csv",
     "rows": 250,
-    "bytes": 70968,
+    "bytes": 70958,
     "description": "Index of generated static thread explorer pages for case-study candidates."
   },
   {
