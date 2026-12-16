@@ -498,7 +498,7 @@ def write_dashboard(output_dir: Path) -> Path:
         named_reply_display["network_type"] = named_reply_display["network_type"].map(lambda value: csv_link("named_reply_network_summary.csv", value))
         named_reply_display["source_author"] = named_reply_display["source_author"].map(lambda value: search_link(value, kind="authors", q=value))
         named_reply_display["target_author"] = named_reply_display["target_author"].map(lambda value: search_link(value, kind="authors", q=value))
-        named_reply_display["decade"] = named_reply_display["decade"].map(lambda value: search_link(value, kind="threads", q=str(value)[:3]) if str(value) else "")
+        named_reply_display["decade"] = named_reply_display["decade"].map(lambda value: search_link(value, kind="threads", year=value) if str(value) else "")
         named_reply_display["primary_topic"] = named_reply_display["primary_topic"].map(lambda value: search_link(value, kind="threads", topic=value) if str(value) else "")
         named_reply_display["confidence"] = named_reply_display["confidence"].map(lambda value: csv_link("reply_edges.csv", value))
         named_reply_display = csv_link_columns(named_reply_display, ["reply_count", "is_self_reply"], "named_reply_network_summary.csv")
@@ -554,7 +554,7 @@ def write_dashboard(output_dir: Path) -> Path:
     if not timeline.empty:
         decade_summary = timeline.groupby("decade").agg({"message_count": lambda s: pd.to_numeric(s, errors="coerce").sum(), "thread_count": lambda s: pd.to_numeric(s, errors="coerce").sum(), "author_count": lambda s: pd.to_numeric(s, errors="coerce").max()}).reset_index()
         decade_summary = decade_summary.rename(columns={"message_count": "messages", "thread_count": "threads", "author_count": "max_yearly_authors"})
-        decade_summary["decade"] = decade_summary["decade"].map(lambda value: search_link(value, kind="threads", q=str(value)[:3]) if str(value) else "")
+        decade_summary["decade"] = decade_summary["decade"].map(lambda value: search_link(value, kind="threads", year=value) if str(value) else "")
         decade_summary = csv_link_columns(decade_summary, ["messages", "threads", "max_yearly_authors"], "atlas_timeline.csv")
         decade_html = decade_summary.to_html(index=False, classes="data", escape=False)
 

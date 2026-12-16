@@ -276,7 +276,11 @@ function populateFilters() {
     const year = row.year || (row.date || "").slice(0,4);
     if (topic) topics.add(topic);
     if (func) funcs.add(func);
-    if (year) years.add(year);
+    if (year) {
+      const value = String(year);
+      years.add(value);
+      if (/^[0-9]{4}$/.test(value)) years.add(value.slice(0, 3) + "0s");
+    }
   }
   for (const [id, values] of [["topic", topics], ["func", funcs], ["year", years]]) {
     const el = document.getElementById(id);
@@ -294,6 +298,14 @@ function applyUrlParams() {
     if (el) el.value = params.get(id);
   }
 }
+function matchesYear(rowYear, selected) {
+  if (!selected) return true;
+  const year = String(rowYear ?? "");
+  if (/^[0-9]{3}0s$/.test(selected)) {
+    return /^[0-9]{4}$/.test(year) && year.slice(0, 3) === selected.slice(0, 3);
+  }
+  return year === selected;
+}
 function filterRows(kind) {
   const q = document.getElementById("q").value.trim().toLowerCase();
   const topic = document.getElementById("topic").value;
@@ -305,7 +317,7 @@ function filterRows(kind) {
     const rowYear = row.year || row.first_year || (row.date || "").slice(0,4);
     const topicOk = kind === "authors" ? hasValue(row, ["topic_counts", "top_topic"], topic) : (!topic || rowTopic === topic);
     const funcOk = kind === "authors" ? hasValue(row, ["list_function_counts", "top_list_function"], func) : (!func || rowFunc === func);
-    return match(row, q) && topicOk && funcOk && (!year || rowYear === year);
+    return match(row, q) && topicOk && funcOk && matchesYear(rowYear, year);
   });
 }
 function renderCell(row, field) {
