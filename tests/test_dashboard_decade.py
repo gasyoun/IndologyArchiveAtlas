@@ -80,6 +80,12 @@ async function run(search) {
   const decade = await run('?kind=threads&year=2020s');
   assert.deepEqual(decade, {selected:'2020s', q:'', summary:'2 shown, 2 matched.',
     subjects:['Fixture: grammar','Fixture: philology']});
+  const emptyDecade = await run('?kind=threads&year=2040s');
+  assert.deepEqual(emptyDecade, {selected:'2040s', q:'', summary:'0 shown, 0 matched.', subjects:[]});
+  const unfiltered = await run('?kind=threads');
+  for (const value of ['2041s', '2040s%0A', '2040']) {
+    assert.deepEqual(await run(`?kind=threads&year=${value}`), unfiltered);
+  }
   assert.deepEqual((await run('?kind=threads&year=2020')).subjects, ['Fixture: grammar']);
   assert.deepEqual((await run('?kind=threads&year=2020s&q=grammar')).subjects, ['Fixture: grammar']);
   assert.ok((await run('?kind=threads&q=202')).subjects.includes('Fixture: reference 202'));

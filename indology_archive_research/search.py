@@ -282,6 +282,9 @@ function populateFilters() {
       if (/^[0-9]{4}$/.test(value)) years.add(value.slice(0, 3) + "0s");
     }
   }
+  // Keep a valid linked decade selected even when no rows supply its option.
+  const requestedDecade = new URLSearchParams(window.location.search).get("year");
+  if (requestedDecade?.length === 5 && /^[0-9]{3}0s$/.test(requestedDecade)) years.add(requestedDecade);
   for (const [id, values] of [["topic", topics], ["func", funcs], ["year", years]]) {
     const el = document.getElementById(id);
     [...values].sort().forEach(value => {
