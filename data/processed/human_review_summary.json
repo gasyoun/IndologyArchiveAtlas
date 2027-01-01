@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01",
-  "row_count": 1926,
+  "generated_at": "2027-01-01",
+  "row_count": 1928,
   "by_domain": {
-    "author_normalization": 890,
+    "author_normalization": 892,
     "case_study_review": 250,
     "count_mismatch": 11,
     "first_review_shortlist": 25,
@@ -10,7 +10,7 @@
     "reply_network": 500
   },
   "by_priority": {
-    "high": 915,
+    "high": 917,
     "low": 250,
     "medium": 761
   },

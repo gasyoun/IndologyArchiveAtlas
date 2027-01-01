@@ -4,14 +4,14 @@ This report reads the INDOLOGY mailing-list archive as a long-running scholarly 
 
 ## Coverage
 
-- Months: 431
-- Messages: 62,531
-- Threads: 24,199
-- Raw author strings: 3,294
-- Author strings needing review: 890
-- Directed reply rows: 43,029
-- Resolved directed replies: 37,359
-- Aggregated directed reply edges: 20,922
+- Months: 432
+- Messages: 62,665
+- Threads: 24,248
+- Raw author strings: 3,303
+- Author strings needing review: 892
+- Directed reply rows: 43,120
+- Resolved directed replies: 37,444
+- Aggregated directed reply edges: 20,978
 
 ## Method Notes
 
@@ -36,21 +36,21 @@ This report reads the INDOLOGY mailing-list archive as a long-running scholarly 
 | 1990s | 19692 | 7745 | 536 |
 | 2000s | 14212 | 5326 | 480 |
 | 2010s | 17710 | 6873 | 309 |
-| 2020s | 10917 | 4255 | 317 |
+| 2020s | 11051 | 4304 | 317 |
 
 ## What Was Discussed?
 
 | topic | messages | threads | authors | top_list_function |
 | --- | --- | --- | --- | --- |
-| General scholarly discussion | 45832 | 17624 | 2799 | general discussion |
-| Announcements and events | 2821 | 2464 | 796 | announcement/event |
-| Bibliographic requests | 2618 | 1478 | 701 | bibliographic request |
-| History and culture | 2604 | 1587 | 860 | general discussion |
-| Digital resources and tools | 2454 | 1443 | 645 | digital resource/tool |
-| Texts and philology | 1980 | 1050 | 626 | philological discussion |
+| General scholarly discussion | 45921 | 17645 | 2805 | general discussion |
+| Announcements and events | 2834 | 2477 | 798 | announcement/event |
+| Bibliographic requests | 2620 | 1479 | 701 | bibliographic request |
+| History and culture | 2613 | 1591 | 863 | general discussion |
+| Digital resources and tools | 2468 | 1449 | 647 | digital resource/tool |
+| Texts and philology | 1985 | 1054 | 627 | philological discussion |
 | Veda and ritual | 1395 | 784 | 490 | general discussion |
-| Manuscripts and epigraphy | 1011 | 465 | 346 | general discussion |
-| Grammar and linguistics | 1001 | 463 | 347 | philological discussion |
+| Manuscripts and epigraphy | 1012 | 466 | 346 | general discussion |
+| Grammar and linguistics | 1002 | 464 | 348 | philological discussion |
 | Buddhism and Jainism | 509 | 342 | 262 | general discussion |
 
 ## Renou State/Register Layer
@@ -59,28 +59,28 @@ This sparse layer adapts the Louis Renou state and register axes documented in `
 
 | scope | total_rows | matched_rows | matched_percent | source_url |
 | --- | --- | --- | --- | --- |
-| messages | 62531 | 6270 | 10.03 | https://github.com/gasyoun/SanskritLexicography/blob/master/RussianTranslation/RENOU.md |
-| threads | 24199 | 3335 | 13.78 | https://github.com/gasyoun/SanskritLexicography/blob/master/RussianTranslation/RENOU.md |
+| messages | 62665 | 6280 | 10.02 | https://github.com/gasyoun/SanskritLexicography/blob/master/RussianTranslation/RENOU.md |
+| threads | 24248 | 3342 | 13.78 | https://github.com/gasyoun/SanskritLexicography/blob/master/RussianTranslation/RENOU.md |
 
 | renou_code | renou_label | message_count | thread_count |
 | --- | --- | --- | --- |
-| I | Vedic | 1535 | 885 |
-| III | Epic & prolongements | 1237 | 670 |
-| V | Buddhist / Jaina | 758 | 539 |
-| II | Pāṇinian | 724 | 366 |
-| IV | Classical | 335 | 185 |
+| I | Vedic | 1538 | 886 |
+| III | Epic & prolongements | 1240 | 672 |
+| V | Buddhist / Jaina | 759 | 540 |
+| II | Pāṇinian | 725 | 367 |
+| IV | Classical | 336 | 186 |
 
 | renou_code | renou_label | message_count | thread_count |
 | --- | --- | --- | --- |
-| vyakarana | Vyākaraṇa | 649 | 325 |
-| epic | Epic | 579 | 346 |
+| vyakarana | Vyākaraṇa | 650 | 326 |
+| epic | Epic | 581 | 348 |
 | kavya | Kāvya | 527 | 261 |
 | rgveda | Ṛgveda | 524 | 286 |
-| jaina | Jaina | 370 | 295 |
+| jaina | Jaina | 371 | 296 |
 | epig | Epigraphic | 356 | 210 |
 | bhasya | Bhāṣya | 297 | 157 |
 | tantra | Tantra | 211 | 122 |
-| katha | Kathā | 174 | 115 |
+| katha | Kathā | 177 | 118 |
 | purana | Purāṇa | 166 | 92 |
 | upanisad | Upaniṣad | 145 | 80 |
 | natya | Nāṭya | 124 | 73 |
@@ -104,13 +104,13 @@ This sparse layer adapts the Louis Renou state and register axes documented in `
 
 | list_function | messages |
 | --- | --- |
-| general discussion | 48105 |
-| identification/help request | 3307 |
-| philological discussion | 3164 |
-| digital resource/tool | 2427 |
-| announcement/event | 2292 |
-| bibliographic request | 1378 |
-| job/position | 904 |
+| general discussion | 48201 |
+| identification/help request | 3310 |
+| philological discussion | 3170 |
+| digital resource/tool | 2441 |
+| announcement/event | 2300 |
+| bibliographic request | 1380 |
+| job/position | 909 |
 | debate/controversy | 481 |
 | obituary/memorial | 201 |
 | list administration | 196 |
@@ -119,29 +119,29 @@ This sparse layer adapts the Louis Renou state and register axes documented in `
 
 | normalized_author | message_count | thread_count | first_year | last_year | top_list_function | author_status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Dominik Wujastyk | 3430 | 2781 | 1990 | 2026 | general discussion | confirmed |
-| Madhav Deshpande | 1910 | 1124 | 1994 | 2026 | general discussion | confirmed |
+| Dominik Wujastyk | 3439 | 2788 | 1990 | 2026 | general discussion | confirmed |
+| Madhav Deshpande | 1912 | 1126 | 1994 | 2026 | general discussion | confirmed |
 | N. Ganesan | 1126 | 608 | 1997 | 2001 | general discussion | confirmed |
-| Harry Spier | 1064 | 664 | 1999 | 2026 | general discussion | confirmed |
-| Nagaraj Paturi | 836 | 405 | 2014 | 2026 | general discussion | confirmed |
-| Matthew Kapstein | 821 | 587 | 2001 | 2026 | general discussion | confirmed |
-| Sudalaimuthu Palaniappan | 790 | 520 | 1997 | 2026 | general discussion | confirmed |
+| Harry Spier | 1070 | 669 | 1999 | 2026 | general discussion | confirmed |
+| Nagaraj Paturi | 838 | 407 | 2014 | 2026 | general discussion | confirmed |
+| Matthew Kapstein | 823 | 589 | 2001 | 2026 | general discussion | confirmed |
+| Sudalaimuthu Palaniappan | 791 | 521 | 1997 | 2026 | general discussion | confirmed |
 | Lars Martin Fosse | 784 | 490 | 1992 | 2016 | general discussion | confirmed |
-| Jonathan Silk | 604 | 491 | 1997 | 2026 | general discussion | confirmed |
+| Jonathan Silk | 605 | 492 | 1997 | 2026 | general discussion | confirmed |
 | Allen W Thrasher | 603 | 492 | 1997 | 2010 | general discussion | confirmed |
 | Vidyasankar Sundaresan | 574 | 343 | 1995 | 2001 | general discussion | confirmed |
+| Christophe Vielle | 561 | 452 | 2002 | 2026 | general discussion | confirmed |
 | Jan E.M. Houben | 561 | 438 | 1997 | 2026 | general discussion | confirmed |
-| Christophe Vielle | 560 | 451 | 2002 | 2026 | general discussion | confirmed |
 | Dipak Bhattacharya | 549 | 398 | 2008 | 2018 | general discussion | confirmed |
-| Arlo Griffiths | 517 | 443 | 1998 | 2026 | general discussion | confirmed |
+| Arlo Griffiths | 518 | 444 | 1998 | 2026 | general discussion | confirmed |
 
 ## Who Replied To Whom?
 
 | confidence | reply_rows | resolved_rows | share |
 | --- | --- | --- | --- |
-| thread_inferred | 22914 | 22914 | 0.5325 |
-| exact_in_reply_to | 14328 | 14328 | 0.333 |
-| unresolved | 5670 | 0 | 0.1318 |
+| thread_inferred | 22915 | 22915 | 0.5314 |
+| exact_in_reply_to | 14412 | 14412 | 0.3342 |
+| unresolved | 5676 | 0 | 0.1316 |
 | references_chain | 117 | 117 | 0.0027 |
 
 ## Threads Worth Reading
@@ -163,8 +163,8 @@ The following are automatically selected candidates for close reading, not a cur
 | 238 | Pancaratna of the MBh? | General scholarly discussion | general discussion | 44 | 26 | 43 | threads/011-030283-pancaratna-of-the-mbh.html |
 | 233 | Johannes Bronkhorst gone | General scholarly discussion | general discussion | 39 | 38 | 38 | threads/012-060627-johannes-bronkhorst-gone.html |
 | 232 | South India geography | General scholarly discussion | general discussion | 53 | 15 | 51 | threads/013-012389-south-india-geography.html |
-| 229 | 'Siva and Avalokitezvara | General scholarly discussion | general discussion | 55 | 14 | 54 | threads/014-014599-siva-and-avalokitezvara.html |
-| 229 | Early Giithaa sculptures | General scholarly discussion | general discussion | 49 | 16 | 47 | threads/015-014966-early-giithaa-sculptures.html |
+| 229 | Early Giithaa sculptures | General scholarly discussion | general discussion | 49 | 16 | 47 | threads/014-014966-early-giithaa-sculptures.html |
+| 229 | 'Siva and Avalokitezvara | General scholarly discussion | general discussion | 55 | 14 | 54 | threads/015-014599-siva-and-avalokitezvara.html |
 
 ## Curated Case-Study Workflow
 
@@ -172,7 +172,7 @@ Case-study curation is English-only. Rows remain `candidate` until a human revie
 
 | curation_status | effective_track | case_type | thread_count |
 | --- | --- | --- | --- |
-| candidate |  | general discussion | 186 |
+| candidate |  | general discussion | 188 |
 | candidate |  | announcement | 3 |
 | candidate |  | bibliographic rescue | 3 |
 | candidate |  | debate/controversy | 3 |
@@ -183,17 +183,17 @@ Case-study curation is English-only. Rows remain `candidate` until a human revie
 | candidate | infrastructure_history | bibliographic rescue | 2 |
 | candidate | infrastructure_history | philological debate | 2 |
 | candidate | philological_substance | identification/help request | 15 |
-| candidate | philological_substance | general discussion | 13 |
-| candidate | philological_substance | philological debate | 7 |
+| candidate | philological_substance | general discussion | 12 |
+| candidate | philological_substance | philological debate | 6 |
 | candidate | philological_substance | philological discussion | 2 |
 
 - Review queue rows: 250
 - First review shortlist rows: 25
-- Philological review packet rows: 37
+- Philological review packet rows: 35
 - Infrastructure review packet rows: 16
-- Unassigned review packet rows: 197
+- Unassigned review packet rows: 199
 - Review import audit rows: 25
-- Unified human review index rows: 1,926
+- Unified human review index rows: 1,928
 - Interpretive guardrail rows: 7
 
 | review_priority_reason | short_title | effective_track | case_type | message_count | author_count | reply_count | page_path |
@@ -207,19 +207,19 @@ Case-study curation is English-only. Rows remain `candidate` until a human revie
 | highest overall candidate score | Tamil words in English |  | general discussion | 59 | 26 | 57 | threads/007-010710-tamil-words-in-english.html |
 | philological substance track | BiBTeX Packages for citing MSS | philological_substance | general discussion | 47 | 22 | 46 | threads/010-020450-bibtex-packages-for-citing-mss.html |
 | philological substance track | Correction re: Cerebral L in Rg Veda | philological_substance | general discussion | 39 | 21 | 38 | threads/018-024160-correction-re-cerebral-l-in-rg-veda.html |
-| philological substance track | Early excommunications from / inclusions into vedic ... | philological_substance | general discussion | 45 | 14 | 44 | threads/031-013052-early-excommunications-from-inclusions-into-vedic.html |
-| philological substance track | question for European Indologists | philological_substance | identification/help request | 30 | 24 | 29 | threads/039-038062-question-for-european-indologists.html |
-| philological substance track | Query on verse forms | philological_substance | identification/help request | 45 | 5 | 44 | threads/044-050859-query-on-verse-forms.html |
+| philological substance track | Early excommunications from / inclusions into vedic ... | philological_substance | general discussion | 45 | 14 | 44 | threads/032-013052-early-excommunications-from-inclusions-into-vedic.html |
+| philological substance track | question for European Indologists | philological_substance | identification/help request | 30 | 24 | 29 | threads/040-038062-question-for-european-indologists.html |
+| philological substance track | Query on verse forms | philological_substance | identification/help request | 45 | 5 | 44 | threads/045-050859-query-on-verse-forms.html |
 | infrastructure history track | HTML Based Email (AOL 6.0) | infrastructure_history | general discussion | 46 | 19 | 44 | threads/017-023602-html-based-email-aol-6-0.html |
 | infrastructure history track | Update 2 to Pali Canon online | infrastructure_history | digital resource/tool | 39 | 22 | 38 | threads/025-006983-update-2-to-pali-canon-online.html |
-| infrastructure history track | Vedic Website | infrastructure_history | digital resource/tool | 27 | 14 | 26 | threads/070-006442-vedic-website.html |
-| infrastructure history track | INSA email address? | infrastructure_history | general discussion | 29 | 12 | 28 | threads/073-016462-insa-email-address.html |
-| infrastructure history track | Manuscript collections on archive.org | infrastructure_history | philological debate | 28 | 14 | 27 | threads/082-057928-manuscript-collections-on-archive-org.html |
-| debate or controversy case type | Vicious Debate |  | debate/controversy | 35 | 10 | 33 | threads/066-014354-vicious-debate.html |
-| debate or controversy case type | "samsara" meaning "life" | philological_substance | philological debate | 23 | 15 | 21 | threads/090-032536-samsara-meaning-life.html |
-| debate or controversy case type | references to tuLu language in ancient Tamil text | philological_substance | philological debate | 26 | 14 | 25 | threads/110-015333-references-to-tulu-language-in-ancient-tamil-text.html |
+| infrastructure history track | Vedic Website | infrastructure_history | digital resource/tool | 27 | 14 | 26 | threads/071-006442-vedic-website.html |
+| infrastructure history track | INSA email address? | infrastructure_history | general discussion | 29 | 12 | 28 | threads/078-016462-insa-email-address.html |
+| infrastructure history track | Manuscript collections on archive.org | infrastructure_history | philological debate | 28 | 14 | 27 | threads/083-057928-manuscript-collections-on-archive-org.html |
+| debate or controversy case type | Vicious Debate |  | debate/controversy | 35 | 10 | 33 | threads/067-014354-vicious-debate.html |
+| debate or controversy case type | "samsara" meaning "life" | philological_substance | philological debate | 23 | 15 | 21 | threads/091-032536-samsara-meaning-life.html |
+| debate or controversy case type | references to tuLu language in ancient Tamil text | philological_substance | philological debate | 26 | 14 | 25 | threads/111-015333-references-to-tulu-language-in-ancient-tamil-text.html |
 | community memory or announcement case type | Johannes Bronkhorst gone |  | memorial/community memory | 39 | 38 | 38 | threads/012-060627-johannes-bronkhorst-gone.html |
-| community memory or announcement case type | Event announcement: Testing Workshop |  | announcement | 21 | 13 | 19 | threads/097-005629-event-announcement-testing-workshop.html |
+| community memory or announcement case type | Event announcement: Testing Workshop |  | announcement | 21 | 13 | 19 | threads/101-005629-event-announcement-testing-workshop.html |
 | community memory or announcement case type | New publication |  | announcement/event | 24 | 15 | 23 | threads/140-043031-new-publication.html |
 | high-participation unassigned candidate | questions: hymns, latAveZin, manner of death |  | general discussion | 58 | 20 | 57 | threads/008-015672-questions-hymns-latavezin-manner-of-death.html |
 | high-participation unassigned candidate | Millennium |  | general discussion | 61 | 16 | 60 | threads/009-019623-millennium.html |
@@ -242,8 +242,8 @@ The named network tables are public-archive metadata summaries. `direct_reply` r
 | direct_reply | N. Ganesan | Sudalaimuthu Palaniappan | 1990s | General scholarly discussion | thread_inferred | 35 | False |
 | direct_reply | Madhav Deshpande | Christian Ferstl | 2020s | General scholarly discussion | thread_inferred | 28 | False |
 | direct_reply | Madhav Deshpande | Harry Spier | 2020s | General scholarly discussion | exact_in_reply_to | 28 | False |
-| direct_reply | Christian Ferstl | Madhav Deshpande | 2020s | General scholarly discussion | exact_in_reply_to | 27 | False |
 | direct_reply | N. Ganesan | Swaminathan Madhuresan | 1990s | General scholarly discussion | thread_inferred | 27 | False |
+| direct_reply | Christian Ferstl | Madhav Deshpande | 2020s | General scholarly discussion | exact_in_reply_to | 27 | False |
 | direct_reply | Hock, Hans Henrich | Madhav Deshpande | 2020s | General scholarly discussion | exact_in_reply_to | 26 | False |
 | direct_reply | Lars Martin Fosse | N. Ganesan | 1990s | General scholarly discussion | thread_inferred | 26 | False |
 | direct_reply | DEVARAKONDA VENKATA NARAYANA SARMA | Sudalaimuthu Palaniappan | 1990s | General scholarly discussion | thread_inferred | 25 | False |
@@ -256,21 +256,21 @@ The named network tables are public-archive metadata summaries. `direct_reply` r
 
 | network_type | source_author | target_author | topic | thread_count |
 | --- | --- | --- | --- | --- |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | Announcements and events | 155 |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | Bibliographic requests | 155 |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | Buddhism and Jainism | 155 |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | Digital resources and tools | 155 |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | General scholarly discussion | 155 |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | Grammar and linguistics | 155 |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | History and culture | 155 |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | Manuscripts and epigraphy | 155 |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | Texts and philology | 155 |
-| co_participation | Dominik Wujastyk | Madhav Deshpande | Veda and ritual | 155 |
-| co_participation | Dominik Wujastyk | Matthew Kapstein | Announcements and events | 113 |
-| co_participation | Dominik Wujastyk | Matthew Kapstein | Bibliographic requests | 113 |
-| co_participation | Dominik Wujastyk | Matthew Kapstein | Buddhism and Jainism | 113 |
-| co_participation | Dominik Wujastyk | Matthew Kapstein | Digital resources and tools | 113 |
-| co_participation | Dominik Wujastyk | Matthew Kapstein | General scholarly discussion | 113 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | Announcements and events | 156 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | Bibliographic requests | 156 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | Buddhism and Jainism | 156 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | Digital resources and tools | 156 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | General scholarly discussion | 156 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | Grammar and linguistics | 156 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | History and culture | 156 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | Manuscripts and epigraphy | 156 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | Texts and philology | 156 |
+| co_participation | Dominik Wujastyk | Madhav Deshpande | Veda and ritual | 156 |
+| co_participation | Dominik Wujastyk | Matthew Kapstein | Announcements and events | 114 |
+| co_participation | Dominik Wujastyk | Matthew Kapstein | Bibliographic requests | 114 |
+| co_participation | Dominik Wujastyk | Matthew Kapstein | Buddhism and Jainism | 114 |
+| co_participation | Dominik Wujastyk | Matthew Kapstein | Digital resources and tools | 114 |
+| co_participation | Dominik Wujastyk | Matthew Kapstein | General scholarly discussion | 114 |
 
 ## Archive Caveats
 

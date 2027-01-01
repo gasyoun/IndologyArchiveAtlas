@@ -239,10 +239,10 @@ register,epic,Epic,2025,Announcements and events,announcement/event,1,1,1
 register,epic,Epic,2025,Bibliographic requests,philological discussion,2,1,1
 register,epic,Epic,2025,General scholarly discussion,general discussion,2,2,2
 register,epic,Epic,2025,Texts and philology,philological discussion,2,1,1
-register,epic,Epic,2026,Announcements and events,announcement/event,1,1,1
+register,epic,Epic,2026,Announcements and events,announcement/event,2,2,2
 register,epic,Epic,2026,Digital resources and tools,digital resource/tool,1,1,1
 register,epic,Epic,2026,General scholarly discussion,identification/help request,9,2,7
-register,epic,Epic,2026,Texts and philology,general discussion,3,1,3
+register,epic,Epic,2026,Texts and philology,general discussion,4,2,4
 register,epic,Epic,2026,Texts and philology,identification/help request,1,1,1
 register,epic,Epic,2026,Texts and philology,philological discussion,2,1,2
 register,epig,Epigraphic,1992,General scholarly discussion,general discussion,3,2,3
@@ -436,7 +436,7 @@ register,jaina,Jaina,2025,Buddhism and Jainism,general discussion,5,4,4
 register,jaina,Jaina,2025,General scholarly discussion,announcement/event,2,1,2
 register,jaina,Jaina,2025,General scholarly discussion,general discussion,1,1,1
 register,jaina,Jaina,2025,History and culture,general discussion,1,1,1
-register,jaina,Jaina,2026,Announcements and events,announcement/event,3,3,3
+register,jaina,Jaina,2026,Announcements and events,announcement/event,4,4,4
 register,jaina,Jaina,2026,Announcements and events,job/position,3,3,3
 register,jaina,Jaina,2026,Buddhism and Jainism,general discussion,8,5,7
 register,jaina,Jaina,2026,General scholarly discussion,general discussion,2,1,2
@@ -491,7 +491,10 @@ register,katha,Kathā,2024,General scholarly discussion,general discussion,1,1,1
 register,katha,Kathā,2025,Bibliographic requests,general discussion,1,1,1
 register,katha,Kathā,2025,General scholarly discussion,general discussion,3,3,3
 register,katha,Kathā,2025,Texts and philology,philological discussion,2,1,1
+register,katha,Kathā,2026,Announcements and events,announcement/event,1,1,1
 register,katha,Kathā,2026,General scholarly discussion,general discussion,1,1,1
+register,katha,Kathā,2026,History and culture,general discussion,1,1,1
+register,katha,Kathā,2026,Texts and philology,general discussion,1,1,1
 register,kavya,Kāvya,1992,General scholarly discussion,general discussion,1,1,1
 register,kavya,Kāvya,1993,General scholarly discussion,general discussion,4,1,3
 register,kavya,Kāvya,1993,Veda and ritual,philological discussion,4,2,3
@@ -743,6 +746,7 @@ register,smrti,Smṛti,2022,General scholarly discussion,general discussion,1,1,
 register,smrti,Smṛti,2022,Texts and philology,philological discussion,1,1,1
 register,smrti,Smṛti,2023,General scholarly discussion,general discussion,2,1,2
 register,smrti,Smṛti,2024,General scholarly discussion,general discussion,2,2,2
+register,smrti,Smṛti,2026,General scholarly discussion,general discussion,2,1,2
 register,sutra,Sūtra,1994,Texts and philology,philological discussion,1,1,1
 register,sutra,Sūtra,1997,Texts and philology,philological discussion,7,7,7
 register,sutra,Sūtra,1997,Veda and ritual,philological discussion,34,18,19
@@ -939,6 +943,7 @@ register,vyakarana,Vyākaraṇa,2024,Announcements and events,announcement/event
 register,vyakarana,Vyākaraṇa,2024,Grammar and linguistics,identification/help request,3,1,3
 register,vyakarana,Vyākaraṇa,2024,Grammar and linguistics,philological discussion,43,6,20
 register,vyakarana,Vyākaraṇa,2026,Announcements and events,announcement/event,2,1,1
+register,vyakarana,Vyākaraṇa,2026,Grammar and linguistics,philological discussion,1,1,1
 register,yajus,Yajurveda,1997,Veda and ritual,general discussion,2,2,2
 register,yajus,Yajurveda,2000,Bibliographic requests,general discussion,1,1,1
 register,yajus,Yajurveda,2001,Veda and ritual,general discussion,1,1,1

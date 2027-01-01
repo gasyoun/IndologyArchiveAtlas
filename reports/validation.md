@@ -2,12 +2,12 @@
 
 ## Coverage
 
-- Months harvested: 431
+- Months harvested: 432
 - First harvested month: 1990-11
-- Last harvested month: 2026-11
-- Messages parsed: 62,531
-- Cleaned message rows: 62,531
-- Threads reconstructed: 24,199
+- Last harvested month: 2026-12
+- Messages parsed: 62,665
+- Cleaned message rows: 62,665
+- Threads reconstructed: 24,248
 
 ## Count Checks
 
@@ -49,15 +49,15 @@
 
 | topic | messages |
 | --- | --- |
-| General scholarly discussion | 45832 |
-| Announcements and events | 2821 |
-| Bibliographic requests | 2618 |
-| History and culture | 2604 |
-| Digital resources and tools | 2454 |
-| Texts and philology | 1980 |
+| General scholarly discussion | 45921 |
+| Announcements and events | 2834 |
+| Bibliographic requests | 2620 |
+| History and culture | 2613 |
+| Digital resources and tools | 2468 |
+| Texts and philology | 1985 |
 | Veda and ritual | 1395 |
-| Manuscripts and epigraphy | 1011 |
-| Grammar and linguistics | 1001 |
+| Manuscripts and epigraphy | 1012 |
+| Grammar and linguistics | 1002 |
 | Buddhism and Jainism | 509 |
 | List administration | 192 |
 | Teaching and pedagogy | 114 |
@@ -81,26 +81,26 @@
 
 ## Author Normalization
 
-- Raw author strings audited: 3,294
-- Author strings needing review: 890
+- Raw author strings audited: 3,303
+- Author strings needing review: 892
 
 | status | raw_author_strings |
 | --- | --- |
-| confirmed | 2271 |
-| needs_review | 890 |
-| inferred | 131 |
+| confirmed | 2277 |
+| needs_review | 892 |
+| inferred | 132 |
 | excluded | 2 |
 
 ## Directed Reply Network
 
-- Directed reply rows: 43,029
-- Resolved directed replies: 37,359
+- Directed reply rows: 43,120
+- Resolved directed replies: 37,444
 
 | confidence | reply_rows |
 | --- | --- |
-| thread_inferred | 22914 |
-| exact_in_reply_to | 14328 |
-| unresolved | 5670 |
+| thread_inferred | 22915 |
+| exact_in_reply_to | 14412 |
+| unresolved | 5676 |
 | references_chain | 117 |
 
 ## Guided Atlas Layers
@@ -110,7 +110,7 @@
 | atlas_timeline.csv | 37 |
 | atlas_topic_profiles.csv | 12 |
 | atlas_list_functions.csv | 44 |
-| atlas_people_summary.csv | 3161 |
+| atlas_people_summary.csv | 3169 |
 | atlas_reply_summary.csv | 4 |
 | case_study_candidates.csv | 250 |
 
@@ -121,7 +121,7 @@
 | reply_confidence_year_counts.csv | 94 |
 | topic_decade_share.csv | 48 |
 | list_function_decade_share.csv | 44 |
-| thread_typology.csv | 24199 |
+| thread_typology.csv | 24248 |
 | case_score_components.csv | 250 |
 | review_queue_summary.csv | 6 |
 | author_participation_cohorts.csv | 15 |
@@ -132,19 +132,19 @@
 
 | table | rows | exists |
 | --- | --- | --- |
-| renou_messages.csv | 62531 | yes |
-| renou_message_matches.csv | 9209 | yes |
-| renou_thread_matches.csv | 3335 | yes |
-| renou_state_summary.csv | 591 | yes |
-| renou_register_summary.csv | 949 | yes |
+| renou_messages.csv | 62665 | yes |
+| renou_message_matches.csv | 9227 | yes |
+| renou_thread_matches.csv | 3342 | yes |
+| renou_state_summary.csv | 593 | yes |
+| renou_register_summary.csv | 954 | yes |
 | renou_coverage.csv | 2 | yes |
 | renou_export_index.csv | 75 | yes |
 | renou_subject_rules.csv | 25 | yes |
 
 | scope | total_rows | matched_rows | matched_percent | source_url |
 | --- | --- | --- | --- | --- |
-| messages | 62531 | 6270 | 10.03 | https://github.com/gasyoun/SanskritLexicography/blob/master/RussianTranslation/RENOU.md |
-| threads | 24199 | 3335 | 13.78 | https://github.com/gasyoun/SanskritLexicography/blob/master/RussianTranslation/RENOU.md |
+| messages | 62665 | 6280 | 10.02 | https://github.com/gasyoun/SanskritLexicography/blob/master/RussianTranslation/RENOU.md |
+| threads | 24248 | 3342 | 13.78 | https://github.com/gasyoun/SanskritLexicography/blob/master/RussianTranslation/RENOU.md |
 
 ## Thread Explorer
 
@@ -173,9 +173,9 @@
 
 | packet | rows | exists |
 | --- | --- | --- |
-| case_review_queue_philological.csv | 37 | yes |
+| case_review_queue_philological.csv | 35 | yes |
 | case_review_queue_infrastructure.csv | 16 | yes |
-| case_review_queue_unassigned.csv | 197 | yes |
+| case_review_queue_unassigned.csv | 199 | yes |
 - Review packet rows total: 250/250
 
 - First review shortlist rows: 25
@@ -188,13 +188,13 @@
 
 | suggested_track | rows |
 | --- | --- |
-| (unassigned) | 197 |
-| philological_substance | 37 |
+| (unassigned) | 199 |
+| philological_substance | 35 |
 | infrastructure_history | 16 |
 
 | curation_status | effective_track | case_type | thread_count |
 | --- | --- | --- | --- |
-| candidate |  | general discussion | 186 |
+| candidate |  | general discussion | 188 |
 | candidate |  | announcement | 3 |
 | candidate |  | bibliographic rescue | 3 |
 | candidate |  | debate/controversy | 3 |
@@ -205,16 +205,16 @@
 | candidate | infrastructure_history | bibliographic rescue | 2 |
 | candidate | infrastructure_history | philological debate | 2 |
 | candidate | philological_substance | identification/help request | 15 |
-| candidate | philological_substance | general discussion | 13 |
-| candidate | philological_substance | philological debate | 7 |
+| candidate | philological_substance | general discussion | 12 |
+| candidate | philological_substance | philological debate | 6 |
 | candidate | philological_substance | philological discussion | 2 |
 
 ## Named Network Summaries
 
 | table | rows | expected_network_type | type_ok | has_self_reply_flag |
 | --- | --- | --- | --- | --- |
-| named_reply_network_summary.csv | 24718 | direct_reply | True | True |
-| named_coparticipation_network_summary.csv | 47354 | co_participation | True |  |
+| named_reply_network_summary.csv | 24785 | direct_reply | True | True |
+| named_coparticipation_network_summary.csv | 47734 | co_participation | True |  |
 
 ## Static Search And Browse
 
@@ -223,15 +223,15 @@
 | file | exists | valid_json_rows |
 | --- | --- | --- |
 | search_threads.json | yes | 250 |
-| search_authors.json | yes | 3161 |
+| search_authors.json | yes | 3169 |
 | search_topics.json | yes | 12 |
 | search_messages_sample.json | yes | 4068 |
 
 - Thread search rows with local page or public archive fallback: 250/250
 - Thread search rows whose curation status matches `curated_case_studies.csv`: 250/250
 
-- Author search rows with topic-count facets: 3,161/3,161
-- Author search rows with list-function facets: 3,161/3,161
+- Author search rows with topic-count facets: 3,169/3,169
+- Author search rows with list-function facets: 3,169/3,169
 
 ## Publication Metadata Layer
 
@@ -240,7 +240,7 @@
 - Datapackage resources listed: 145
 - Datapackage resources with missing local paths: 0
 - Citation metadata generated: yes
-- Unified human review index rows: 1,926
+- Unified human review index rows: 1,928
 - Human review summary generated: yes
 - Interpretive guardrails rows: 7
 - Interpretive guardrails report generated: yes
@@ -266,7 +266,7 @@
 
 ## Flagged Noisy Subjects
 
-- Noisy or list-mechanics-like subjects: 397
+- Noisy or list-mechanics-like subjects: 398
 
 | archive_id | date | author_display | clean_subject | archive_url |
 | --- | --- | --- | --- | --- |

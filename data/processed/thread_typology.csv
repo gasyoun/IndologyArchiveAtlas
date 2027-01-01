@@ -51,6 +51,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 014354,1998,Vicious Debate,General scholarly discussion,general discussion,35,10,33,0.9429
 053620,2020,sources for the idea that reincarnation is a semi-random process?,General scholarly discussion,general discussion,34,16,33,0.9706
 014994,1999,Too Many Postings?,General scholarly discussion,general discussion,34,8,33,0.9706
+062757,2026,Heartbreaking news: Prof Jan Houben,General scholarly discussion,general discussion,33,33,32,0.9697
 039327,2014,Hitler and MLBD,General scholarly discussion,general discussion,33,20,32,0.9697
 018247,1999,Book Review: An Update on AIT (Part 1),General scholarly discussion,general discussion,33,14,31,0.9394
 005576,1996,Official State Languages query,General scholarly discussion,identification/help request,33,13,31,0.9394
@@ -1420,6 +1421,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 056229,2022,Tamil initial vowels with vowel signs,General scholarly discussion,general discussion,8,4,7,0.875
 056268,2022,the late fate of the the Rig Vedic Dyaus Pater?,Veda and ritual,general discussion,8,4,7,0.875
 059963,2024,Collection of Kashmir Shaivite manuscripts in Archive.org,General scholarly discussion,general discussion,8,4,7,0.875
+062737,2026,Complete font family of Arial Unicode MS Devanāgarī,Digital resources and tools,digital resource/tool,8,4,7,0.875
 011027,1998,Books on Yantras,General scholarly discussion,general discussion,8,3,6,0.75
 011705,1998,Samaveda available. (fwd),General scholarly discussion,general discussion,8,3,7,0.875
 014492,1998,Nataraja's Earring,General scholarly discussion,general discussion,8,3,7,0.875
@@ -1480,6 +1482,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 060318,2025,Book announcement: Mirror of Ornaments (Alaṅkāradappaṇō),General scholarly discussion,general discussion,7,7,6,0.8571
 060867,2025,Demise of Professor Edwin Gerow,General scholarly discussion,general discussion,7,7,6,0.8571
 061130,2025,Franklin C. Southworth (1929-2025),General scholarly discussion,general discussion,7,7,6,0.8571
+062752,2026,frustration about peer review efforts going to waste,General scholarly discussion,general discussion,7,7,6,0.8571
 000269,1992,hello,General scholarly discussion,general discussion,7,6,6,0.8571
 000422,1993,MAGIC SQUARES,General scholarly discussion,general discussion,7,6,6,0.8571
 000496,1993,Diacritics for Word Perfect,General scholarly discussion,general discussion,7,6,6,0.8571
@@ -1576,6 +1579,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062191,2026,Sanskrit meter,General scholarly discussion,general discussion,7,6,6,0.8571
 062228,2026,sad news,General scholarly discussion,general discussion,7,6,6,0.8571
 062518,2026,mokṣopāya-ṭīkā by bhāskarakaṇṭha all extant portions now added to Searchable Aggregate Library of Sanskrit,General scholarly discussion,general discussion,7,6,6,0.8571
+062715,2026,Vāmanadatta and the nondual Śaivistes,General scholarly discussion,general discussion,7,6,6,0.8571
 001471,1994,Asian American Policy Review -- Call for Papers,General scholarly discussion,general discussion,7,5,5,0.7143
 002431,1995,uttara-mImAMsA???,General scholarly discussion,general discussion,7,5,6,0.8571
 003175,1995,New Message.,General scholarly discussion,general discussion,7,5,5,0.7143
@@ -1683,6 +1687,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 061926,2026,a question about the āśīrliṅ,General scholarly discussion,identification/help request,7,5,7,1.0
 062438,2026,Publication announcement: Gethin: Mapping a Buddha's Mind,General scholarly discussion,general discussion,7,5,6,0.8571
 062494,2026,mārtāṇḍa,General scholarly discussion,general discussion,7,5,6,0.8571
+062716,2026,Book: Female Patronage and Power in Premodern India,History and culture,general discussion,7,5,6,0.8571
 001720,1995,"Conference-seminar on ""Grammaires indiennes"" in Paris",General scholarly discussion,general discussion,7,4,5,0.7143
 002131,1995,WWW South Asia sites?,History and culture,general discussion,7,4,6,0.8571
 004232,1996,your mail,General scholarly discussion,general discussion,7,4,5,0.7143
@@ -2503,6 +2508,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062148,2026,In memory of Dr Rocco Cestola,General scholarly discussion,general discussion,5,5,4,0.8
 062406,2026,In memoriam: Professor Mandakranta Bose,General scholarly discussion,obituary/memorial,5,5,4,0.8
 062513,2026,Book,General scholarly discussion,general discussion,5,5,4,0.8
+062766,2026,Jan Houben svargatah,General scholarly discussion,general discussion,5,5,4,0.8
 000989,1994,Oral tradition in Tantra,Texts and philology,general discussion,5,4,4,0.8
 001005,1994,Transliteration Macros for WP,Digital resources and tools,digital resource/tool,5,4,3,0.6
 001165,1994,Fonts & Sanskrit courses,General scholarly discussion,general discussion,5,4,4,0.8
@@ -2786,6 +2792,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062265,2026,Imagining Sanskritland Book Announcement,General scholarly discussion,general discussion,5,4,4,0.8
 062385,2026,Query about Kālidāsa,General scholarly discussion,identification/help request,5,4,4,0.8
 062503,2026,Academia.edu,General scholarly discussion,general discussion,5,4,4,0.8
+062697,2026,Photo from Shrikant Bahulkar,General scholarly discussion,general discussion,5,4,4,0.8
 000122,1991,soc.culture.india,History and culture,general discussion,5,3,4,0.8
 001144,1994,napumsaka,General scholarly discussion,general discussion,5,3,4,0.8
 001268,1994,Aryans and Dravidians / Thirumoolar,General scholarly discussion,general discussion,5,3,3,0.6
@@ -3499,6 +3506,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062255,2026,Looking for Vijñānabhikṣu’s Yogavārttika,Bibliographic requests,identification/help request,4,4,3,0.75
 062417,2026,Taittirīya Brāhmaṇa English translations,General scholarly discussion,general discussion,4,4,3,0.75
 062473,2026,"Mourning the स्वर्गवास of Prof. Arvind Sharma (Sept 29, 2026 in Montreal)",General scholarly discussion,general discussion,4,4,4,1.0
+062684,2026,The Sanskrit Library Publications Sale: 30% off through Thursday 26 November,General scholarly discussion,general discussion,4,4,3,0.75
 000031,1991,Calendar conversion,History and culture,general discussion,4,3,3,0.75
 000255,1992,"National scandal: Ganesha being sold as a ""monster""!",General scholarly discussion,general discussion,4,3,3,0.75
 000360,1992,indhist,General scholarly discussion,general discussion,4,3,3,0.75
@@ -4000,6 +4008,8 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062411,2026,looking for article,Bibliographic requests,bibliographic request,4,3,3,0.75
 062460,2026,What is an “Instructional Professor?”,General scholarly discussion,general discussion,4,3,3,0.75
 062531,2026,Date and place of a manuscript,Manuscripts and epigraphy,philological discussion,4,3,4,1.0
+062669,2026,"New publications from Vienna: Torella, Vāmanadatta and Viehbeck et als, Canons, Kanjurs and Collections",General scholarly discussion,general discussion,4,3,3,0.75
+062709,2026,Hindi novel in roman script,General scholarly discussion,general discussion,4,3,3,0.75
 000230,1992,Buddhacarita and Astadhyayi files now available,General scholarly discussion,general discussion,4,2,3,0.75
 000314,1992,Proven Success of the ManjushreeCSX font,Digital resources and tools,digital resource/tool,4,2,3,0.75
 001000,1994,Construction methods for the Sri Yantra,General scholarly discussion,general discussion,4,2,3,0.75
@@ -5411,6 +5421,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062327,2026,Mahābhārata in Devanāgarī,Texts and philology,general discussion,3,3,2,0.6667
 062381,2026,New Publication,General scholarly discussion,announcement/event,3,3,2,0.6667
 062492,2026,depiction of Hiraṇyakaśipu in Orissan art,General scholarly discussion,general discussion,3,3,2,0.6667
+062668,2026,Query: Brahmin presence in Greater Magadha/Kosala at the time of the Buddha,General scholarly discussion,identification/help request,3,3,2,0.6667
 000038,1991,REACH on FTP,General scholarly discussion,general discussion,3,2,2,0.6667
 000047,1991,information,General scholarly discussion,general discussion,3,2,2,0.6667
 000063,1991,Sanskrit Syntax Sangha,Grammar and linguistics,philological discussion,3,2,2,0.6667
@@ -6247,6 +6258,8 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062267,2026,Article by Helene Brunner,General scholarly discussion,general discussion,3,2,2,0.6667
 062270,2026,Book Announcement: The Game of Knowledge,General scholarly discussion,general discussion,3,2,2,0.6667
 062301,2026,Request to forward : Jayadrathay?mala A152/8 (Antonia Ruppel),General scholarly discussion,general discussion,3,2,2,0.6667
+062675,2026,hair's colour in Sanskrit,General scholarly discussion,general discussion,3,2,2,0.6667
+062735,2026,SARIT updates,General scholarly discussion,general discussion,3,2,2,0.6667
 000835,1993,OSHO Centre,General scholarly discussion,general discussion,3,1,2,0.6667
 001688,1994,I would like to know if you can elaborate upon the,General scholarly discussion,general discussion,3,1,2,0.6667
 001986,1995,info please,General scholarly discussion,general discussion,3,1,2,0.6667
@@ -9614,6 +9627,10 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062487,2026,studia Iranica,General scholarly discussion,general discussion,2,2,1,0.5
 062510,2026,New publication: Paths to Liberation in Hindu Traditions,General scholarly discussion,announcement/event,2,2,1,0.5
 062538,2026,Inauguration of the BIBLIOTECA INDIA and ASIA (a wonderful resource) at the University of Malaga this Friday 23.10,History and culture,general discussion,2,2,1,0.5
+062679,2026,New Dharmamitra OCR Model available,Digital resources and tools,digital resource/tool,2,2,1,0.5
+062689,2026,A visualisation of the evolution of a text,Texts and philology,philological discussion,2,2,1,0.5
+062713,2026,Resource Library for Dharmaśāstra Studies,General scholarly discussion,general discussion,2,2,1,0.5
+062746,2026,Book Award for Anand Venkatkrishnan's Love in the Time of Scholarship,General scholarly discussion,general discussion,2,2,1,0.5
 000108,1991,,General scholarly discussion,general discussion,2,1,1,0.5
 000125,1991,Availability of NetNews on VMS and VM,General scholarly discussion,general discussion,2,1,1,0.5
 000153,1991,Nagari or not?,General scholarly discussion,general discussion,2,1,1,0.5
@@ -10427,6 +10444,7 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062432,2026,Article PDF request,Bibliographic requests,bibliographic request,2,1,1,0.5
 062483,2026,"Second CFP - 9th International Sanskrit Computational Linguistics Symposium (9th ISCLS), Deccan College - Pune, 20-22 January 2027",Announcements and events,announcement/event,2,1,1,0.5
 062490,2026,Das Sūtra von den vier Ständen,Texts and philology,philological discussion,2,1,1,0.5
+062686,2026,"PDF Request: Ridgeon ""Shaggy or Shaved""",Bibliographic requests,bibliographic request,2,1,1,0.5
 000005,1990,Welcome to the new INDOLOGY list.,General scholarly discussion,general discussion,1,1,0,0.0
 000006,1990,Job opening (Ashmolean Museum),Announcements and events,job/position,1,1,0,0.0
 000007,1990,Word processing in Indian languages,General scholarly discussion,general discussion,1,1,0,0.0
@@ -24198,3 +24216,34 @@ thread_root_id,year,thread_subject,primary_topic,list_function,message_count,aut
 062543,2026,"Deadline Extended - Final CFP - 9th International Sanskrit Computational Linguistics Symposium (9th ISCLS), Deccan College - Pune, 20-22 January 2027",Announcements and events,announcement/event,1,1,0,0.0
 062544,2026,BibTeX bibliography manager,General scholarly discussion,general discussion,1,1,0,0.0
 062601,2026,Question on e-Conference/e-Tourist Visas for India,Announcements and events,announcement/event,1,1,1,1.0
+062678,2026,"My papers available on-line, and matched donations in December",General scholarly discussion,general discussion,1,1,0,0.0
+062681,2026,"UBC Sanskrit Symposium (online): Reading Around Kshemendra (Dec 10-13, 2026)",Announcements and events,announcement/event,1,1,0,0.0
+062682,2026,Rocher Postdoc Application Due in January 15,Announcements and events,job/position,1,1,0,0.0
+062683,2026,Publication announcement: 'Saṅgha in Society: Historiography of the Functional Dimensions of Indian Monastic Buddhism',General scholarly discussion,general discussion,1,1,0,0.0
+062685,2026,New book collection: Bibliothèque indienne,General scholarly discussion,general discussion,1,1,0,0.0
+062688,2026,Call for Translation Articles,Texts and philology,philological discussion,1,1,0,0.0
+062691,2026,"Lecture: Stories of a Caṇḍāla Hero: Exploring Possibilities of a Counter Epic, Chandrabhan Yadav, Dec 10",Announcements and events,announcement/event,1,1,0,0.0
+062692,2026,KCHR Webinar - The Isis Temple at Berenikе: A Microcosm of Mediterranean-Indian Ocean Interconnectedness,Announcements and events,announcement/event,1,1,0,0.0
+062693,2026,Latest JPTS Volume Published (vol. 37),General scholarly discussion,general discussion,1,1,0,0.0
+062694,2026,"Call for Applications for a Tenure-Track Faculty Position in Asian Studies at Tel Aviv University– India, Japan, China, and Korea",Announcements and events,job/position,1,1,0,0.0
+062695,2026,Online Talk Tomorrow (10 Dec): Arun Asokan – 'Thingking: Socio-Material Matters of Mathematical Knowledge in Wood Calculation in Premodern Indian Treatises' (MPIWG),Digital resources and tools,digital resource/tool,1,1,0,0.0
+062696,2026,Call for Papers: Jain Studies Panel – ECSAS 2027,Announcements and events,announcement/event,1,1,0,0.0
+062703,2026,ECSAS: Call for Papers,Announcements and events,announcement/event,1,1,0,0.0
+062705,2026,"Call for Papers: Persianate Hinduism Panel, ECSAS 2027",Announcements and events,announcement/event,1,1,0,0.0
+062707,2026,"CfP: ECSAS 2027 | ""Regulation, Subversion, and the In-Between: (Un)Making Sexuality in Pre/Modern South Asia""",Announcements and events,announcement/event,1,1,0,0.0
+062708,2026,"ECSAS Panel ""Inter-sectarian dynamics in Textual Representation""",General scholarly discussion,general discussion,1,1,0,0.0
+062710,2026,"Manuscribe - Complete workflow from Witness, Manuscript OCR, Diplomatic Edition to Critical Edition",Digital resources and tools,digital resource/tool,1,1,0,0.0
+062711,2026,Grammatica sanscrita pāṇiniana: in italiano l’opera di P.-S. Filliozat (Publication of Filliozat's Sanskrit grammar in Italian),Grammar and linguistics,philological discussion,1,1,0,0.0
+062712,2026,"Two positions (Postdoc in East Asian Studies; Digital Humanist): ERC MANTRATANTRAM, EPHE-PSL Paris",Announcements and events,job/position,1,1,0,0.0
+062719,2026,Call for papers - ERC MANTRATANTRAM conference in Paris (2–4 June 2027),Announcements and events,announcement/event,1,1,0,0.0
+062722,2026,Samsaadhanii Praveshika: Learning Sanskrit using Computational Tools - Registration is open now,General scholarly discussion,general discussion,1,1,0,0.0
+062728,2026,"New Resource: MITRA-lexicon, lexica of translation attestations across Sanskrit, Tibetan, Chinese, and English",Texts and philology,philological discussion,1,1,0,0.0
+062730,2026,Announcing the new Haṭha Yoga Project collection within the Muktabodha Digital library,Digital resources and tools,digital resource/tool,1,1,0,0.0
+062733,2026,Searching eGangotri manuscript collections,Manuscripts and epigraphy,philological discussion,1,1,0,0.0
+062734,2026,"Two positions in the DFG Emmy Noether Research Group CRAFT, Hamburg",General scholarly discussion,general discussion,1,1,0,0.0
+062743,2026,"ISCLS 2027 - Registration Open - 20-22 January 2027, Deccan College, Pune, India",History and culture,general discussion,1,1,0,0.0
+062750,2026,"The India Centre Newsletter: Vol. 2, Issue 2 (December 2026)",History and culture,general discussion,1,1,0,0.0
+062751,2026,J. Walters PhD diss. Rethinking Buddhist Missions,Announcements and events,job/position,1,1,0,0.0
+062755,2026,Two news stories dealing with South Asian Pre-History,History and culture,general discussion,1,1,0,0.0
+062795,2026,Postdoc position,Announcements and events,job/position,1,1,0,0.0
+062799,2026,(no subject),General scholarly discussion,general discussion,1,1,0,0.0

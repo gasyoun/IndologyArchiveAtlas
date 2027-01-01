@@ -11,8 +11,8 @@ register,bhasya,Bhāṣya,summary,data/processed/renou_register_bhasya_summary.c
 register,brahmana,Brāhmaṇa,messages,data/processed/renou_register_brahmana_messages.csv,98
 register,brahmana,Brāhmaṇa,threads,data/processed/renou_register_brahmana_threads.csv,49
 register,brahmana,Brāhmaṇa,summary,data/processed/renou_register_brahmana_summary.csv,24
-register,epic,Epic,messages,data/processed/renou_register_epic_messages.csv,579
-register,epic,Epic,threads,data/processed/renou_register_epic_threads.csv,342
+register,epic,Epic,messages,data/processed/renou_register_epic_messages.csv,581
+register,epic,Epic,threads,data/processed/renou_register_epic_threads.csv,344
 register,epic,Epic,summary,data/processed/renou_register_epic_summary.csv,109
 register,epig,Epigraphic,messages,data/processed/renou_register_epig_messages.csv,356
 register,epig,Epigraphic,threads,data/processed/renou_register_epig_threads.csv,209
@@ -20,15 +20,15 @@ register,epig,Epigraphic,summary,data/processed/renou_register_epig_summary.csv,
 register,hors_inde,Outside India,messages,data/processed/renou_register_hors_inde_messages.csv,13
 register,hors_inde,Outside India,threads,data/processed/renou_register_hors_inde_threads.csv,12
 register,hors_inde,Outside India,summary,data/processed/renou_register_hors_inde_summary.csv,5
-register,jaina,Jaina,messages,data/processed/renou_register_jaina_messages.csv,370
-register,jaina,Jaina,threads,data/processed/renou_register_jaina_threads.csv,293
+register,jaina,Jaina,messages,data/processed/renou_register_jaina_messages.csv,371
+register,jaina,Jaina,threads,data/processed/renou_register_jaina_threads.csv,294
 register,jaina,Jaina,summary,data/processed/renou_register_jaina_summary.csv,101
 register,karika,Kārikā,messages,data/processed/renou_register_karika_messages.csv,17
 register,karika,Kārikā,threads,data/processed/renou_register_karika_threads.csv,8
 register,karika,Kārikā,summary,data/processed/renou_register_karika_summary.csv,3
-register,katha,Kathā,messages,data/processed/renou_register_katha_messages.csv,174
-register,katha,Kathā,threads,data/processed/renou_register_katha_threads.csv,115
-register,katha,Kathā,summary,data/processed/renou_register_katha_summary.csv,49
+register,katha,Kathā,messages,data/processed/renou_register_katha_messages.csv,177
+register,katha,Kathā,threads,data/processed/renou_register_katha_threads.csv,118
+register,katha,Kathā,summary,data/processed/renou_register_katha_summary.csv,52
 register,kavya,Kāvya,messages,data/processed/renou_register_kavya_messages.csv,527
 register,kavya,Kāvya,threads,data/processed/renou_register_kavya_threads.csv,257
 register,kavya,Kāvya,summary,data/processed/renou_register_kavya_summary.csv,103
@@ -41,9 +41,9 @@ register,purana,Purāṇa,summary,data/processed/renou_register_purana_summary.c
 register,rgveda,Ṛgveda,messages,data/processed/renou_register_rgveda_messages.csv,524
 register,rgveda,Ṛgveda,threads,data/processed/renou_register_rgveda_threads.csv,284
 register,rgveda,Ṛgveda,summary,data/processed/renou_register_rgveda_summary.csv,62
-register,smrti,Smṛti,messages,data/processed/renou_register_smrti_messages.csv,77
-register,smrti,Smṛti,threads,data/processed/renou_register_smrti_threads.csv,41
-register,smrti,Smṛti,summary,data/processed/renou_register_smrti_summary.csv,23
+register,smrti,Smṛti,messages,data/processed/renou_register_smrti_messages.csv,79
+register,smrti,Smṛti,threads,data/processed/renou_register_smrti_threads.csv,42
+register,smrti,Smṛti,summary,data/processed/renou_register_smrti_summary.csv,24
 register,sutra,Sūtra,messages,data/processed/renou_register_sutra_messages.csv,111
 register,sutra,Sūtra,threads,data/processed/renou_register_sutra_threads.csv,69
 register,sutra,Sūtra,summary,data/processed/renou_register_sutra_summary.csv,26
@@ -53,24 +53,24 @@ register,tantra,Tantra,summary,data/processed/renou_register_tantra_summary.csv,
 register,upanisad,Upaniṣad,messages,data/processed/renou_register_upanisad_messages.csv,145
 register,upanisad,Upaniṣad,threads,data/processed/renou_register_upanisad_threads.csv,80
 register,upanisad,Upaniṣad,summary,data/processed/renou_register_upanisad_summary.csv,29
-register,vyakarana,Vyākaraṇa,messages,data/processed/renou_register_vyakarana_messages.csv,649
-register,vyakarana,Vyākaraṇa,threads,data/processed/renou_register_vyakarana_threads.csv,324
-register,vyakarana,Vyākaraṇa,summary,data/processed/renou_register_vyakarana_summary.csv,81
+register,vyakarana,Vyākaraṇa,messages,data/processed/renou_register_vyakarana_messages.csv,650
+register,vyakarana,Vyākaraṇa,threads,data/processed/renou_register_vyakarana_threads.csv,325
+register,vyakarana,Vyākaraṇa,summary,data/processed/renou_register_vyakarana_summary.csv,82
 register,yajus,Yajurveda,messages,data/processed/renou_register_yajus_messages.csv,24
 register,yajus,Yajurveda,threads,data/processed/renou_register_yajus_threads.csv,13
 register,yajus,Yajurveda,summary,data/processed/renou_register_yajus_summary.csv,9
-state,I,Vedic,messages,data/processed/renou_state_i_messages.csv,1535
-state,I,Vedic,threads,data/processed/renou_state_i_threads.csv,877
+state,I,Vedic,messages,data/processed/renou_state_i_messages.csv,1538
+state,I,Vedic,threads,data/processed/renou_state_i_threads.csv,878
 state,I,Vedic,summary,data/processed/renou_state_i_summary.csv,148
-state,II,Pāṇinian,messages,data/processed/renou_state_ii_messages.csv,724
-state,II,Pāṇinian,threads,data/processed/renou_state_ii_threads.csv,365
-state,II,Pāṇinian,summary,data/processed/renou_state_ii_summary.csv,91
-state,III,Epic & prolongements,messages,data/processed/renou_state_iii_messages.csv,1237
-state,III,Epic & prolongements,threads,data/processed/renou_state_iii_threads.csv,645
-state,III,Epic & prolongements,summary,data/processed/renou_state_iii_summary.csv,141
-state,IV,Classical,messages,data/processed/renou_state_iv_messages.csv,335
-state,IV,Classical,threads,data/processed/renou_state_iv_threads.csv,184
+state,II,Pāṇinian,messages,data/processed/renou_state_ii_messages.csv,725
+state,II,Pāṇinian,threads,data/processed/renou_state_ii_threads.csv,366
+state,II,Pāṇinian,summary,data/processed/renou_state_ii_summary.csv,92
+state,III,Epic & prolongements,messages,data/processed/renou_state_iii_messages.csv,1240
+state,III,Epic & prolongements,threads,data/processed/renou_state_iii_threads.csv,647
+state,III,Epic & prolongements,summary,data/processed/renou_state_iii_summary.csv,142
+state,IV,Classical,messages,data/processed/renou_state_iv_messages.csv,336
+state,IV,Classical,threads,data/processed/renou_state_iv_threads.csv,185
 state,IV,Classical,summary,data/processed/renou_state_iv_summary.csv,70
-state,V,Buddhist / Jaina,messages,data/processed/renou_state_v_messages.csv,758
-state,V,Buddhist / Jaina,threads,data/processed/renou_state_v_threads.csv,536
+state,V,Buddhist / Jaina,messages,data/processed/renou_state_v_messages.csv,759
+state,V,Buddhist / Jaina,threads,data/processed/renou_state_v_threads.csv,537
 state,V,Buddhist / Jaina,summary,data/processed/renou_state_v_summary.csv,141

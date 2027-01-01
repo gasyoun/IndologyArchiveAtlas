@@ -1,30 +1,30 @@
 raw_author,normalized_author,author_id,status,confidence,evidence,first_seen,last_seen,message_count,unique_subject_count
-Dominik Wujastyk,Dominik Wujastyk,indology-author-59d4728d55,confirmed,1.0,exact normalized display-name group,1990-11-23T09:47:58+00:00,2026-10-21T20:26:46+00:00,3430,2714
-Madhav Deshpande,Madhav Deshpande,indology-author-c5f809d9dd,confirmed,1.0,exact normalized display-name group,1994-10-30T21:51:51+00:00,2026-10-19T21:31:39+00:00,1910,1087
+Dominik Wujastyk,Dominik Wujastyk,indology-author-59d4728d55,confirmed,1.0,exact normalized display-name group,1990-11-23T09:47:58+00:00,2026-12-29T17:42:22+00:00,3439,2721
+Madhav Deshpande,Madhav Deshpande,indology-author-c5f809d9dd,confirmed,1.0,exact normalized display-name group,1994-10-30T21:51:51+00:00,2026-12-29T14:19:19+00:00,1912,1089
 N. Ganesan,N. Ganesan,indology-author-a14327ff59,confirmed,1.0,exact normalized display-name group,1997-09-11T08:34:42+00:00,2001-04-17T08:19:12+00:00,1126,779
-Harry Spier,Harry Spier,indology-author-87d25b6557,confirmed,1.0,exact normalized display-name group,1999-02-12T23:35:54+00:00,2026-10-19T13:09:35+00:00,1059,675
-Nagaraj Paturi,Nagaraj Paturi,indology-author-c3dd606c0a,confirmed,1.0,exact normalized display-name group,2014-06-11T18:38:15+00:00,2026-10-07T17:01:58+00:00,836,391
-Matthew Kapstein,Matthew Kapstein,indology-author-af2502595c,confirmed,1.0,exact normalized display-name group,2001-11-28T00:44:38+00:00,2026-10-19T21:50:31+00:00,821,549
+Harry Spier,Harry Spier,indology-author-87d25b6557,confirmed,1.0,exact normalized display-name group,1999-02-12T23:35:54+00:00,2026-12-23T20:24:01+00:00,1065,680
+Nagaraj Paturi,Nagaraj Paturi,indology-author-c3dd606c0a,confirmed,1.0,exact normalized display-name group,2014-06-11T18:38:15+00:00,2026-12-29T12:12:13+00:00,838,393
+Matthew Kapstein,Matthew Kapstein,indology-author-af2502595c,confirmed,1.0,exact normalized display-name group,2001-11-28T00:44:38+00:00,2026-12-29T10:54:15+00:00,823,551
 Lars Martin Fosse,Lars Martin Fosse,indology-author-f30725b401,confirmed,1.0,exact normalized display-name group,1992-11-11T21:39:47+00:00,2016-03-17T17:30:48+00:00,784,625
-Sudalaimuthu Palaniappan,Sudalaimuthu Palaniappan,indology-author-2bf0a0c4a4,confirmed,1.0,exact normalized display-name group,1997-09-11T04:50:58+00:00,2026-10-14T04:10:29+00:00,780,577
+Sudalaimuthu Palaniappan,Sudalaimuthu Palaniappan,indology-author-2bf0a0c4a4,confirmed,1.0,exact normalized display-name group,1997-09-11T04:50:58+00:00,2026-12-28T17:48:21+00:00,781,578
 Allen W Thrasher,Allen W Thrasher,indology-author-8fe1a806cf,confirmed,1.0,exact normalized display-name group,1997-08-13T15:04:34+00:00,2010-04-30T18:31:28+00:00,603,502
 Vidyasankar Sundaresan,Vidyasankar Sundaresan,indology-author-4deee72b6e,confirmed,1.0,exact normalized display-name group,1995-08-31T01:12:00+00:00,2001-03-13T14:04:01+00:00,574,465
+Christophe Vielle,Christophe Vielle,indology-author-617866ed1c,confirmed,1.0,exact normalized display-name group,2002-10-09T16:26:52+00:00,2026-12-09T12:04:59+00:00,561,457
 Jan E.M. Houben,Jan E.M. Houben,indology-author-f4e79109c4,confirmed,1.0,exact normalized display-name group,1997-08-06T14:31:22+00:00,2026-07-15T11:46:13+00:00,561,451
-Christophe Vielle,Christophe Vielle,indology-author-617866ed1c,confirmed,1.0,exact normalized display-name group,2002-10-09T16:26:52+00:00,2026-10-20T07:45:34+00:00,560,456
 Dipak Bhattacharya,Dipak Bhattacharya,indology-author-00b11504eb,confirmed,1.0,exact normalized display-name group,2008-06-10T04:29:30+00:00,2018-02-22T04:24:18+00:00,549,394
-Jonathan Silk,Jonathan Silk,indology-author-550a0c6084,confirmed,1.0,exact normalized display-name group,1999-02-02T21:01:24+00:00,2026-10-19T15:52:28+00:00,532,447
-Arlo Griffiths,Arlo Griffiths,indology-author-9a68bc0d00,confirmed,1.0,exact normalized display-name group,1998-01-06T22:01:32+00:00,2026-10-09T07:49:14+00:00,517,449
+Jonathan Silk,Jonathan Silk,indology-author-550a0c6084,confirmed,1.0,exact normalized display-name group,1999-02-02T21:01:24+00:00,2026-12-16T08:15:22+00:00,533,448
+Arlo Griffiths,Arlo Griffiths,indology-author-9a68bc0d00,confirmed,1.0,exact normalized display-name group,1998-01-06T22:01:32+00:00,2026-12-27T07:52:08+00:00,518,450
 Michael Witzel,Michael Witzel,indology-author-63d155bdc5,confirmed,1.0,exact normalized display-name group,1995-09-10T20:08:18+00:00,2016-05-03T16:16:30+00:00,507,429
 Artur Karp,Artur Karp,indology-author-5a2e9fc9b9,confirmed,1.0,exact normalized display-name group,1998-09-20T18:43:43+00:00,2021-09-25T14:30:57+00:00,465,289
 George Thompson,George Thompson,indology-author-c6c9e78b5c,confirmed,1.0,exact normalized display-name group,1997-01-01T09:21:45+00:00,2020-05-07T18:17:14+00:00,446,335
 Swaminathan Madhuresan,Swaminathan Madhuresan,indology-author-2dd5ca0744,confirmed,1.0,exact normalized display-name group,1999-01-06T23:26:54+00:00,2001-04-17T13:39:50+00:00,409,357
-Martin Gansten,Martin Gansten,indology-author-c3c13788e1,confirmed,1.0,exact normalized display-name group,1997-12-06T14:37:02+00:00,2026-10-19T07:30:48+00:00,391,249
+Martin Gansten,Martin Gansten,indology-author-c3c13788e1,confirmed,1.0,exact normalized display-name group,1997-12-06T14:37:02+00:00,2026-12-03T08:18:05+00:00,393,251
 David Magier,David Magier,indology-author-b64d65c9b5,confirmed,1.0,exact normalized display-name group,1991-02-15T14:39:34+00:00,2017-10-03T15:16:55+00:00,354,321
 Walter Slaje,Walter Slaje,indology-author-b54b884124,confirmed,1.0,exact normalized display-name group,1997-06-04T09:59:04+00:00,2026-04-17T10:42:28+00:00,348,246
 Patrick Olivelle,Patrick Olivelle,indology-author-3f9c2f535d,confirmed,1.0,exact normalized display-name group,2001-08-29T11:41:45+00:00,2026-10-13T20:50:55+00:00,333,235
 Ashok Aklujkar,Ashok Aklujkar,indology-author-4653ee6422,confirmed,1.0,exact normalized display-name group,1997-01-19T16:39:16+00:00,2019-05-23T03:47:38+00:00,328,275
+Robert Zydenbos,Robert Zydenbos,indology-author-8e2a6ffe31,confirmed,1.0,exact normalized display-name group,1998-03-23T04:47:49+00:00,2026-12-31T15:15:19+00:00,308,250
 Stephen Hodge,Stephen Hodge,indology-author-cb8c925700,confirmed,1.0,exact normalized display-name group,1999-09-26T10:00:36+00:00,2013-06-04T17:51:27+00:00,306,230
-Robert Zydenbos,Robert Zydenbos,indology-author-8e2a6ffe31,confirmed,1.0,exact normalized display-name group,1998-03-23T04:47:49+00:00,2025-05-15T01:36:24+00:00,305,247
 "Olivelle, J P","Olivelle, J P",indology-author-ed2b2e4798,confirmed,1.0,exact normalized display-name group,2016-02-23T13:23:56+00:00,2022-09-30T13:58:11+00:00,292,130
 DEVARAKONDA VENKATA NARAYANA SARMA,DEVARAKONDA VENKATA NARAYANA SARMA,indology-author-277b3774d8,confirmed,1.0,exact normalized display-name group,1997-05-09T13:04:15+00:00,1999-03-07T22:11:15+00:00,282,221
 David and Nancy Reigle,David and Nancy Reigle,indology-author-fa3b89faff,confirmed,1.0,exact normalized display-name group,2015-05-12T00:25:00+00:00,2026-10-07T16:55:40+00:00,280,174
@@ -32,11 +32,11 @@ Howard Resnick,Howard Resnick,indology-author-54075ba9e0,confirmed,1.0,exact nor
 Elliot Stern,Elliot Stern,indology-author-af3c232b78,confirmed,1.0,exact normalized display-name group,1997-01-29T07:58:10+00:00,2026-06-20T17:18:41+00:00,251,198
 alakendu das,alakendu das,indology-author-9a0120dbbb,confirmed,1.0,exact normalized display-name group,2011-11-23T14:59:56+00:00,2023-10-31T19:07:12+00:00,251,171
 "Tieken, H.J.H.","Tieken, H.J.H.",indology-author-2aa42e0a57,confirmed,1.0,exact normalized display-name group,2001-09-17T17:03:56+00:00,2021-09-06T10:36:53+00:00,250,189
-Birgit Kellner,Birgit Kellner,indology-author-c2e5322986,confirmed,1.0,exact normalized display-name group,1996-01-26T21:12:12+00:00,2026-06-20T16:32:28+00:00,247,230
+Birgit Kellner,Birgit Kellner,indology-author-c2e5322986,confirmed,1.0,exact normalized display-name group,1996-01-26T21:12:12+00:00,2026-12-02T17:11:52+00:00,249,231
 Krishnaprasad G,Krishnaprasad G,indology-author-3b5492e8cf,confirmed,1.0,exact normalized display-name group,2015-07-12T06:32:26+00:00,2022-04-28T17:53:49+00:00,241,155
 Venkatraman Iyer,Venkatraman Iyer,indology-author-5825b6ee28,confirmed,1.0,exact normalized display-name group,1999-02-19T03:27:04+00:00,2001-04-15T18:23:55+00:00,236,207
 Dan Lusthaus,Dan Lusthaus,indology-author-dc3db21c46,confirmed,1.0,exact normalized display-name group,1997-01-09T20:24:54+00:00,2026-09-18T13:30:42+00:00,235,175
-McComas Taylor,McComas Taylor,indology-author-350be20771,confirmed,1.0,exact normalized display-name group,2003-03-13T07:21:25+00:00,2026-08-27T00:09:08+00:00,234,226
+McComas Taylor,McComas Taylor,indology-author-350be20771,confirmed,1.0,exact normalized display-name group,2003-03-13T07:21:25+00:00,2026-12-29T10:41:28+00:00,235,227
 patrick mccartney,patrick mccartney,indology-author-88ed3b027e,confirmed,1.0,exact normalized display-name group,2010-04-20T08:32:18+00:00,2026-09-16T06:42:28+00:00,233,169
 Luis Gonzalez-Reimann,Luis Gonzalez-Reimann,indology-author-d21d0424bd,confirmed,1.0,exact normalized display-name group,1996-09-02T00:56:20+00:00,2021-01-11T03:08:52+00:00,227,199
 Roland Steiner,Roland Steiner,indology-author-1c3ef64a4f,confirmed,1.0,exact normalized display-name group,1997-02-11T14:35:27+00:00,2026-09-03T10:27:46+00:00,227,191
@@ -44,35 +44,35 @@ Valerie J Roebuck,Valerie J Roebuck,indology-author-67f9cf0ba2,confirmed,1.0,exa
 "Gruenendahl, Reinhold","Gruenendahl, Reinhold",indology-author-7f8ced386e,confirmed,1.0,exact normalized display-name group,2008-02-08T12:34:37+00:00,2022-07-29T13:04:25+00:00,218,195
 Jean-Luc Chevillard,Jean-Luc Chevillard,indology-author-b5b26cf6da,confirmed,1.0,exact normalized display-name group,1996-04-03T11:56:10+00:00,2026-07-27T11:25:33+00:00,217,169
 George Hart,George Hart,indology-author-5116ca13b0,confirmed,1.0,exact normalized display-name group,2001-08-27T16:14:31+00:00,2023-03-24T19:47:45+00:00,213,171
-"Hock, Hans Henrich","Hock, Hans Henrich",indology-author-2e8aa87a2b,confirmed,1.0,exact normalized display-name group,2011-11-26T23:47:34+00:00,2026-09-14T21:37:17+00:00,212,154
+"Hock, Hans Henrich","Hock, Hans Henrich",indology-author-2e8aa87a2b,confirmed,1.0,exact normalized display-name group,2011-11-26T23:47:34+00:00,2026-12-10T03:02:55+00:00,213,155
 "Lubin, Tim","Lubin, Tim",indology-author-c2d3e6c750,confirmed,1.0,exact normalized display-name group,2009-08-22T01:47:18+00:00,2026-08-03T22:54:43+00:00,211,161
 Paul Kekai Manansala,Paul Kekai Manansala,indology-author-b121009083,confirmed,1.0,exact normalized display-name group,1997-01-24T23:51:00+00:00,2000-12-16T16:36:22+00:00,210,149
 Dean Michael Anderson,Dean Michael Anderson,indology-author-912b42851a,confirmed,1.0,exact normalized display-name group,2008-10-12T11:58:44+00:00,2022-09-29T19:33:17+00:00,199,135
+Peter Wyzlic,Peter Wyzlic,indology-author-37916c64ae,confirmed,1.0,exact normalized display-name group,1997-09-16T21:42:03+00:00,2026-12-23T23:50:36+00:00,199,192
 Steve Farmer,Steve Farmer,indology-author-f886fa3ec4,confirmed,1.0,exact normalized display-name group,2000-03-09T04:08:26+00:00,2025-03-10T18:45:35+00:00,199,151
-Peter Wyzlic,Peter Wyzlic,indology-author-37916c64ae,confirmed,1.0,exact normalized display-name group,1997-09-16T21:42:03+00:00,2026-08-19T14:52:16+00:00,198,191
 Allen Thrasher,Allen Thrasher,indology-author-9913bae31d,confirmed,1.0,exact normalized display-name group,1995-08-30T17:00:56+00:00,2021-12-31T06:32:47+00:00,197,181
 Enrica Garzilli,Enrica Garzilli,indology-author-d71d1074f9,confirmed,1.0,exact normalized display-name group,1994-11-14T22:49:53+00:00,2014-04-22T19:05:09+00:00,187,171
 S Krishna,S Krishna,indology-author-045f340787,confirmed,1.0,exact normalized display-name group,1997-05-08T08:36:00+00:00,2000-06-28T07:21:03+00:00,180,156
 Stefan Baums,Stefan Baums,indology-author-cfd664094d,confirmed,1.0,exact normalized display-name group,1998-03-08T20:32:02+00:00,2025-09-24T10:07:33+00:00,174,138
+Asko Parpola,Asko Parpola,indology-author-671fc2f8c1,confirmed,1.0,exact normalized display-name group,1997-12-01T14:59:27+00:00,2026-12-29T11:50:02+00:00,173,162
 Lubomír Ondračka,Lubomír Ondračka,indology-author-d39fd77722,confirmed,1.0,exact normalized display-name group,2017-04-02T21:40:52+00:00,2026-09-22T13:35:07+00:00,173,146
-Asko Parpola,Asko Parpola,indology-author-671fc2f8c1,confirmed,1.0,exact normalized display-name group,1997-12-01T14:59:27+00:00,2026-09-21T14:38:11+00:00,171,160
 nanda chandran,nanda chandran,indology-author-1b5619adb7,confirmed,1.0,exact normalized display-name group,1999-02-08T16:55:33+00:00,2000-11-01T03:52:04+00:00,171,145
 Vishal Agarwal,Vishal Agarwal,indology-author-b29b6e8f58,confirmed,1.0,exact normalized display-name group,1999-04-02T21:44:31+00:00,2000-04-23T13:54:11+00:00,168,134
 Klaus Karttunen,Klaus Karttunen,indology-author-7711f8ec42,confirmed,1.0,exact normalized display-name group,1996-10-15T14:36:41+00:00,2017-11-06T12:24:17+00:00,167,159
-Jesse Knutson,Jesse Knutson,indology-author-27338efc7a,confirmed,1.0,exact normalized display-name group,2014-05-15T19:26:53+00:00,2026-10-16T19:07:46+00:00,156,108
+Jesse Knutson,Jesse Knutson,indology-author-27338efc7a,confirmed,1.0,exact normalized display-name group,2014-05-15T19:26:53+00:00,2026-12-15T18:59:59+00:00,157,109
 Richard Salomon,Richard Salomon,indology-author-583c2583f1,confirmed,1.0,exact normalized display-name group,1993-05-04T21:32:49+00:00,2016-11-10T00:14:19+00:00,156,142
 Mrinal Kaul,Mrinal Kaul,indology-author-bc329238b2,confirmed,1.0,exact normalized display-name group,2008-08-26T15:54:38+00:00,2026-08-30T17:09:29+00:00,153,123
 Herman Tull,Herman Tull,indology-author-e395067c4d,confirmed,1.0,exact normalized display-name group,2002-12-07T23:08:17+00:00,2026-03-22T15:50:13+00:00,151,135
+James Hartzell,James Hartzell,indology-author-c20ca3cff4,confirmed,1.0,exact normalized display-name group,2007-12-15T05:09:07+00:00,2026-12-09T07:13:06+00:00,150,108
 Andrew Ollett,Andrew Ollett,indology-author-ed163b7eac,confirmed,1.0,exact normalized display-name group,2009-07-11T16:28:44+00:00,2026-09-30T02:02:53+00:00,149,134
-James Hartzell,James Hartzell,indology-author-c20ca3cff4,confirmed,1.0,exact normalized display-name group,2007-12-15T05:09:07+00:00,2021-07-14T15:25:10+00:00,149,107
-Dhaval Patel,Dhaval Patel,indology-author-aeb30ee0a9,confirmed,1.0,exact normalized display-name group,2017-10-14T03:39:14+00:00,2026-04-30T05:46:57+00:00,143,122
+Dhaval Patel,Dhaval Patel,indology-author-aeb30ee0a9,confirmed,1.0,exact normalized display-name group,2017-10-14T03:39:14+00:00,2026-12-11T10:37:05+00:00,144,123
 Paolo Eugenio Rosati,Paolo Eugenio Rosati,indology-author-0bf4fd13c1,confirmed,1.0,exact normalized display-name group,2015-04-15T20:17:46+00:00,2022-06-07T15:39:17+00:00,142,82
 Vidhyanath Rao,Vidhyanath Rao,indology-author-61d844ab11,confirmed,1.0,exact normalized display-name group,1996-11-08T01:16:13+00:00,2001-04-13T08:20:27+00:00,142,125
+Antonia Ruppel,Antonia Ruppel,indology-author-708246b697,confirmed,1.0,exact normalized display-name group,2014-02-20T20:16:21+00:00,2026-12-29T19:02:18+00:00,138,104
 Stella Sandahl,Stella Sandahl,indology-author-1c9cd6db37,confirmed,1.0,exact normalized display-name group,2003-01-20T07:45:40+00:00,2021-05-12T15:34:27+00:00,137,118
-Antonia Ruppel,Antonia Ruppel,indology-author-708246b697,confirmed,1.0,exact normalized display-name group,2014-02-20T20:16:21+00:00,2026-10-10T13:07:02+00:00,136,102
 Narayan S. Raja,Narayan S. Raja,indology-author-b7b7f69d1c,confirmed,1.0,exact normalized display-name group,1995-01-11T17:40:22+00:00,2000-08-18T15:55:34+00:00,134,118
 Rolf Heinrich Koch,Rolf Heinrich Koch,indology-author-0ea84e7529,confirmed,1.0,exact normalized display-name group,1997-08-20T18:43:14+00:00,2026-10-07T10:54:12+00:00,134,110
-"Tieken, H.J.H. (Herman)","Tieken, H.J.H. (Herman)",indology-author-5b4a1f880d,confirmed,1.0,exact normalized display-name group,2021-09-14T18:44:22+00:00,2026-10-06T10:59:55+00:00,131,102
+"Tieken, H.J.H. (Herman)","Tieken, H.J.H. (Herman)",indology-author-5b4a1f880d,confirmed,1.0,exact normalized display-name group,2021-09-14T18:44:22+00:00,2026-12-26T09:10:07+00:00,133,103
 Axel Michaels,Axel Michaels,indology-author-152d9a22b0,confirmed,1.0,exact normalized display-name group,1995-01-17T17:06:23+00:00,2013-01-10T02:33:15+00:00,128,120
 Rajarshi Banerjee,Rajarshi Banerjee,indology-author-907b2ce6ab,confirmed,1.0,exact normalized display-name group,1999-05-12T15:42:53+00:00,2001-03-25T22:34:59+00:00,128,115
 Samar Abbas,Samar Abbas,indology-author-0b761d4217,confirmed,1.0,exact normalized display-name group,1998-10-17T20:23:29+00:00,2001-04-08T13:22:05+00:00,126,112
@@ -81,7 +81,7 @@ Jacob Baltuch,Jacob Baltuch,indology-author-e002c6c034,confirmed,1.0,exact norma
 Dominic Goodall,Dominic Goodall,indology-author-2c7b2521b4,confirmed,1.0,exact normalized display-name group,1998-04-05T17:29:12+00:00,2023-11-22T22:27:40+00:00,118,108
 Harsha Dehejia,Harsha Dehejia,indology-author-c3e6e3f2ef,confirmed,1.0,exact normalized display-name group,2005-11-22T11:20:46+00:00,2025-10-31T10:40:28+00:00,117,106
 Bijoy Misra,Bijoy Misra,indology-author-4080427d27,confirmed,1.0,exact normalized display-name group,1996-06-12T21:35:52+00:00,2001-04-16T23:04:51+00:00,116,102
-Oliver Hellwig,Oliver Hellwig,indology-author-f68cd14019,confirmed,1.0,exact normalized display-name group,2008-02-16T15:54:26+00:00,2026-09-27T18:33:14+00:00,113,87
+Oliver Hellwig,Oliver Hellwig,indology-author-f68cd14019,confirmed,1.0,exact normalized display-name group,2008-02-16T15:54:26+00:00,2026-12-10T08:50:50+00:00,114,88
 Rosane Rocher,Rosane Rocher,indology-author-69fd8af35d,confirmed,1.0,exact normalized display-name group,1992-09-17T19:30:42+00:00,2026-02-27T22:39:35+00:00,113,100
 victor davella,victor davella,indology-author-a4ee3ac3f1,confirmed,1.0,exact normalized display-name group,2009-01-04T23:00:53+00:00,2026-09-12T14:05:24+00:00,111,74
 "Deshpande, Madhav","Deshpande, Madhav",indology-author-486a4440cf,confirmed,1.0,exact normalized display-name group,2006-03-28T14:36:28+00:00,2012-07-23T16:11:39+00:00,110,95
@@ -100,82 +100,82 @@ Periannan Chandrasekaran,Periannan Chandrasekaran,indology-author-e76eb14847,con
 Bhadraiah Mallampalli,Bhadraiah Mallampalli,indology-author-2445375d47,confirmed,1.0,exact normalized display-name group,1997-11-14T16:35:41+00:00,2001-04-14T11:50:08+00:00,102,84
 Nityanand Misra,Nityanand Misra,indology-author-3d4caf81cf,confirmed,1.0,exact normalized display-name group,2014-09-28T07:37:25+00:00,2016-11-14T15:04:11+00:00,101,61
 Eli Franco,Eli Franco,indology-author-df8f77fb57,confirmed,1.0,exact normalized display-name group,2006-12-06T17:49:53+00:00,2026-07-18T12:34:47+00:00,99,85
+Joanna Jurewicz,Joanna Jurewicz,indology-author-dd42fb8930,confirmed,1.0,exact normalized display-name group,2009-04-22T10:37:48+00:00,2026-12-29T12:11:59+00:00,98,72
 "Uskokov, Aleksandar","Uskokov, Aleksandar",indology-author-9c9d1bcae1,confirmed,1.0,exact normalized display-name group,2019-04-03T18:23:39+00:00,2026-10-10T13:54:24+00:00,98,68
-Joanna Jurewicz,Joanna Jurewicz,indology-author-dd42fb8930,confirmed,1.0,exact normalized display-name group,2009-04-22T10:37:48+00:00,2026-09-17T10:11:48+00:00,97,71
 Srinivasan Pichumani,Srinivasan Pichumani,indology-author-1fa1045f0d,confirmed,1.0,exact normalized display-name group,1995-06-27T15:34:50+00:00,1998-05-01T21:21:18+00:00,97,88
 Camillo Formigatti,Camillo Formigatti,indology-author-a90965afca,confirmed,1.0,exact normalized display-name group,2016-12-20T15:16:46+00:00,2021-04-30T13:59:20+00:00,96,51
 Yashwant Malaiya,Yashwant Malaiya,indology-author-b924dc44c2,confirmed,1.0,exact normalized display-name group,1999-12-13T21:21:19+00:00,2001-04-08T23:18:58+00:00,95,84
 Rajesh Kochhar,Rajesh Kochhar,indology-author-c7bf0f2b79,confirmed,1.0,exact normalized display-name group,2000-05-20T06:27:51+00:00,2001-04-17T13:58:25+00:00,92,85
 John Brockington,John Brockington,indology-author-0cdb3a1bf4,confirmed,1.0,exact normalized display-name group,1994-12-16T14:42:33+00:00,2024-02-23T16:01:25+00:00,91,83
+Charles DiSimone,Charles DiSimone,indology-author-bdafd8368f,confirmed,1.0,exact normalized display-name group,2013-11-13T10:24:50+00:00,2026-12-09T11:56:51+00:00,90,76
 Balaji Hebbar,Balaji Hebbar,indology-author-bb1b2ee04b,confirmed,1.0,exact normalized display-name group,1999-02-07T00:35:41+00:00,1999-06-17T05:10:57+00:00,89,67
 Bharat Gupt,Bharat Gupt,indology-author-187b6330e9,confirmed,1.0,exact normalized display-name group,1999-06-27T14:19:19+00:00,2001-03-27T10:59:45+00:00,89,74
-Charles DiSimone,Charles DiSimone,indology-author-bdafd8368f,confirmed,1.0,exact normalized display-name group,2013-11-13T10:24:50+00:00,2026-09-18T08:22:49+00:00,89,75
 Horacio Francisco Arganis Juarez,Horacio Francisco Arganis Juarez,indology-author-5a65a7887e,confirmed,1.0,exact normalized display-name group,2003-10-02T02:39:03+00:00,2017-01-10T11:13:35+00:00,89,86
 Philipp Maas,Philipp Maas,indology-author-faac8f70c6,confirmed,1.0,exact normalized display-name group,2006-11-23T08:42:05+00:00,2026-08-05T16:28:14+00:00,89,80
 Koenraad Elst,Koenraad Elst,indology-author-a8b04a09e9,confirmed,1.0,exact normalized display-name group,1999-09-02T14:59:08+00:00,2019-07-01T00:22:17+00:00,87,72
 Mary Storm,Mary Storm,indology-author-6a6cdd7e42,confirmed,1.0,exact normalized display-name group,1998-01-18T08:22:48+00:00,2018-12-09T05:12:53+00:00,87,74
+Ananya Vajpeyi,Ananya Vajpeyi,indology-author-ebc67b8d5d,confirmed,1.0,exact normalized display-name group,2015-08-04T06:10:23+00:00,2026-12-29T12:59:41+00:00,85,68
 Toke Lindegaard Knudsen,Toke Lindegaard Knudsen,indology-author-ba5bb7ac6d,confirmed,1.0,exact normalized display-name group,1999-06-12T22:00:38+00:00,2019-09-25T12:43:59+00:00,85,69
-Ananya Vajpeyi,Ananya Vajpeyi,indology-author-ebc67b8d5d,confirmed,1.0,exact normalized display-name group,2015-08-04T06:10:23+00:00,2026-09-12T14:22:56+00:00,84,67
 Marco Franceschini,Marco Franceschini,indology-author-0691a452ae,confirmed,1.0,exact normalized display-name group,2007-05-24T19:43:35+00:00,2026-03-30T17:38:37+00:00,83,61
 John C. Huntington,John C. Huntington,indology-author-2292ff1607,confirmed,1.0,exact normalized display-name group,2001-08-06T20:20:11+00:00,2011-04-13T01:09:42+00:00,82,71
 John Huntington,John Huntington,indology-author-aafba83b29,confirmed,1.0,exact normalized display-name group,2002-08-06T13:54:24+00:00,2020-11-13T14:02:39+00:00,81,71
+Lyne Bansat-Boudon,Lyne Bansat-Boudon,indology-author-085e9d022c,confirmed,1.0,exact normalized display-name group,2017-07-17T12:10:33+00:00,2026-12-30T18:52:28+00:00,81,62
 Miguel Carrasquer Vidal,Miguel Carrasquer Vidal,indology-author-3b94c50c33,confirmed,1.0,exact normalized display-name group,1998-03-22T02:16:09+00:00,1999-04-10T18:22:29+00:00,81,50
 Mittal Sushil,Mittal Sushil,indology-author-49eef2d887,confirmed,1.0,exact normalized display-name group,1996-04-28T20:23:22+00:00,1998-05-14T21:47:56+00:00,81,76
+Peter Scharf,Peter Scharf,indology-author-a6a3e17785,confirmed,1.0,exact normalized display-name group,2009-11-24T22:02:43+00:00,2026-12-03T18:55:00+00:00,80,71
 Kenneth Zysk,Kenneth Zysk,indology-author-9a8be98780,confirmed,1.0,exact normalized display-name group,1999-09-29T10:50:31+00:00,2013-09-08T06:46:12+00:00,79,68
-Lyne Bansat-Boudon,Lyne Bansat-Boudon,indology-author-085e9d022c,confirmed,1.0,exact normalized display-name group,2017-07-17T12:10:33+00:00,2026-08-24T16:35:25+00:00,79,60
-Peter Scharf,Peter Scharf,indology-author-a6a3e17785,confirmed,1.0,exact normalized display-name group,2009-11-24T22:02:43+00:00,2026-08-07T19:50:29+00:00,79,70
+Kenneth Gregory Zysk,Kenneth Gregory Zysk,indology-author-46d6e09c15,confirmed,1.0,exact normalized display-name group,2014-06-06T19:46:01+00:00,2026-12-29T13:47:33+00:00,78,55
 Petr Mares,Petr Mares,indology-author-19b0af89d6,confirmed,1.0,exact normalized display-name group,1998-05-20T08:37:16+00:00,1999-04-13T21:32:10+00:00,78,51
 Tyler Williams,Tyler Williams,indology-author-2fc9d8fbe4,confirmed,1.0,exact normalized display-name group,2012-01-02T13:02:04+00:00,2025-11-06T20:35:03+00:00,78,62
-Kenneth Gregory Zysk,Kenneth Gregory Zysk,indology-author-46d6e09c15,confirmed,1.0,exact normalized display-name group,2014-06-06T19:46:01+00:00,2026-08-05T19:32:17+00:00,77,54
 Royce Wiles,Royce Wiles,indology-author-b296925386,confirmed,1.0,exact normalized display-name group,1996-08-14T22:28:57+00:00,2026-10-18T17:34:52+00:00,77,74
 Veeranarayana Pandurangi,Veeranarayana Pandurangi,indology-author-32b0041730,confirmed,1.0,exact normalized display-name group,2003-01-02T06:09:14+00:00,2020-02-21T12:59:17+00:00,76,71
 Whitney Cox,Whitney Cox,indology-author-ad9089979a,confirmed,1.0,exact normalized display-name group,2003-03-03T03:45:23+00:00,2013-11-14T18:44:56+00:00,75,69
 Lance Nelson,Lance Nelson,indology-author-5d7a1b03a0,confirmed,1.0,exact normalized display-name group,1994-04-10T05:46:53+00:00,2012-09-17T21:39:51+00:00,73,71
 "Lindquist, Steven","Lindquist, Steven",indology-author-191249ba8e,confirmed,1.0,exact normalized display-name group,2009-04-18T18:08:02+00:00,2026-06-10T14:53:55+00:00,73,65
 Benjamin Fleming,Benjamin Fleming,indology-author-93d5e1358c,confirmed,1.0,exact normalized display-name group,1999-04-01T07:37:01+00:00,2018-05-21T15:04:37+00:00,72,68
+Elizabeth De Michelis,Elizabeth De Michelis,indology-author-ea8e0cb829,confirmed,1.0,exact normalized display-name group,2004-12-11T17:45:32+00:00,2026-12-11T12:29:16+00:00,72,66
+Greg Bailey,Greg Bailey,indology-author-bd37b65feb,confirmed,1.0,exact normalized display-name group,2001-12-08T06:13:17+00:00,2026-12-29T22:37:11+00:00,72,65
 Julia Hegewald,Julia Hegewald,indology-author-4f55ae5467,confirmed,1.0,exact normalized display-name group,2006-03-29T14:23:19+00:00,2026-10-01T10:24:25+00:00,72,69
 Robert J. Zydenbos,Robert J. Zydenbos,indology-author-f25a18306e,confirmed,1.0,exact normalized display-name group,1996-11-27T09:57:07+00:00,1998-12-06T22:11:26+00:00,72,65
-Elizabeth De Michelis,Elizabeth De Michelis,indology-author-ea8e0cb829,confirmed,1.0,exact normalized display-name group,2004-12-11T17:45:32+00:00,2026-10-19T20:28:23+00:00,71,65
+"Walser, Joseph","Walser, Joseph",indology-author-258670e2ad,confirmed,1.0,exact normalized display-name group,2011-04-06T18:57:46+00:00,2026-12-27T11:10:18+00:00,72,54
 Raveen Satkurunathan,Raveen Satkurunathan,indology-author-d15a4ebffe,confirmed,1.0,exact normalized display-name group,2000-03-10T17:34:07+00:00,2001-04-17T01:10:54+00:00,71,64
 Robert Goldman,Robert Goldman,indology-author-d7ebdd8f3e,confirmed,1.0,exact normalized display-name group,1997-08-29T06:17:11+00:00,2025-04-08T18:24:28+00:00,71,65
 Ulrich T. Kragh,Ulrich T. Kragh,indology-author-51bfce4d30,confirmed,1.0,exact normalized display-name group,1999-06-22T16:09:30+00:00,2013-09-04T09:33:08+00:00,71,64
 Christian Ferstl,Christian Ferstl,indology-author-325a8788e9,confirmed,1.0,exact normalized display-name group,2014-07-24T12:38:57+00:00,2026-03-16T08:04:28+00:00,70,29
-Greg Bailey,Greg Bailey,indology-author-bd37b65feb,confirmed,1.0,exact normalized display-name group,2001-12-08T06:13:17+00:00,2026-10-01T03:04:27+00:00,70,63
 Shervin Farridnejad,Shervin Farridnejad,indology-author-2f768082ab,confirmed,1.0,exact normalized display-name group,2019-09-23T17:31:23+00:00,2020-11-02T14:36:09+00:00,70,6
-"Walser, Joseph","Walser, Joseph",indology-author-258670e2ad,confirmed,1.0,exact normalized display-name group,2011-04-06T18:57:46+00:00,2025-03-29T20:51:57+00:00,70,52
 Yaroslav Vassilkov,Yaroslav Vassilkov,indology-author-b335bf394a,confirmed,1.0,exact normalized display-name group,1999-11-11T22:04:39+00:00,2008-11-29T08:35:17+00:00,70,65
 Edwin Bryant,Edwin Bryant,indology-author-842a5e762c,confirmed,1.0,exact normalized display-name group,1997-12-03T17:55:36+00:00,2000-10-19T15:28:27+00:00,69,61
+Raffaele Torella,Raffaele Torella,indology-author-9d22fe196a,confirmed,1.0,exact normalized display-name group,1997-05-22T01:29:31+00:00,2026-12-17T21:34:28+00:00,69,53
 Suresh Kolichala,Suresh Kolichala,indology-author-1e99bbcb69,confirmed,1.0,exact normalized display-name group,2012-09-07T12:30:20+00:00,2025-06-06T18:19:06+00:00,69,55
 Dr. Rupali Mokashi,Dr. Rupali Mokashi,indology-author-ad486ece5b,confirmed,1.0,exact normalized display-name group,2013-10-12T01:46:35+00:00,2024-07-28T03:45:37+00:00,68,65
 JR Gardner,JR Gardner,indology-author-96f0179ad3,confirmed,1.0,exact normalized display-name group,1996-08-02T16:13:53+00:00,1999-08-18T18:39:03+00:00,68,67
 Jeffery Long,Jeffery Long,indology-author-0cab5d5c5e,confirmed,1.0,exact normalized display-name group,2016-06-17T15:25:29+00:00,2026-08-21T12:30:14+00:00,68,46
 Lavanya Vemsani,Lavanya Vemsani,indology-author-26314bc832,confirmed,1.0,exact normalized display-name group,2014-06-30T19:15:12+00:00,2026-10-13T18:24:11+00:00,68,67
 Mani Varadarajan,Mani Varadarajan,indology-author-503a0edc7b,confirmed,1.0,exact normalized display-name group,1994-04-25T02:12:29+00:00,1999-07-08T00:54:08+00:00,68,57
-Raffaele Torella,Raffaele Torella,indology-author-9d22fe196a,confirmed,1.0,exact normalized display-name group,1997-05-22T01:29:31+00:00,2026-07-12T11:56:23+00:00,68,52
 Ruth Laila Schmidt,Ruth Laila Schmidt,indology-author-991d64d72e,confirmed,1.0,exact normalized display-name group,1997-03-12T10:04:46+00:00,2001-01-16T08:58:14+00:00,68,63
 S. Kalyanaraman,S. Kalyanaraman,indology-author-2aee2d6c79,confirmed,1.0,exact normalized display-name group,1997-02-07T00:14:18+00:00,1998-07-09T17:14:08+00:00,68,47
 "Witzel, Michael","Witzel, Michael",indology-author-52f9bd4578,confirmed,1.0,exact normalized display-name group,2012-01-28T09:53:39+00:00,2026-03-16T07:32:06+00:00,68,61
 Ferenc Ruzsa,Ferenc Ruzsa,indology-author-853ed33007,confirmed,1.0,exact normalized display-name group,1999-01-30T20:08:44+00:00,2006-03-23T18:05:30+00:00,67,59
 James Hegarty,James Hegarty,indology-author-5765e57045,confirmed,1.0,exact normalized display-name group,2010-11-01T17:01:07+00:00,2025-02-07T09:17:55+00:00,66,61
 Adriano Aprigliano,Adriano Aprigliano,indology-author-46669c0b38,confirmed,1.0,exact normalized display-name group,2010-02-17T18:44:36+00:00,2026-09-17T10:11:00+00:00,65,46
+Shrikant Bahulkar,Shrikant Bahulkar,indology-author-b1fa93a45a,confirmed,1.0,exact normalized display-name group,1998-12-19T18:30:58+00:00,2026-12-29T10:57:04+00:00,65,54
 Antonio Ferreira-Jardim,Antonio Ferreira-Jardim,indology-author-d741bdd6c8,confirmed,1.0,exact normalized display-name group,2006-12-05T14:25:38+00:00,2026-09-18T23:19:44+00:00,64,57
 Dean Anderson,Dean Anderson,indology-author-d184d79a37,confirmed,1.0,exact normalized display-name group,2002-01-23T20:18:18+00:00,2008-06-10T14:39:57+00:00,64,46
 Rolf Heiner Koch,Rolf Heiner Koch,indology-author-2375663d6c,confirmed,1.0,exact normalized display-name group,1997-11-09T21:12:56+00:00,1998-07-13T23:25:57+00:00,64,61
 Sn. Subrahmanya,Sn. Subrahmanya,indology-author-1f1958e543,confirmed,1.0,exact normalized display-name group,1997-10-22T01:01:02+00:00,1998-07-29T10:03:18+00:00,64,53
 "Thrasher, Allen","Thrasher, Allen",indology-author-dec282ed4c,confirmed,1.0,exact normalized display-name group,2010-05-24T17:47:37+00:00,2011-10-05T20:26:36+00:00,64,48
 Adheesh Sathaye,Adheesh Sathaye,indology-author-7310a1ff36,confirmed,1.0,exact normalized display-name group,1998-05-28T20:39:25+00:00,2019-07-31T18:09:34+00:00,63,62
+Amba Kulkarni,Amba Kulkarni,indology-author-41f9fb18c0,confirmed,1.0,exact normalized display-name group,2013-07-29T15:16:24+00:00,2026-12-29T13:48:58+00:00,63,58
 Ashish Chandra,Ashish Chandra,indology-author-e4e107aea4,confirmed,1.0,exact normalized display-name group,1998-11-18T16:54:09+00:00,1999-02-19T16:37:00+00:00,63,50
 Peter J. Claus,Peter J. Claus,indology-author-325ce0a04e,confirmed,1.0,exact normalized display-name group,1996-06-25T15:01:53+00:00,1998-06-24T11:46:58+00:00,63,60
-Shrikant Bahulkar,Shrikant Bahulkar,indology-author-b1fa93a45a,confirmed,1.0,exact normalized display-name group,1998-12-19T18:30:58+00:00,2026-10-14T05:22:02+00:00,62,52
-Amba Kulkarni,Amba Kulkarni,indology-author-41f9fb18c0,confirmed,1.0,exact normalized display-name group,2013-07-29T15:16:24+00:00,2026-10-05T14:38:19+00:00,61,57
+Westin Harris,Westin Harris,indology-author-e5cc0ad1b5,confirmed,1.0,exact normalized display-name group,2020-09-17T00:17:28+00:00,2026-12-08T01:52:23+00:00,62,40
+Donald R Davis,Donald R Davis,indology-author-aad52d927e,confirmed,1.0,exact normalized display-name group,2013-10-03T16:27:22+00:00,2026-12-15T15:00:45+00:00,61,51
 Kengo Harimoto,Kengo Harimoto,indology-author-46442df2ae,confirmed,1.0,exact normalized display-name group,1996-03-20T15:54:07+00:00,2025-07-10T04:57:22+00:00,61,54
 Claude Setzer,Claude Setzer,indology-author-d1b55a2e96,confirmed,1.0,exact normalized display-name group,1997-12-16T14:51:23+00:00,2001-01-22T19:03:49+00:00,60,59
-Donald R Davis,Donald R Davis,indology-author-aad52d927e,confirmed,1.0,exact normalized display-name group,2013-10-03T16:27:22+00:00,2026-09-24T16:01:20+00:00,60,51
 Dr. Debabrata Chakrabarti,Dr. Debabrata Chakrabarti,indology-author-23c5c12eb7,confirmed,1.0,exact normalized display-name group,2014-01-09T06:13:49+00:00,2024-07-17T09:07:07+00:00,60,57
 Erik Hoogcarspel,Erik Hoogcarspel,indology-author-35d3f2e56f,confirmed,1.0,exact normalized display-name group,1997-03-09T19:50:58+00:00,2001-03-02T12:21:08+00:00,60,54
 Girish Beeharry,Girish Beeharry,indology-author-a39ad36232,confirmed,1.0,exact normalized display-name group,1996-01-26T18:17:00+00:00,1998-09-22T15:02:50+00:00,60,52
 Jean Michel DELIRE,Jean Michel DELIRE,indology-author-4e4490a7d8,confirmed,1.0,exact normalized display-name group,2023-04-08T08:10:57+00:00,2026-10-19T19:28:03+00:00,60,39
-Westin Harris,Westin Harris,indology-author-e5cc0ad1b5,confirmed,1.0,exact normalized display-name group,2020-09-17T00:17:28+00:00,2026-06-09T05:44:18+00:00,60,39
 "Collins, Brian","Collins, Brian",indology-author-83131f12d9,confirmed,1.0,exact normalized display-name group,2016-09-29T14:47:31+00:00,2026-01-09T17:10:47+00:00,59,43
 Harry Falk,Harry Falk,indology-author-be2348575c,confirmed,1.0,exact normalized display-name group,1993-02-05T11:45:09+00:00,2026-10-01T09:45:02+00:00,58,56
 Sreenivas Paruchuri,Sreenivas Paruchuri,indology-author-8ced958581,confirmed,1.0,exact normalized display-name group,1996-02-21T18:45:53+00:00,2000-10-24T10:38:03+00:00,58,56
@@ -187,9 +187,9 @@ Michael Slouber,Michael Slouber,indology-author-e62361932d,confirmed,1.0,exact n
 Vanbakkam Vijayaraghavan,Vanbakkam Vijayaraghavan,indology-author-cdf57441d7,confirmed,1.0,exact normalized display-name group,2000-10-02T00:23:16+00:00,2001-04-16T09:24:27+00:00,57,51
 Mark Allon,Mark Allon,indology-author-472bf19c4c,confirmed,1.0,exact normalized display-name group,1997-11-11T22:50:12+00:00,2025-12-13T17:12:36+00:00,56,46
 Subrahmanya S.,Subrahmanya S.,indology-author-7ec2c2c962,confirmed,1.0,exact normalized display-name group,2000-02-11T18:05:58+00:00,2001-04-12T00:08:31+00:00,55,49
+Tyler Neill,Tyler Neill,indology-author-86b512d21f,confirmed,1.0,exact normalized display-name group,2017-05-12T11:21:31+00:00,2026-12-04T19:44:28+00:00,55,44
 V.V. Raman,V.V. Raman,indology-author-246a70cfd5,confirmed,1.0,exact normalized display-name group,2000-10-26T09:17:41+00:00,2001-04-17T16:17:35+00:00,55,49
 C.R. Selvakumar,C.R. Selvakumar,indology-author-5053326765,confirmed,1.0,exact normalized display-name group,1998-04-16T13:18:25+00:00,2000-11-22T16:56:24+00:00,54,45
-Tyler Neill,Tyler Neill,indology-author-86b512d21f,confirmed,1.0,exact normalized display-name group,2017-05-12T11:21:31+00:00,2026-09-25T18:38:10+00:00,54,43
 Bjarte Kaldhol,Bjarte Kaldhol,indology-author-289690befc,confirmed,1.0,exact normalized display-name group,2000-10-25T19:11:20+00:00,2001-02-02T21:15:55+00:00,53,44
 Gary Tubb,Gary Tubb,indology-author-6e5faf8f92,confirmed,1.0,exact normalized display-name group,1994-08-05T10:50:56+00:00,2017-02-24T17:32:26+00:00,53,48
 Audrey Truschke,Audrey Truschke,indology-author-089ad05d6d,confirmed,1.0,exact normalized display-name group,2013-04-16T13:53:30+00:00,2019-04-06T19:20:53+00:00,52,41
@@ -197,6 +197,7 @@ Audrey Truschke,Audrey Truschke,indology-author-089ad05d6d,confirmed,1.0,exact n
 Maheswaran Nair,Maheswaran Nair,indology-author-555f9eb960,confirmed,1.0,exact normalized display-name group,2003-01-09T15:56:49+00:00,2011-03-09T23:01:32+00:00,52,46
 Piotr Balcerowicz,Piotr Balcerowicz,indology-author-bca241e93c,confirmed,1.0,exact normalized display-name group,2015-05-06T22:19:40+00:00,2026-06-14T14:14:58+00:00,52,42
 Rohana Seneviratne,Rohana Seneviratne,indology-author-a963f76b4b,confirmed,1.0,exact normalized display-name group,2012-03-17T12:49:57+00:00,2015-09-04T14:30:37+00:00,52,38
+Sven Sellmer,Sven Sellmer,indology-author-ee86e7eb4e,confirmed,1.0,exact normalized display-name group,2000-07-10T06:33:04+00:00,2026-12-10T09:01:25+00:00,52,50
 Bill Mak,Bill Mak,indology-author-0c831ff6d3,confirmed,1.0,exact normalized display-name group,2009-08-01T14:38:23+00:00,2026-04-23T10:03:47+00:00,51,32
 Jan Brzezinski,Jan Brzezinski,indology-author-3fbb1fd3c8,confirmed,1.0,exact normalized display-name group,1997-03-03T00:29:30+00:00,2001-03-20T04:15:45+00:00,51,48
 "Ram-Prasad, Chakravarthi","Ram-Prasad, Chakravarthi",indology-author-60d596f0ba,confirmed,1.0,exact normalized display-name group,2014-07-02T07:48:22+00:00,2026-07-31T15:37:50+00:00,51,43
@@ -204,7 +205,6 @@ Ramakrishnan Balasubramanian,Ramakrishnan Balasubramanian,indology-author-a96ae9
 Robert Leach,Robert Leach,indology-author-2a40f63b40,confirmed,1.0,exact normalized display-name group,2014-06-10T21:00:47+00:00,2026-09-04T08:59:15+00:00,51,38
 Shyam Ranganathan,Shyam Ranganathan,indology-author-5ba6b09600,confirmed,1.0,exact normalized display-name group,2004-05-14T16:26:35+00:00,2019-04-19T17:31:45+00:00,51,45
 Simon Brodbeck,Simon Brodbeck,indology-author-d37b28c329,confirmed,1.0,exact normalized display-name group,2006-11-21T12:10:43+00:00,2026-08-24T07:20:26+00:00,51,46
-Sven Sellmer,Sven Sellmer,indology-author-ee86e7eb4e,confirmed,1.0,exact normalized display-name group,2000-07-10T06:33:04+00:00,2026-03-16T12:20:36+00:00,51,49
 Alfred Hiltebeitel,Alfred Hiltebeitel,indology-author-7645aaf8aa,confirmed,1.0,exact normalized display-name group,2004-10-06T13:59:24+00:00,2021-05-27T02:01:00+00:00,50,39
 Andrey Klebanov,Andrey Klebanov,indology-author-71918be772,confirmed,1.0,exact normalized display-name group,2010-07-20T21:24:40+00:00,2026-01-23T10:43:05+00:00,49,46
 B. Reusch,B. Reusch,indology-author-db86bb81c7,confirmed,1.0,exact normalized display-name group,1997-01-21T21:58:15+00:00,2003-02-08T15:23:57+00:00,49,47
@@ -214,7 +214,9 @@ Lubomir Ondracka,Lubomir Ondracka,indology-author-3ceb78b816,confirmed,1.0,exact
 Paul K. Manansala,Paul K. Manansala,indology-author-4e8cb3b967,confirmed,1.0,exact normalized display-name group,1998-03-25T23:20:30+00:00,1998-05-28T13:12:20+00:00,49,40
 Martin Gluckman,Martin Gluckman,indology-author-de9995d2cf,confirmed,1.0,exact normalized display-name group,2014-12-28T17:13:06+00:00,2025-10-06T10:36:47+00:00,48,44
 victor van Bijlert,victor van Bijlert,indology-author-34a9d2d621,confirmed,1.0,exact normalized display-name group,2008-12-18T08:29:55+00:00,2009-05-07T19:26:21+00:00,48,22
+Andrea Acri,Andrea Acri,indology-author-64edaaf084,confirmed,1.0,exact normalized display-name group,2010-11-05T14:23:34+00:00,2026-12-29T12:53:08+00:00,47,44
 Christian K. Wedemeyer,Christian K. Wedemeyer,indology-author-689c010bc3,confirmed,1.0,exact normalized display-name group,1994-07-19T18:29:25+00:00,2014-10-13T22:41:03+00:00,47,44
+Dániel Balogh,Dániel Balogh,indology-author-1b31adf139,confirmed,1.0,exact normalized display-name group,2015-09-28T05:31:45+00:00,2026-12-30T14:30:56+00:00,47,32
 Hartmut Buescher,Hartmut Buescher,indology-author-b04d3dc5ba,confirmed,1.0,exact normalized display-name group,2000-12-15T16:51:57+00:00,2020-04-10T10:59:52+00:00,47,29
 Niranjan Saha,Niranjan Saha,indology-author-7df56113b0,confirmed,1.0,exact normalized display-name group,2013-09-05T05:48:20+00:00,2020-05-27T21:06:33+00:00,47,31
 Rupert Gethin,Rupert Gethin,indology-author-036ca48258,confirmed,1.0,exact normalized display-name group,1997-04-04T01:20:11+00:00,2026-09-24T17:49:11+00:00,47,40
@@ -225,14 +227,12 @@ Chris Beetle,Chris Beetle,indology-author-fd94dfa1f9,confirmed,1.0,exact normali
 Daniela Rossella,Daniela Rossella,indology-author-f312cd1c40,confirmed,1.0,exact normalized display-name group,2000-11-30T17:20:02+00:00,2019-11-27T11:54:25+00:00,45,42
 Dr. Jai Maharaj,Dr. Jai Maharaj,indology-author-106a52d8e1,confirmed,1.0,exact normalized display-name group,1997-04-17T14:23:15+00:00,2000-01-17T01:30:14+00:00,45,39
 Agathe Keller,Agathe Keller,indology-author-dc5b06bc72,confirmed,1.0,exact normalized display-name group,1999-09-02T11:55:43+00:00,2023-05-12T10:54:15+00:00,44,36
-Andrea Acri,Andrea Acri,indology-author-64edaaf084,confirmed,1.0,exact normalized display-name group,2010-11-05T14:23:34+00:00,2025-09-15T05:02:25+00:00,44,41
 Andrew Nicholson,Andrew Nicholson,indology-author-f4483a1308,confirmed,1.0,exact normalized display-name group,2010-03-07T00:43:45+00:00,2026-09-24T14:27:05+00:00,44,36
 Paolo Magnone,Paolo Magnone,indology-author-f1e6e12e4a,confirmed,1.0,exact normalized display-name group,1997-11-25T17:24:37+00:00,2022-01-31T16:10:19+00:00,44,34
 Tracy Coleman,Tracy Coleman,indology-author-2fee96f293,confirmed,1.0,exact normalized display-name group,2008-10-23T19:08:19+00:00,2026-07-13T23:32:49+00:00,44,38
 Ajit Gargeshwari,Ajit Gargeshwari,indology-author-8270a43f46,confirmed,1.0,exact normalized display-name group,2013-11-09T03:31:18+00:00,2024-03-17T06:40:45+00:00,43,40
 Alex Watson,Alex Watson,indology-author-12e38c6e01,confirmed,1.0,exact normalized display-name group,2006-02-23T12:55:45+00:00,2025-08-22T21:54:05+00:00,43,38
 Bh. Krishnamurti,Bh. Krishnamurti,indology-author-d7f9d63ad1,confirmed,1.0,exact normalized display-name group,1997-10-10T20:53:48+00:00,1998-05-07T18:58:55+00:00,43,38
-Dániel Balogh,Dániel Balogh,indology-author-1b31adf139,confirmed,1.0,exact normalized display-name group,2015-09-28T05:31:45+00:00,2026-07-18T16:19:31+00:00,43,30
 Geoffrey Samuel,Geoffrey Samuel,indology-author-e7fc148e35,confirmed,1.0,exact normalized display-name group,1997-11-05T09:56:40+00:00,2025-05-15T00:15:13+00:00,43,41
 Plamen Gradinarov,Plamen Gradinarov,indology-author-b123f16a9c,confirmed,1.0,exact normalized display-name group,2004-03-05T11:22:31+00:00,2006-03-09T21:29:46+00:00,43,31
 Prasad Velusamy,Prasad Velusamy,indology-author-902652ab71,confirmed,1.0,exact normalized display-name group,1999-05-09T20:50:07+00:00,2001-04-15T19:34:17+00:00,43,37
@@ -241,32 +241,32 @@ Anand Venkt Raman,Anand Venkt Raman,indology-author-35825f4b61,confirmed,1.0,exa
 Christopher Wallis,Christopher Wallis,indology-author-94d2241a00,confirmed,1.0,exact normalized display-name group,2010-12-24T21:22:46+00:00,2023-08-07T15:22:26+00:00,42,16
 Gaia Pintucci,Gaia Pintucci,indology-author-db1445fc18,confirmed,1.0,exact normalized display-name group,2016-02-05T18:08:57+00:00,2026-10-07T07:53:37+00:00,42,28
 Harunaga Isaacson,Harunaga Isaacson,indology-author-623d3608a4,confirmed,1.0,exact normalized display-name group,2000-04-18T11:11:25+00:00,2023-05-08T21:22:10+00:00,42,39
+Loriliai Biernacki,Loriliai Biernacki,indology-author-7bc171a279,confirmed,1.0,exact normalized display-name group,1995-04-17T21:39:33+00:00,2026-12-29T18:10:32+00:00,42,39
 Patricia Sauthoff,Patricia Sauthoff,indology-author-cb6b72be71,confirmed,1.0,exact normalized display-name group,2016-08-06T12:57:12+00:00,2023-04-09T00:11:06+00:00,42,31
 Shrisha Rao,Shrisha Rao,indology-author-aceaf65f50,confirmed,1.0,exact normalized display-name group,1999-02-27T14:47:16+00:00,2000-07-15T16:45:32+00:00,42,34
 "Aditya, the Hindu Skeptic","Aditya, the Hindu Skeptic",indology-author-c639f1c110,confirmed,1.0,exact normalized display-name group,1995-07-26T23:31:09+00:00,2000-08-15T02:05:32+00:00,41,36
 Anand M. Sharan,Anand M. Sharan,indology-author-4e929a7f3f,confirmed,1.0,exact normalized display-name group,2000-08-02T17:36:49+00:00,2000-10-22T18:42:30+00:00,41,36
+Caley Smith,Caley Smith,indology-author-5c9261bc00,confirmed,1.0,exact normalized display-name group,2019-10-21T16:28:10+00:00,2026-12-29T15:59:06+00:00,41,31
 K. S. Arjunwadkar,K. S. Arjunwadkar,indology-author-3fd873ac5f,confirmed,1.0,exact normalized display-name group,1998-10-26T14:25:52+00:00,1999-04-22T12:29:17+00:00,41,37
-Loriliai Biernacki,Loriliai Biernacki,indology-author-7bc171a279,confirmed,1.0,exact normalized display-name group,1995-04-17T21:39:33+00:00,2026-02-22T16:47:05+00:00,41,38
 Srini Pichumani,Srini Pichumani,indology-author-c6a93fb06c,confirmed,1.0,exact normalized display-name group,1998-05-30T01:35:21+00:00,2001-03-23T17:23:47+00:00,41,39
 Alfred Collins,Alfred Collins,indology-author-8c15922826,confirmed,1.0,exact normalized display-name group,2003-12-16T20:20:38+00:00,2010-03-23T18:02:21+00:00,40,35
+Birendra Nath Prasad,Birendra Nath Prasad,indology-author-8fc4660e6c,confirmed,1.0,exact normalized display-name group,2013-09-24T04:57:57+00:00,2026-12-07T13:32:46+00:00,40,36
 Péter-Dániel Szántó,Péter-Dániel Szántó,indology-author-3d4d114107,confirmed,1.0,exact normalized display-name group,2016-03-14T09:51:49+00:00,2026-09-11T09:02:17+00:00,40,24
 Shrinivas Tilak,Shrinivas Tilak,indology-author-324d58fd42,confirmed,1.0,exact normalized display-name group,1998-12-09T21:14:41+00:00,2025-12-13T13:55:09+00:00,40,39
 peter bisschop,peter bisschop,indology-author-ba12499dcc,confirmed,1.0,exact normalized display-name group,2011-03-22T09:02:07+00:00,2026-05-16T16:48:32+00:00,40,39
 Anna A. Slaczka,Anna A. Slaczka,indology-author-ef9e7f1c3c,confirmed,1.0,exact normalized display-name group,2007-05-20T08:08:23+00:00,2015-06-02T11:50:42+00:00,39,32
-Birendra Nath Prasad,Birendra Nath Prasad,indology-author-8fc4660e6c,confirmed,1.0,exact normalized display-name group,2013-09-24T04:57:57+00:00,2025-11-09T09:33:11+00:00,39,35
-Caley Smith,Caley Smith,indology-author-5c9261bc00,confirmed,1.0,exact normalized display-name group,2019-10-21T16:28:10+00:00,2026-07-06T05:32:48+00:00,39,29
+"Fitzgerald, James","Fitzgerald, James",indology-author-e77ab6a732,confirmed,1.0,exact normalized display-name group,2009-03-06T11:26:44+00:00,2026-12-30T19:33:27+00:00,39,31
 Partha Banerjee,Partha Banerjee,indology-author-480d10eb54,confirmed,1.0,exact normalized display-name group,1998-11-07T02:58:32+00:00,1999-04-20T13:14:19+00:00,39,35
+Satyanad Kichenassamy,Satyanad Kichenassamy,indology-author-b60694d1a0,confirmed,1.0,exact normalized display-name group,1994-09-15T07:45:57+00:00,2026-12-29T18:25:11+00:00,39,33
 T.I. Console,T.I. Console,indology-author-6accf48609,confirmed,1.0,exact normalized display-name group,1998-06-15T21:43:18+00:00,1998-12-17T13:01:20+00:00,39,28
 pslvax!sadhu at UCSD.EDU,pslvax!sadhu at UCSD.EDU,indology-author-48a7b608dc,confirmed,1.0,exact normalized display-name group,1994-09-07T13:28:18+00:00,1995-08-29T21:32:06+00:00,39,36
 Brian Akers,Brian Akers,indology-author-598d513695,confirmed,1.0,exact normalized display-name group,1997-09-28T23:10:16+00:00,2001-04-15T23:50:26+00:00,38,37
 "Buchta, David","Buchta, David",indology-author-9eb6ffe646,confirmed,1.0,exact normalized display-name group,2015-03-05T18:31:53+00:00,2026-01-29T02:21:45+00:00,38,33
 C.A. Formigatti,C.A. Formigatti,indology-author-a95069648f,confirmed,1.0,exact normalized display-name group,2013-07-04T14:55:27+00:00,2016-10-06T16:37:37+00:00,38,33
 Dr Shivamurthy Swamiji,Dr Shivamurthy Swamiji,indology-author-9d5c98be80,confirmed,1.0,exact normalized display-name group,1996-03-15T19:54:24+00:00,2000-03-21T00:20:29+00:00,38,36
-"Fitzgerald, James","Fitzgerald, James",indology-author-e77ab6a732,confirmed,1.0,exact normalized display-name group,2009-03-06T11:26:44+00:00,2026-08-28T12:10:16+00:00,38,30
 L.S. Cousins,L.S. Cousins,indology-author-fd3b72db5e,confirmed,1.0,exact normalized display-name group,1996-10-18T16:42:59+00:00,2014-06-10T09:48:31+00:00,38,33
 Martin Straube,Martin Straube,indology-author-69c3388a7e,confirmed,1.0,exact normalized display-name group,2007-03-16T09:40:16+00:00,2026-09-16T15:27:36+00:00,38,36
 Robert P. GOLDMAN,Robert P. GOLDMAN,indology-author-e87d61c13b,confirmed,1.0,exact normalized display-name group,2021-11-16T19:39:34+00:00,2026-10-16T18:23:02+00:00,38,35
-Satyanad Kichenassamy,Satyanad Kichenassamy,indology-author-b60694d1a0,confirmed,1.0,exact normalized display-name group,1994-09-15T07:45:57+00:00,2025-09-19T07:51:31+00:00,38,32
 DIEGO LOUKOTA SANCLEMENTE,DIEGO LOUKOTA SANCLEMENTE,indology-author-8ad732acac,confirmed,1.0,exact normalized display-name group,2018-02-07T22:22:20+00:00,2022-12-12T19:52:25+00:00,37,31
 Frits Staal,Frits Staal,indology-author-25f4781f5d,confirmed,1.0,exact normalized display-name group,2001-09-18T14:09:24+00:00,2004-08-19T14:34:18+00:00,37,37
 J.B. Sharma,J.B. Sharma,indology-author-79a587e37b,confirmed,1.0,exact normalized display-name group,1994-09-07T17:59:41+00:00,2001-02-15T19:32:23+00:00,37,29
@@ -288,13 +288,13 @@ Gunthard Mueller,Gunthard Mueller,indology-author-121c88c324,confirmed,1.0,exact
 Heike Oberlin,Heike Oberlin,indology-author-b355e109be,confirmed,1.0,exact normalized display-name group,2014-09-12T07:01:36+00:00,2026-08-27T08:50:50+00:00,35,34
 "Michaels, Axel","Michaels, Axel",indology-author-763004da0f,confirmed,1.0,exact normalized display-name group,2013-04-24T14:42:48+00:00,2021-07-22T19:45:42+00:00,35,35
 Narayan R. Joshi,Narayan R. Joshi,indology-author-c9c569d05c,confirmed,1.0,exact normalized display-name group,2000-09-08T18:51:08+00:00,2000-12-03T05:34:07+00:00,35,35
+Pankaj Jain,Pankaj Jain,indology-author-25bf387509,confirmed,1.0,exact normalized display-name group,2007-04-07T14:16:38+00:00,2026-12-26T14:29:15+00:00,35,34
 Paul Hackett,Paul Hackett,indology-author-96735653f2,confirmed,1.0,exact normalized display-name group,2011-11-10T10:43:40+00:00,2026-09-18T11:20:51+00:00,35,30
 Peter Friedlander,Peter Friedlander,indology-author-300cb51562,confirmed,1.0,exact normalized display-name group,1996-06-20T15:03:31+00:00,2026-05-19T00:11:38+00:00,35,35
 Christian Lee Novetzke,Christian Lee Novetzke,indology-author-f8de17edf0,confirmed,1.0,exact normalized display-name group,1999-03-27T09:10:52+00:00,2006-10-05T18:50:13+00:00,34,32
 Christoph Emmrich,Christoph Emmrich,indology-author-98cdb145a6,confirmed,1.0,exact normalized display-name group,2002-06-28T08:29:02+00:00,2025-12-02T23:27:43+00:00,34,32
 Csaba Dezso,Csaba Dezso,indology-author-8b66d04de0,confirmed,1.0,exact normalized display-name group,2003-05-19T15:45:36+00:00,2026-07-23T16:52:13+00:00,34,31
 Narayan R.Joshi,Narayan R.Joshi,indology-author-212ef35219,confirmed,1.0,exact normalized display-name group,2000-12-17T19:21:51+00:00,2001-04-16T02:28:11+00:00,34,33
-Pankaj Jain,Pankaj Jain,indology-author-25bf387509,confirmed,1.0,exact normalized display-name group,2007-04-07T14:16:38+00:00,2026-09-30T21:47:52+00:00,34,33
 Seishi Karashima,Seishi Karashima,indology-author-9cb1f7e187,confirmed,1.0,exact normalized display-name group,2015-04-30T00:25:44+00:00,2019-06-24T10:21:03+00:00,34,24
 Tim Felix Aufderheide,Tim Felix Aufderheide,indology-author-14b5dbac08,confirmed,1.0,exact normalized display-name group,2019-05-05T11:16:12+00:00,2022-04-23T12:42:42+00:00,34,18
 Дмитрий Комиссаров,Дмитрий Комиссаров,indology-author-4d02106d55,confirmed,1.0,exact normalized display-name group,2024-06-13T21:29:42+00:00,2026-10-01T19:53:50+00:00,34,22
@@ -302,6 +302,7 @@ David Salmon,David Salmon,indology-author-4949ca6bc0,confirmed,1.0,exact normali
 Francois Quiviger,Francois Quiviger,indology-author-4727b51f57,confirmed,1.0,exact normalized display-name group,1995-08-17T09:31:59+00:00,1997-10-13T18:54:44+00:00,33,32
 François Patte,François Patte,indology-author-a77b8fee43,confirmed,1.0,exact normalized display-name group,2000-05-16T17:43:15+00:00,2026-01-30T09:56:36+00:00,33,24
 Gene Thursby,Gene Thursby,indology-author-ca0a9322d5,confirmed,1.0,exact normalized display-name group,1995-10-18T03:23:42+00:00,1998-04-20T17:41:31+00:00,33,32
+Nataliya Yanchevskaya,Nataliya Yanchevskaya,indology-author-6d5e2722fc,confirmed,1.0,exact normalized display-name group,2016-05-01T19:43:14+00:00,2026-12-29T19:21:47+00:00,33,24
 Aleksandar Uskokov,Aleksandar Uskokov,indology-author-6a3c9c1ca7,confirmed,1.0,exact normalized display-name group,2013-02-19T15:13:24+00:00,2019-04-02T12:44:39+00:00,32,22
 Alex Passi,Alex Passi,indology-author-e6541a47e7,confirmed,1.0,exact normalized display-name group,2002-07-19T19:09:53+00:00,2008-12-01T11:33:45+00:00,32,28
 "Eltschinger, Vincent","Eltschinger, Vincent",indology-author-b1d7569268,confirmed,1.0,exact normalized display-name group,2013-05-27T11:32:19+00:00,2025-06-16T10:24:00+00:00,32,28
@@ -310,21 +311,21 @@ Gérard Huet,Gérard Huet,indology-author-24da3df86a,confirmed,1.0,exact normali
 Harsha V. Dehejia,Harsha V. Dehejia,indology-author-f52d948054,confirmed,1.0,exact normalized display-name group,1998-09-21T12:40:03+00:00,2005-03-29T23:36:12+00:00,32,31
 Jon Skarpeid,Jon Skarpeid,indology-author-7d762dc471,confirmed,1.0,exact normalized display-name group,1996-04-18T02:18:24+00:00,2020-08-27T12:55:13+00:00,32,31
 K S Arjunwadkar,K S Arjunwadkar,indology-author-50301e472b,confirmed,1.0,exact normalized display-name group,1999-05-31T12:08:18+00:00,1999-11-29T15:25:21+00:00,32,29
-Nataliya Yanchevskaya,Nataliya Yanchevskaya,indology-author-6d5e2722fc,confirmed,1.0,exact normalized display-name group,2016-05-01T19:43:14+00:00,2026-10-19T05:36:20+00:00,32,23
 Peter M. Scharf,Peter M. Scharf,indology-author-c9e63a522c,confirmed,1.0,exact normalized display-name group,1992-04-09T17:11:25+00:00,2013-03-14T15:55:25+00:00,32,28
 Sid Harth,Sid Harth,indology-author-8ca81ae546,confirmed,1.0,exact normalized display-name group,1995-01-15T16:31:38+00:00,1995-05-07T09:18:54+00:00,32,26
 Timothy Lubin,Timothy Lubin,indology-author-8da802edbe,confirmed,1.0,exact normalized display-name group,1996-03-05T00:45:34+00:00,2008-02-15T13:06:32+00:00,32,28
 Vidhyanath K. Rao,Vidhyanath K. Rao,indology-author-6285e559db,confirmed,1.0,exact normalized display-name group,1994-11-30T13:12:43+00:00,1998-11-11T17:13:26+00:00,32,31
 Viktoria Lyssenko,Viktoria Lyssenko,indology-author-44f503e9bf,confirmed,1.0,exact normalized display-name group,2008-08-07T18:13:44+00:00,2013-05-29T05:40:02+00:00,32,23
+Agnes Korn,Agnes Korn,indology-author-268f9cf409,confirmed,1.0,exact normalized display-name group,2021-08-16T15:01:57+00:00,2026-12-29T11:20:57+00:00,31,27
 Ana Bajzelj,Ana Bajzelj,indology-author-eae729effa,confirmed,1.0,exact normalized display-name group,2022-01-10T19:20:15+00:00,2026-08-25T17:33:50+00:00,31,29
 Anthony P Stone,Anthony P Stone,indology-author-145faa5c91,confirmed,1.0,exact normalized display-name group,1997-01-09T17:05:20+00:00,1999-06-20T11:23:05+00:00,31,29
 Balogh Dániel,Balogh Dániel,indology-author-e477d23411,confirmed,1.0,exact normalized display-name group,2012-12-18T09:39:19+00:00,2019-01-13T15:16:22+00:00,31,27
 John Peterson,John Peterson,indology-author-249bb8a0e8,confirmed,1.0,exact normalized display-name group,1996-08-01T08:49:59+00:00,2023-08-02T12:00:13+00:00,31,30
 Paul G. Hackett,Paul G. Hackett,indology-author-a58c2e10e5,confirmed,1.0,exact normalized display-name group,2006-03-22T15:41:53+00:00,2010-09-24T13:38:04+00:00,31,28
 winnie fellows,winnie fellows,indology-author-cca55459f5,confirmed,1.0,exact normalized display-name group,1998-01-21T16:32:19+00:00,1999-02-05T17:42:42+00:00,31,26
-Agnes Korn,Agnes Korn,indology-author-268f9cf409,confirmed,1.0,exact normalized display-name group,2021-08-16T15:01:57+00:00,2025-08-13T09:48:43+00:00,30,26
 Alexandra Vandergeer,Alexandra Vandergeer,indology-author-2b408883ad,confirmed,1.0,exact normalized display-name group,2009-01-20T08:44:49+00:00,2010-12-07T12:10:12+00:00,30,11
 Andrew Glass,Andrew Glass,indology-author-c5f17d8fe8,confirmed,1.0,exact normalized display-name group,2002-02-10T22:12:18+00:00,2010-05-19T01:25:45+00:00,30,22
+Arjuna S R,Arjuna S R,indology-author-3542135e61,confirmed,1.0,exact normalized display-name group,2016-09-22T06:37:57+00:00,2026-12-25T01:30:06+00:00,30,29
 Jean-Michel Delire,Jean-Michel Delire,indology-author-4b3f6107c7,confirmed,1.0,exact normalized display-name group,2007-07-24T15:57:16+00:00,2017-06-13T18:46:17+00:00,30,27
 Jogesh Panda,Jogesh Panda,indology-author-75b867f85a,confirmed,1.0,exact normalized display-name group,1998-06-10T21:07:34+00:00,2001-02-20T00:04:00+00:00,30,28
 KORN Agnes,KORN Agnes,indology-author-2b2b7b0652,confirmed,1.0,exact normalized display-name group,2019-03-04T08:41:52+00:00,2026-10-06T11:05:13+00:00,30,23
@@ -332,20 +333,19 @@ Lynken Ghose,Lynken Ghose,indology-author-f23dd584cf,confirmed,1.0,exact normali
 "Mehner, Maximilian | GRETIL","Mehner, Maximilian | GRETIL",indology-author-73974fa6ea,confirmed,1.0,exact normalized display-name group,2016-04-11T13:58:33+00:00,2020-09-16T10:19:12+00:00,30,30
 Michael Hahn,Michael Hahn,indology-author-e62c55d7af,confirmed,1.0,exact normalized display-name group,2002-01-26T21:24:05+00:00,2014-06-11T15:58:20+00:00,30,26
 Oliver Fallon,Oliver Fallon,indology-author-91bc2a0fef,confirmed,1.0,exact normalized display-name group,2008-03-25T07:36:42+00:00,2025-10-25T16:51:11+00:00,30,23
+Paolo E. Rosati,Paolo E. Rosati,indology-author-27528c260f,confirmed,1.0,exact normalized display-name group,2022-08-26T17:13:51+00:00,2026-12-29T13:14:25+00:00,30,25
 Phillip Ernest,Phillip Ernest,indology-author-357d8074ff,confirmed,1.0,exact normalized display-name group,2000-08-02T02:22:49+00:00,2001-04-11T12:03:46+00:00,30,29
 Samuel Wright,Samuel Wright,indology-author-a71aba5dd6,confirmed,1.0,exact normalized display-name group,2014-11-01T17:39:57+00:00,2023-02-25T14:41:58+00:00,30,24
 Anurupa Naik,Anurupa Naik,indology-author-1ebde6b8a4,confirmed,1.0,exact normalized display-name group,2015-04-08T05:55:16+00:00,2022-07-26T04:48:55+00:00,29,16
-Arjuna S R,Arjuna S R,indology-author-3542135e61,confirmed,1.0,exact normalized display-name group,2016-09-22T06:37:57+00:00,2026-10-20T10:49:28+00:00,29,28
+Archana Venkatesan,Archana Venkatesan,indology-author-7e43b37d50,confirmed,1.0,exact normalized display-name group,2015-09-13T17:42:41+00:00,2026-12-25T18:06:42+00:00,29,27
 "Brendan S. Gillon, Prof.","Brendan S. Gillon, Prof.",indology-author-864469eba0,confirmed,1.0,exact normalized display-name group,2013-05-20T22:54:24+00:00,2024-06-08T21:07:15+00:00,29,26
 Claudius Teodorescu,Claudius Teodorescu,indology-author-50fd9cc6d0,confirmed,1.0,exact normalized display-name group,2016-08-01T16:36:41+00:00,2026-01-15T11:52:13+00:00,29,20
 Erik Seldeslachts,Erik Seldeslachts,indology-author-af3941e4f7,confirmed,1.0,exact normalized display-name group,1997-12-09T14:33:40+00:00,1999-09-23T17:46:47+00:00,29,23
 Jean Fezas,Jean Fezas,indology-author-cccf966bff,confirmed,1.0,exact normalized display-name group,1996-11-02T09:33:37+00:00,2009-03-25T07:21:20+00:00,29,29
-Paolo E. Rosati,Paolo E. Rosati,indology-author-27528c260f,confirmed,1.0,exact normalized display-name group,2022-08-26T17:13:51+00:00,2026-10-12T21:15:35+00:00,29,24
 Patricia Meredith Greer,Patricia Meredith Greer,indology-author-bc79d6fa4b,confirmed,1.0,exact normalized display-name group,1997-01-22T00:16:28+00:00,2001-03-06T18:23:48+00:00,29,29
 Thomas B. Ridgeway,Thomas B. Ridgeway,indology-author-5a75578b3c,confirmed,1.0,exact normalized display-name group,1991-06-25T04:17:00+00:00,1994-11-17T23:02:22+00:00,29,27
 marina orelskaya,marina orelskaya,indology-author-24ca60e11f,confirmed,1.0,exact normalized display-name group,2000-09-07T10:51:05+00:00,2009-01-22T20:24:40+00:00,29,27
 Alf Hiltebeitel,Alf Hiltebeitel,indology-author-031d9823b0,confirmed,1.0,exact normalized display-name group,1997-05-12T14:15:13+00:00,2013-04-01T02:38:56+00:00,28,28
-Archana Venkatesan,Archana Venkatesan,indology-author-7e43b37d50,confirmed,1.0,exact normalized display-name group,2015-09-13T17:42:41+00:00,2026-05-15T16:13:27+00:00,28,26
 "Bijlert, V.A. van","Bijlert, V.A. van",indology-author-6294234043,confirmed,1.0,exact normalized display-name group,2013-05-15T05:04:56+00:00,2020-10-30T13:54:49+00:00,28,22
 Bob Peck,Bob Peck,indology-author-4e33929abf,confirmed,1.0,exact normalized display-name group,2000-01-31T17:25:20+00:00,2001-04-05T12:44:17+00:00,28,28
 Chris Wooff,Chris Wooff,indology-author-8a85bdd886,confirmed,1.0,exact normalized display-name group,1991-11-17T20:55:10+00:00,2001-07-14T19:36:58+00:00,28,28
@@ -355,6 +355,7 @@ Jonathan Peterson,Jonathan Peterson,indology-author-81bb09d527,confirmed,1.0,exa
 Mandakranta Bose,Mandakranta Bose,indology-author-e8b0d26bd6,confirmed,1.0,exact normalized display-name group,1994-08-18T22:33:00+00:00,2000-10-07T00:00:19+00:00,28,28
 Mariana Caixeiro,Mariana Caixeiro,indology-author-8e98d2a9ab,confirmed,1.0,exact normalized display-name group,1997-08-18T00:00:50+00:00,2001-03-06T19:23:48+00:00,28,21
 Mikael Aktor,Mikael Aktor,indology-author-aa978152db,confirmed,1.0,exact normalized display-name group,1995-02-10T15:21:30+00:00,2002-01-08T16:02:37+00:00,28,27
+"Nemec, John William (jwn3y)","Nemec, John William (jwn3y)",indology-author-59d1c25eae,confirmed,1.0,exact normalized display-name group,2019-04-02T13:35:07+00:00,2026-12-17T16:50:53+00:00,28,25
 Stuart Ray Sarbacker,Stuart Ray Sarbacker,indology-author-88bd7c270b,confirmed,1.0,exact normalized display-name group,2000-01-09T15:19:52+00:00,2021-06-24T18:13:20+00:00,28,27
 "Blinderman, Radha","Blinderman, Radha",indology-author-a2db798d49,confirmed,1.0,exact normalized display-name group,2020-05-14T13:04:10+00:00,2026-05-05T12:27:08+00:00,27,19
 Deepro Chakraborty,Deepro Chakraborty,indology-author-faa8a7442b,confirmed,1.0,exact normalized display-name group,2018-02-13T03:48:47+00:00,2025-03-19T18:10:54+00:00,27,19
@@ -364,6 +365,7 @@ Francois Obrist,Francois Obrist,indology-author-2cdcab1eac,confirmed,1.0,exact n
 James L. Fitzgerald,James L. Fitzgerald,indology-author-95cb171dbf,confirmed,1.0,exact normalized display-name group,1995-04-21T20:56:44+00:00,2007-09-03T22:15:46+00:00,27,25
 Joerg Gengnagel,Joerg Gengnagel,indology-author-302fa237d9,confirmed,1.0,exact normalized display-name group,2002-07-19T13:16:01+00:00,2016-01-28T12:13:53+00:00,27,25
 Richard P. Hayes,Richard P. Hayes,indology-author-c601dd56d2,confirmed,1.0,exact normalized display-name group,1991-02-06T00:40:44+00:00,2010-02-17T19:03:00+00:00,27,22
+Viktoria Lysenko,Viktoria Lysenko,indology-author-e6b2a80f04,confirmed,1.0,exact normalized display-name group,2013-06-16T10:52:26+00:00,2026-12-29T17:21:54+00:00,27,23
 purushottama bilimoria,purushottama bilimoria,indology-author-36a1d37eb2,confirmed,1.0,exact normalized display-name group,1993-10-04T10:00:09+00:00,1996-11-12T23:28:24+00:00,27,27
 David R. Israel,David R. Israel,indology-author-797027e5d7,confirmed,1.0,exact normalized display-name group,1997-03-26T20:38:14+00:00,1997-11-21T22:03:47+00:00,26,25
 Dr Y. Vassilkov,Dr Y. Vassilkov,indology-author-94143c99d6,confirmed,1.0,exact normalized display-name group,2000-09-20T19:29:24+00:00,2001-01-25T14:42:25+00:00,26,25
@@ -374,9 +376,8 @@ Julia Leslie,Julia Leslie,indology-author-94e711192d,confirmed,1.0,exact normali
 Mark McClish,Mark McClish,indology-author-db4b592996,confirmed,1.0,exact normalized display-name group,2015-09-02T16:11:10+00:00,2024-01-08T18:30:52+00:00,26,19
 Mārcis Gasūns,Mārcis Gasūns,indology-author-f2bfd86948,confirmed,1.0,exact normalized display-name group,2017-12-29T10:08:10+00:00,2025-02-28T13:15:46+00:00,26,25
 Narahari Achar,Narahari Achar,indology-author-19f28c8122,confirmed,1.0,exact normalized display-name group,1997-02-25T11:11:41+00:00,2001-04-12T17:31:53+00:00,26,26
-"Nemec, John William (jwn3y)","Nemec, John William (jwn3y)",indology-author-59d1c25eae,confirmed,1.0,exact normalized display-name group,2019-04-02T13:35:07+00:00,2026-08-01T20:41:27+00:00,26,23
 Rembert Lutjeharms,Rembert Lutjeharms,indology-author-66eb531830,confirmed,1.0,exact normalized display-name group,2015-03-03T17:17:29+00:00,2026-05-04T17:14:31+00:00,26,23
-Viktoria Lysenko,Viktoria Lysenko,indology-author-e6b2a80f04,confirmed,1.0,exact normalized display-name group,2013-06-16T10:52:26+00:00,2025-07-13T21:10:44+00:00,26,22
+Sebastian Nehrdich,Sebastian Nehrdich,indology-author-2bdb3f39d0,confirmed,1.0,exact normalized display-name group,2019-02-02T23:22:29+00:00,2026-12-18T06:49:30+00:00,26,22
 Bradley Clough,Bradley Clough,indology-author-99937f71bd,confirmed,1.0,exact normalized display-name group,2002-12-11T12:36:07+00:00,2025-02-26T09:27:25+00:00,25,23
 George Cronk,George Cronk,indology-author-ab353baf20,confirmed,1.0,exact normalized display-name group,1998-03-20T22:07:31+00:00,2001-03-16T23:23:26+00:00,25,21
 John Richards,John Richards,indology-author-e09407f9ab,confirmed,1.0,exact normalized display-name group,1995-01-05T11:37:52+00:00,2000-12-27T17:06:44+00:00,25,24
@@ -387,6 +388,7 @@ Vitus Angermeier,Vitus Angermeier,indology-author-b0c8b12739,confirmed,1.0,exact
 elisa freschi,elisa freschi,indology-author-a4750c1897,confirmed,1.0,exact normalized display-name group,2009-03-19T21:25:34+00:00,2020-01-14T07:19:32+00:00,25,24
 john grimes,john grimes,indology-author-41661363d4,confirmed,1.0,exact normalized display-name group,1998-01-16T13:02:57+00:00,2001-03-20T20:15:51+00:00,25,24
 naresh keerthi,naresh keerthi,indology-author-03706996a9,confirmed,1.0,exact normalized display-name group,2015-07-29T04:57:20+00:00,2024-06-24T14:12:27+00:00,25,22
+AJ Misra,AJ Misra,indology-author-6da259fcd7,confirmed,1.0,exact normalized display-name group,2017-04-13T16:05:17+00:00,2026-12-09T16:34:08+00:00,24,21
 "Aditya, the Cheerful Hindu Skeptic","Aditya, the Cheerful Hindu Skeptic",indology-author-7923abab66,confirmed,1.0,exact normalized display-name group,2000-11-16T10:08:20+00:00,2001-02-15T13:48:15+00:00,24,19
 Alessandro Battistini,Alessandro Battistini,indology-author-8f99255eb7,confirmed,1.0,exact normalized display-name group,2014-02-06T18:27:04+00:00,2020-11-25T18:20:44+00:00,24,20
 Anna Aurelia Esposito,Anna Aurelia Esposito,indology-author-1038ba319e,confirmed,1.0,exact normalized display-name group,2017-10-10T06:06:27+00:00,2025-05-07T20:37:02+00:00,24,21
@@ -398,10 +400,8 @@ Geeta Bharathan,Geeta Bharathan,indology-author-d3a9e98bbf,confirmed,1.0,exact n
 L. Suresh Kumar-LSK,L. Suresh Kumar-LSK,indology-author-f14ff8303e,confirmed,1.0,exact normalized display-name group,2000-12-12T00:41:52+00:00,2001-04-14T02:19:05+00:00,24,21
 Manish Rajan Walvekar,Manish Rajan Walvekar,indology-author-507ea168b8,confirmed,1.0,exact normalized display-name group,2022-03-15T13:40:12+00:00,2026-01-31T05:53:40+00:00,24,16
 Michael Everson,Michael Everson,indology-author-5134ec4f3f,confirmed,1.0,exact normalized display-name group,1993-06-18T18:40:33+00:00,2000-04-21T19:43:27+00:00,24,22
-Sebastian Nehrdich,Sebastian Nehrdich,indology-author-2bdb3f39d0,confirmed,1.0,exact normalized display-name group,2019-02-02T23:22:29+00:00,2026-06-24T03:47:22+00:00,24,20
 Shikaripura Harihareswara,Shikaripura Harihareswara,indology-author-0da51c22dd,confirmed,1.0,exact normalized display-name group,1997-04-06T18:10:40+00:00,2001-03-10T20:07:45+00:00,24,24
 Ute Huesken,Ute Huesken,indology-author-d902b45f3d,confirmed,1.0,exact normalized display-name group,2007-11-03T23:09:20+00:00,2018-07-20T12:07:19+00:00,24,24
-AJ Misra,AJ Misra,indology-author-6da259fcd7,confirmed,1.0,exact normalized display-name group,2017-04-13T16:05:17+00:00,2026-09-17T11:29:05+00:00,23,20
 Aleix Ruiz Falqués,Aleix Ruiz Falqués,indology-author-2dc02c2e19,confirmed,1.0,exact normalized display-name group,2019-03-07T06:39:55+00:00,2023-07-18T16:15:33+00:00,23,17
 Carlos Lopez,Carlos Lopez,indology-author-013440993c,confirmed,1.0,exact normalized display-name group,1994-11-06T02:34:54+00:00,2000-10-28T10:25:01+00:00,23,22
 Charles Li,Charles Li,indology-author-1db0c8a669,confirmed,1.0,exact normalized display-name group,2015-01-07T03:07:25+00:00,2026-01-15T17:18:55+00:00,23,20
@@ -430,6 +430,7 @@ Arash Zeini,Arash Zeini,indology-author-caa48747e0,confirmed,1.0,exact normalize
 Bihani Sarkar,Bihani Sarkar,indology-author-8f5c79af9e,confirmed,1.0,exact normalized display-name group,2014-02-13T12:00:33+00:00,2025-02-19T12:08:06+00:00,21,14
 Bindu Bhat,Bindu Bhat,indology-author-3674818829,confirmed,1.0,exact normalized display-name group,2003-08-07T15:43:34+00:00,2007-12-15T01:05:55+00:00,21,19
 Bindu Bhatt,Bindu Bhatt,indology-author-6aa34e6df4,confirmed,1.0,exact normalized display-name group,2003-05-07T15:50:54+00:00,2014-07-25T16:56:55+00:00,21,20
+Brendan Gillon,Brendan Gillon,indology-author-6e49aac2df,confirmed,1.0,exact normalized display-name group,2008-11-28T20:20:07+00:00,2026-12-29T22:19:57+00:00,21,21
 Charles Wikner,Charles Wikner,indology-author-bcbbb5a1eb,confirmed,1.0,exact normalized display-name group,1996-06-27T18:03:54+00:00,2001-01-03T14:53:08+00:00,21,19
 Christopher Fernandez,Christopher Fernandez,indology-author-7dbc17a877,confirmed,1.0,exact normalized display-name group,1999-01-05T15:58:48+00:00,1999-02-26T21:01:59+00:00,21,17
 Dominik Haas,Dominik Haas,indology-author-e78178cfc0,confirmed,1.0,exact normalized display-name group,2018-10-08T08:00:00+00:00,2021-10-19T08:51:27+00:00,21,17
@@ -446,7 +447,6 @@ Robin Kornman,Robin Kornman,indology-author-cc24c77b09,confirmed,1.0,exact norma
 Thomas Malten,Thomas Malten,indology-author-4982e4e54d,confirmed,1.0,exact normalized display-name group,1991-07-18T17:12:34+00:00,1996-02-08T14:30:35+00:00,21,20
 jagan nadh,jagan nadh,indology-author-7b6bbfb516,confirmed,1.0,exact normalized display-name group,2003-04-25T10:58:39+00:00,2006-03-29T08:13:28+00:00,21,21
 petra kieffer-Pülz,petra kieffer-Pülz,indology-author-d2d0b59761,confirmed,1.0,exact normalized display-name group,2008-12-28T12:50:00+00:00,2012-05-09T15:45:31+00:00,21,19
-Brendan Gillon,Brendan Gillon,indology-author-6e49aac2df,confirmed,1.0,exact normalized display-name group,2008-11-28T20:20:07+00:00,2025-05-15T00:38:07+00:00,20,20
 Bruno Lo Turco,Bruno Lo Turco,indology-author-4a1f92f43b,confirmed,1.0,exact normalized display-name group,1998-02-25T21:41:55+00:00,2025-05-23T14:49:39+00:00,20,19
 Chandan R. Narayan,Chandan R. Narayan,indology-author-d5c8cdd0fe,confirmed,1.0,exact normalized display-name group,1999-05-15T11:04:55+00:00,2001-04-04T20:40:00+00:00,20,18
 Corinna Wessels-Mevissen,Corinna Wessels-Mevissen,indology-author-741d5462a9,confirmed,1.0,exact normalized display-name group,2010-06-08T10:30:07+00:00,2025-02-04T19:57:45+00:00,20,18
@@ -488,6 +488,7 @@ Kush Depala,Kush Depala,indology-author-18782c1348,confirmed,1.0,exact normalize
 "Mahadevan, Thennilapuram","Mahadevan, Thennilapuram",indology-author-d992fbe1bd,confirmed,1.0,exact normalized display-name group,2001-10-23T01:50:10+00:00,2011-02-21T23:05:08+00:00,19,18
 Muneo Tokunaga,Muneo Tokunaga,indology-author-977001c016,confirmed,1.0,exact normalized display-name group,1996-10-19T04:55:38+00:00,2007-06-06T00:57:52+00:00,19,18
 Naseem Hines,Naseem Hines,indology-author-7dc84ecc6b,confirmed,1.0,exact normalized display-name group,1997-01-19T21:23:09+00:00,2001-04-17T22:09:48+00:00,19,19
+Pranav Prakash,Pranav Prakash,indology-author-b7fe765333,confirmed,1.0,exact normalized display-name group,2023-03-20T09:54:18+00:00,2026-12-08T14:48:55+00:00,19,13
 Ralph Bunker,Ralph Bunker,indology-author-f63110d511,confirmed,1.0,exact normalized display-name group,1996-05-06T00:20:02+00:00,1999-05-06T21:53:41+00:00,19,18
 Rohit Chopra,Rohit Chopra,indology-author-a4bfc42196,confirmed,1.0,exact normalized display-name group,2000-12-05T14:24:19+00:00,2001-03-24T19:12:40+00:00,19,17
 S Jain,S Jain,indology-author-42bb65a1a8,confirmed,1.0,exact normalized display-name group,1995-02-16T02:31:44+00:00,1996-05-26T20:44:04+00:00,19,19
@@ -505,7 +506,7 @@ J. Daniel White,J. Daniel White,indology-author-06c864e2f3,confirmed,1.0,exact n
 Jaap Pranger,Jaap Pranger,indology-author-3838a7fd9c,confirmed,1.0,exact normalized display-name group,1997-09-26T04:31:08+00:00,2001-02-05T00:46:54+00:00,18,18
 Jan Houben,Jan Houben,indology-author-37e2190f65,confirmed,1.0,exact normalized display-name group,2007-06-21T16:00:48+00:00,2009-06-22T19:18:24+00:00,18,18
 John Lowe,John Lowe,indology-author-ce4833749e,confirmed,1.0,exact normalized display-name group,2019-05-15T19:18:49+00:00,2023-07-07T12:53:39+00:00,18,13
-Pranav Prakash,Pranav Prakash,indology-author-b7fe765333,confirmed,1.0,exact normalized display-name group,2023-03-20T09:54:18+00:00,2026-07-14T22:09:22+00:00,18,13
+R. P. Jain,R. P. Jain,indology-author-97c22b0400,confirmed,1.0,exact normalized display-name group,2016-03-10T10:09:42+00:00,2026-12-31T14:58:03+00:00,18,17
 Richard Barz,Richard Barz,indology-author-d6b570186d,confirmed,1.0,exact normalized display-name group,1997-10-24T09:03:30+00:00,2000-09-05T03:45:16+00:00,18,18
 Richard Hayes,Richard Hayes,indology-author-27d16f98db,confirmed,1.0,exact normalized display-name group,1990-11-29T10:42:30+00:00,2013-11-13T18:29:23+00:00,18,17
 "Rocher, Rosane D","Rocher, Rosane D",indology-author-a51a88a96c,confirmed,1.0,exact normalized display-name group,2018-11-01T02:28:00+00:00,2020-01-14T04:09:00+00:00,18,13
@@ -521,11 +522,11 @@ Finnian Moore-Gerety,Finnian Moore-Gerety,indology-author-682da97063,confirmed,1
 Ingo Strauch,Ingo Strauch,indology-author-b86cb60f37,confirmed,1.0,exact normalized display-name group,2007-11-13T16:49:41+00:00,2025-05-04T20:06:50+00:00,17,17
 "Manring, Rebecca","Manring, Rebecca",indology-author-c7f17da4e9,confirmed,1.0,exact normalized display-name group,2002-02-13T10:07:16+00:00,2012-11-07T15:21:51+00:00,17,17
 Nina Mirnig,Nina Mirnig,indology-author-3c97d00f46,confirmed,1.0,exact normalized display-name group,2009-06-27T11:08:49+00:00,2026-09-10T10:45:34+00:00,17,16
-R. P. Jain,R. P. Jain,indology-author-97c22b0400,confirmed,1.0,exact normalized display-name group,2016-03-10T10:09:42+00:00,2026-10-01T03:15:50+00:00,17,17
 "Rastelli, Marion","Rastelli, Marion",indology-author-b8fc600dcd,confirmed,1.0,exact normalized display-name group,2011-06-28T14:33:16+00:00,2026-10-13T10:23:24+00:00,17,17
 "Shaw, Julia","Shaw, Julia",indology-author-1577358a41,confirmed,1.0,exact normalized display-name group,2016-05-17T13:14:58+00:00,2023-03-06T20:17:13+00:00,17,11
 Srilata Raman,Srilata Raman,indology-author-a7f3b018ec,confirmed,1.0,exact normalized display-name group,2020-05-26T13:05:15+00:00,2025-12-25T11:53:50+00:00,17,17
 Thomas Lehmann,Thomas Lehmann,indology-author-425bba06ce,confirmed,1.0,exact normalized display-name group,1996-09-27T13:40:33+00:00,2000-08-14T09:04:39+00:00,17,17
+Timothy Cahill,Timothy Cahill,indology-author-102aaef9de,confirmed,1.0,exact normalized display-name group,2019-07-15T23:02:58+00:00,2026-12-16T15:47:16+00:00,17,14
 Vielle Christophe,Vielle Christophe,indology-author-050a46c16f,confirmed,1.0,exact normalized display-name group,1998-10-09T22:01:26+00:00,2002-04-24T12:55:35+00:00,17,17
 Aditya Mishra,Aditya Mishra,indology-author-72e35cbc65,confirmed,1.0,exact normalized display-name group,1994-09-11T18:28:54+00:00,2001-03-01T19:24:45+00:00,16,14
 Alberto Pelissero,Alberto Pelissero,indology-author-6306e6ad7f,confirmed,1.0,exact normalized display-name group,1998-06-25T15:37:33+00:00,2008-06-30T12:09:46+00:00,16,16
@@ -545,10 +546,11 @@ Malcolm Keating,Malcolm Keating,indology-author-4e7ecd8da4,confirmed,1.0,exact n
 "Nathan Katz, University of South Florida","Nathan Katz, University of South Florida",indology-author-41be557fab,confirmed,1.0,exact normalized display-name group,1993-03-25T23:00:25+00:00,1994-05-01T17:20:00+00:00,16,14
 Paliath Narendran,Paliath Narendran,indology-author-15dcbc402e,confirmed,1.0,exact normalized display-name group,1994-09-26T19:01:17+00:00,1998-03-22T17:11:39+00:00,16,16
 Peter Gaeffke,Peter Gaeffke,indology-author-37bd2e3f7a,confirmed,1.0,exact normalized display-name group,1996-01-31T03:37:55+00:00,1996-07-17T17:43:28+00:00,16,15
-Timothy Cahill,Timothy Cahill,indology-author-102aaef9de,confirmed,1.0,exact normalized display-name group,2019-07-15T23:02:58+00:00,2026-09-11T15:17:20+00:00,16,13
+Shrinivasa Varakhedi,Shrinivasa Varakhedi,indology-author-55765748a5,confirmed,1.0,exact normalized display-name group,2012-02-04T17:24:04+00:00,2026-12-29T14:06:30+00:00,16,16
 carlo della casa,carlo della casa,indology-author-c5ef0fbfd0,confirmed,1.0,exact normalized display-name group,1993-03-29T23:24:23+00:00,1995-01-13T18:21:09+00:00,16,16
 eva de clercq,eva de clercq,indology-author-f08fa4bfd2,confirmed,1.0,exact normalized display-name group,2019-09-16T07:56:57+00:00,2025-02-24T15:05:30+00:00,16,16
 Alec McAllister,Alec McAllister,indology-author-32932b9123,confirmed,1.0,exact normalized display-name group,1995-04-21T16:07:28+00:00,1997-05-14T13:13:02+00:00,15,15
+Aleix Ruiz-Falqués,Aleix Ruiz-Falqués,indology-author-ae4a980c05,confirmed,1.0,exact normalized display-name group,2020-06-13T10:36:42+00:00,2026-12-26T17:42:50+00:00,15,11
 Alok Kumar,Alok Kumar,indology-author-b7aab8eb45,confirmed,1.0,exact normalized display-name group,1998-03-06T20:52:41+00:00,2000-05-09T21:21:26+00:00,15,15
 Chiara Policardi,Chiara Policardi,indology-author-fc7298cd5e,confirmed,1.0,exact normalized display-name group,2014-09-29T04:34:47+00:00,2024-11-16T11:58:59+00:00,15,10
 Dick Plukker,Dick Plukker,indology-author-d9bfeb86ef,confirmed,1.0,exact normalized display-name group,1998-02-20T00:50:23+00:00,2021-01-26T15:43:50+00:00,15,15
@@ -561,14 +563,13 @@ NAYAK Anand,NAYAK Anand,indology-author-1d77805dfd,confirmed,1.0,exact normalize
 R Srinivasan,R Srinivasan,indology-author-51f5ae1b63,confirmed,1.0,exact normalized display-name group,2000-12-13T02:53:53+00:00,2000-12-30T21:47:59+00:00,15,13
 Roelf Barkhuis,Roelf Barkhuis,indology-author-b5d678cc3b,confirmed,1.0,exact normalized display-name group,1998-12-24T14:28:10+00:00,2017-11-24T12:02:14+00:00,15,14
 Sara McClintock,Sara McClintock,indology-author-4c40c4d914,confirmed,1.0,exact normalized display-name group,1997-11-24T09:31:32+00:00,2001-08-03T22:24:45+00:00,15,14
-Shrinivasa Varakhedi,Shrinivasa Varakhedi,indology-author-55765748a5,confirmed,1.0,exact normalized display-name group,2012-02-04T17:24:04+00:00,2024-06-09T02:10:05+00:00,15,15
 Tejas Aralere,Tejas Aralere,indology-author-8f7f7b7d89,confirmed,1.0,exact normalized display-name group,2016-08-08T16:23:42+00:00,2026-03-31T22:07:17+00:00,15,14
 Vasudha Narayanan,Vasudha Narayanan,indology-author-772909c3f9,confirmed,1.0,exact normalized display-name group,1996-03-28T01:22:16+00:00,2026-08-24T22:03:25+00:00,15,15
 Yigal Bronner,Yigal Bronner,indology-author-f5c7f90aaa,confirmed,1.0,exact normalized display-name group,1997-11-12T18:27:39+00:00,1998-07-23T23:23:48+00:00,15,15
 venetia ansell,venetia ansell,indology-author-8ea9cb251c,confirmed,1.0,exact normalized display-name group,2009-05-08T07:48:26+00:00,2011-11-10T12:49:00+00:00,15,15
 Adam Bowles,Adam Bowles,indology-author-daa051cda1,confirmed,1.0,exact normalized display-name group,1997-08-01T16:31:10+00:00,2023-03-14T15:02:11+00:00,14,14
 Al Collins,Al Collins,indology-author-4749c175a2,confirmed,1.0,exact normalized display-name group,2005-02-01T17:36:26+00:00,2019-07-31T01:36:56+00:00,14,13
-Aleix Ruiz-Falqués,Aleix Ruiz-Falqués,indology-author-ae4a980c05,confirmed,1.0,exact normalized display-name group,2020-06-13T10:36:42+00:00,2026-08-24T16:40:30+00:00,14,10
+Carmen Spiers,Carmen Spiers,indology-author-d279b4cea3,confirmed,1.0,exact normalized display-name group,2021-10-20T06:52:10+00:00,2026-12-10T09:16:31+00:00,14,11
 Christopher Austin,Christopher Austin,indology-author-6aa38ca1b7,confirmed,1.0,exact normalized display-name group,2012-10-01T18:52:11+00:00,2024-11-15T15:10:59+00:00,14,13
 DAVID GRAY,DAVID GRAY,indology-author-785b56cd80,confirmed,1.0,exact normalized display-name group,1999-05-06T16:07:50+00:00,2000-10-31T04:45:49+00:00,14,14
 Dileep Karanth,Dileep Karanth,indology-author-1ca1983269,confirmed,1.0,exact normalized display-name group,1994-08-19T15:54:15+00:00,1995-01-30T13:46:30+00:00,14,13
@@ -593,7 +594,6 @@ x kiepue,x kiepue,indology-author-a05a3317e1,confirmed,1.0,exact normalized disp
 Alan Thew,Alan Thew,indology-author-4b670d96ac,confirmed,1.0,exact normalized display-name group,1993-05-17T10:24:15+00:00,1999-10-25T00:11:00+00:00,13,13
 Burt Thorp,Burt Thorp,indology-author-c737e636b3,confirmed,1.0,exact normalized display-name group,1998-12-12T21:05:59+00:00,2000-05-09T15:02:30+00:00,13,12
 CHRISTOPHER GIBBONS,CHRISTOPHER GIBBONS,indology-author-4605f10ac9,confirmed,1.0,exact normalized display-name group,2012-09-16T00:25:48+00:00,2020-05-15T00:55:42+00:00,13,11
-Carmen Spiers,Carmen Spiers,indology-author-d279b4cea3,confirmed,1.0,exact normalized display-name group,2021-10-20T06:52:10+00:00,2026-10-07T15:06:58+00:00,13,10
 Chris Hibbard/E. Stern,Chris Hibbard/E. Stern,indology-author-36cdda6a3b,confirmed,1.0,exact normalized display-name group,1997-08-29T18:04:34+00:00,1998-01-29T21:33:30+00:00,13,13
 Daniel Stender,Daniel Stender,indology-author-89b4b488b6,confirmed,1.0,exact normalized display-name group,1998-07-28T08:02:55+00:00,2011-10-04T06:17:22+00:00,13,12
 "Davidson, Ronald M.","Davidson, Ronald M.",indology-author-acf7cf1d93,confirmed,1.0,exact normalized display-name group,2017-05-31T12:48:02+00:00,2026-04-25T12:44:00+00:00,13,11
@@ -602,6 +602,7 @@ Heinz Werner Wessler,Heinz Werner Wessler,indology-author-0337ecd4df,confirmed,1
 Jakub Cejka,Jakub Cejka,indology-author-bfd9a6f98e,confirmed,1.0,exact normalized display-name group,1996-08-23T22:03:39+00:00,1998-05-21T07:50:10+00:00,13,12
 Joel Tatelman,Joel Tatelman,indology-author-6fa0f88a1f,confirmed,1.0,exact normalized display-name group,1996-12-04T12:12:20+00:00,1997-07-30T16:02:26+00:00,13,13
 Judit Torzsok,Judit Torzsok,indology-author-77967cf3ad,confirmed,1.0,exact normalized display-name group,2011-07-30T20:23:40+00:00,2016-09-08T20:46:32+00:00,13,10
+Kie Pue,Kie Pue,indology-author-03b56ded77,confirmed,1.0,exact normalized display-name group,2025-02-14T19:02:55+00:00,2026-12-09T12:24:19+00:00,13,11
 Lielukhine D.N.,Lielukhine D.N.,indology-author-b9f9b39a49,confirmed,1.0,exact normalized display-name group,2001-10-22T17:47:30+00:00,2003-10-12T14:06:23+00:00,13,11
 Michael Shapiro,Michael Shapiro,indology-author-1944ba0a90,confirmed,1.0,exact normalized display-name group,1994-08-31T02:38:33+00:00,1998-11-06T18:42:44+00:00,13,13
 Nivedita Rout,Nivedita Rout,indology-author-0227be87f9,confirmed,1.0,exact normalized display-name group,2007-09-05T06:55:07+00:00,2017-01-07T18:43:47+00:00,13,13
@@ -631,7 +632,6 @@ Jay Thakar,Jay Thakar,indology-author-fd7295f99f,confirmed,1.0,exact normalized 
 Jesualdo Correia,Jesualdo Correia,indology-author-be27d0d626,confirmed,1.0,exact normalized display-name group,2000-07-19T01:28:44+00:00,2001-04-16T06:59:30+00:00,12,12
 Joel Bordeaux,Joel Bordeaux,indology-author-f5bbc54bdd,confirmed,1.0,exact normalized display-name group,2004-09-24T19:51:44+00:00,2017-03-24T16:16:00+00:00,12,12
 Kailash Srivastava,Kailash Srivastava,indology-author-69b369c5ef,confirmed,1.0,exact normalized display-name group,1999-09-28T11:06:42+00:00,2000-01-14T12:38:19+00:00,12,10
-Kie Pue,Kie Pue,indology-author-03b56ded77,confirmed,1.0,exact normalized display-name group,2025-02-14T19:02:55+00:00,2026-08-03T08:44:15+00:00,12,10
 Laurie Patton,Laurie Patton,indology-author-da2ec9b6b7,confirmed,1.0,exact normalized display-name group,1995-03-08T00:07:09+00:00,1999-05-05T11:39:54+00:00,12,12
 Lee Ling Ting,Lee Ling Ting,indology-author-e08f52f219,confirmed,1.0,exact normalized display-name group,2021-05-28T19:57:43+00:00,2024-06-14T13:31:08+00:00,12,9
 "Mahony, Bill","Mahony, Bill",indology-author-eba45f4480,confirmed,1.0,exact normalized display-name group,2001-12-10T09:30:27+00:00,2024-05-02T23:16:14+00:00,12,12
@@ -719,13 +719,17 @@ Olivia Cattedra,Olivia Cattedra,indology-author-34b60e304e,confirmed,1.0,exact n
 Paul (Kekai) Manansala,Paul (Kekai) Manansala,indology-author-36f4518127,confirmed,1.0,exact normalized display-name group,1998-02-21T03:45:42+00:00,1998-03-17T13:19:35+00:00,10,8
 Ravi Chawla,Ravi Chawla,indology-author-2b1bb811e0,confirmed,1.0,exact normalized display-name group,1999-12-18T22:36:27+00:00,2000-05-21T22:31:44+00:00,10,9
 Rebecca Manring,Rebecca Manring,indology-author-54bd0b96b4,confirmed,1.0,exact normalized display-name group,1996-09-04T14:36:21+00:00,2000-02-09T18:35:46+00:00,10,10
+"Reich, James David","Reich, James David",indology-author-0412315a4d,confirmed,1.0,exact normalized display-name group,2021-05-19T19:40:54+00:00,2026-12-17T20:27:08+00:00,10,9
 S Stephen,S Stephen,indology-author-c8652afa0d,confirmed,1.0,exact normalized display-name group,1999-09-11T07:14:20+00:00,1999-12-21T23:34:43+00:00,10,8
 "Schmücker, Marcus","Schmücker, Marcus",indology-author-f744c32460,confirmed,1.0,exact normalized display-name group,2011-12-06T02:56:19+00:00,2024-01-08T14:05:50+00:00,10,9
 Th. de Bruijn,Th. de Bruijn,indology-author-8bb19aaea4,confirmed,1.0,exact normalized display-name group,1998-06-29T10:12:55+00:00,1999-06-10T14:21:26+00:00,10,10
 Viktor V. Sukliyan,Viktor V. Sukliyan,indology-author-1f6f760438,confirmed,1.0,exact normalized display-name group,1998-03-06T18:38:51+00:00,1998-03-23T16:23:16+00:00,10,10
+Vincent Eltschinger,Vincent Eltschinger,indology-author-6cd8cdf515,confirmed,1.0,exact normalized display-name group,2008-12-05T16:40:32+00:00,2026-12-29T13:16:55+00:00,10,10
 Andrew Fort,Andrew Fort,indology-author-38d88c6ce6,confirmed,1.0,exact normalized display-name group,1994-01-11T17:18:52+00:00,1995-11-28T17:38:49+00:00,9,9
 Anna Slaczka,Anna Slaczka,indology-author-1cc7b210f0,confirmed,1.0,exact normalized display-name group,2013-06-29T12:19:47+00:00,2022-08-31T05:53:16+00:00,9,6
+Appasamy Murugaiyan,Appasamy Murugaiyan,indology-author-d5b2ff467a,confirmed,1.0,exact normalized display-name group,2024-04-21T17:41:40+00:00,2026-12-29T10:51:55+00:00,9,8
 Bapa Rao,Bapa Rao,indology-author-3a54a92171,confirmed,1.0,exact normalized display-name group,1998-03-27T13:14:05+00:00,1999-01-04T16:22:48+00:00,9,8
+Cezary Galewicz,Cezary Galewicz,indology-author-a9ae6a5f0e,confirmed,1.0,exact normalized display-name group,1996-05-30T12:38:54+00:00,2026-12-29T16:16:13+00:00,9,9
 "Clarke, Shayne","Clarke, Shayne",indology-author-78b0ac1ccc,confirmed,1.0,exact normalized display-name group,2016-02-04T14:18:33+00:00,2025-07-03T13:16:01+00:00,9,9
 Daud R. Ali,Daud R. Ali,indology-author-6c2daab8bd,confirmed,1.0,exact normalized display-name group,1995-03-28T03:39:10+00:00,1995-08-18T19:00:31+00:00,9,8
 David Jonsson,David Jonsson,indology-author-b610a23f74,confirmed,1.0,exact normalized display-name group,1999-04-22T10:16:53+00:00,1999-11-02T00:45:16+00:00,9,8
@@ -757,7 +761,6 @@ Patrick McAllister,Patrick McAllister,indology-author-8928f1fe9b,confirmed,1.0,e
 Professor D N Jha,Professor D N Jha,indology-author-98c0a94d9e,confirmed,1.0,exact normalized display-name group,2000-06-24T22:37:47+00:00,2000-08-11T15:50:37+00:00,9,9
 Rajeev P. Jain,Rajeev P. Jain,indology-author-8eebb4cafe,confirmed,1.0,exact normalized display-name group,2015-08-17T20:50:28+00:00,2023-08-16T08:28:57+00:00,9,9
 Rama Balasubramanian,Rama Balasubramanian,indology-author-6c2371db6c,confirmed,1.0,exact normalized display-name group,1997-10-06T14:16:13+00:00,1998-02-26T13:35:17+00:00,9,6
-"Reich, James David","Reich, James David",indology-author-0412315a4d,confirmed,1.0,exact normalized display-name group,2021-05-19T19:40:54+00:00,2024-11-04T20:37:07+00:00,9,8
 Rosina Pastore,Rosina Pastore,indology-author-f5facaf7ad,confirmed,1.0,exact normalized display-name group,2025-09-07T13:41:41+00:00,2025-11-27T08:04:06+00:00,9,3
 Sravana Borkataky-Varma,Sravana Borkataky-Varma,indology-author-e0e031491c,confirmed,1.0,exact normalized display-name group,2018-10-28T17:57:39+00:00,2023-05-01T14:16:45+00:00,9,9
 Sugandha Johar,Sugandha Johar,indology-author-f634b850c2,confirmed,1.0,exact normalized display-name group,1996-12-09T06:50:11+00:00,1997-10-02T12:37:29+00:00,9,9
@@ -765,16 +768,13 @@ Svevo D'Onofrio,Svevo D'Onofrio,indology-author-1d8f400c25,confirmed,1.0,exact n
 Tamar Reich,Tamar Reich,indology-author-c4447cabf8,confirmed,1.0,exact normalized display-name group,2003-12-09T23:41:18+00:00,2005-06-28T12:48:23+00:00,9,8
 "Thomas C, Burke","Thomas C, Burke",indology-author-d0e0422485,confirmed,1.0,exact normalized display-name group,1999-11-07T22:34:34+00:00,2001-02-24T12:20:12+00:00,9,9
 Thomas Kintaert,Thomas Kintaert,indology-author-f05affbcc1,confirmed,1.0,exact normalized display-name group,2009-11-23T15:34:24+00:00,2017-07-08T08:35:39+00:00,9,9
-Vincent Eltschinger,Vincent Eltschinger,indology-author-6cd8cdf515,confirmed,1.0,exact normalized display-name group,2008-12-05T16:40:32+00:00,2012-04-02T10:50:33+00:00,9,9
 Warner Belanger,Warner Belanger,indology-author-9c589debaf,confirmed,1.0,exact normalized display-name group,1997-09-22T02:08:00+00:00,2016-04-22T02:18:38+00:00,9,8
 balakrishnan raju,balakrishnan raju,indology-author-3ec69bd126,confirmed,1.0,exact normalized display-name group,1999-06-22T13:27:54+00:00,2000-09-04T22:41:13+00:00,9,9
 dmitry shevchenko,dmitry shevchenko,indology-author-b441bbbc06,confirmed,1.0,exact normalized display-name group,2023-07-09T13:45:35+00:00,2026-10-18T11:53:10+00:00,9,7
 rainer stuhrmann,rainer stuhrmann,indology-author-5711b6bf32,confirmed,1.0,exact normalized display-name group,2016-07-02T16:36:17+00:00,2021-01-25T18:28:03+00:00,9,6
 Akihiko Akamatsu,Akihiko Akamatsu,indology-author-8ee2897e6f,confirmed,1.0,exact normalized display-name group,1994-06-07T18:20:10+00:00,2009-08-22T13:06:09+00:00,8,8
 Anand V Raman,Anand V Raman,indology-author-e0c8c98c30,confirmed,1.0,exact normalized display-name group,1992-11-17T04:36:03+00:00,1994-09-21T22:35:07+00:00,8,8
-Appasamy Murugaiyan,Appasamy Murugaiyan,indology-author-d5b2ff467a,confirmed,1.0,exact normalized display-name group,2024-04-21T17:41:40+00:00,2025-12-07T19:00:27+00:00,8,7
 "Buchholz, Jonas","Buchholz, Jonas",indology-author-f3afe005b4,confirmed,1.0,exact normalized display-name group,2023-03-24T08:13:37+00:00,2026-07-10T07:46:28+00:00,8,6
-Cezary Galewicz,Cezary Galewicz,indology-author-a9ae6a5f0e,confirmed,1.0,exact normalized display-name group,1996-05-30T12:38:54+00:00,2017-12-04T18:20:35+00:00,8,8
 Chris Wallis,Chris Wallis,indology-author-3141da8224,confirmed,1.0,exact normalized display-name group,2000-01-29T14:44:55+00:00,2000-03-20T22:41:19+00:00,8,7
 Christina Fritsch,Christina Fritsch,indology-author-1bccedd508,confirmed,1.0,exact normalized display-name group,1998-07-08T09:26:49+00:00,1999-06-29T13:44:02+00:00,8,8
 David S. Magier,David S. Magier,indology-author-1cd3ca2611,confirmed,1.0,exact normalized display-name group,2018-07-11T14:51:36+00:00,2026-07-17T21:34:35+00:00,8,7
@@ -815,6 +815,7 @@ SAMUELS JEFFREY,SAMUELS JEFFREY,indology-author-6422f645e4,confirmed,1.0,exact n
 SHREENAND BAPAT,SHREENAND BAPAT,indology-author-0c4705f786,confirmed,1.0,exact normalized display-name group,2000-09-19T10:38:20+00:00,2001-02-04T08:22:35+00:00,8,7
 Shankar Nair,Shankar Nair,indology-author-1d85380323,confirmed,1.0,exact normalized display-name group,2016-03-16T21:58:45+00:00,2023-05-16T19:47:48+00:00,8,6
 Sharon Ben-Dor,Sharon Ben-Dor,indology-author-149065e08a,confirmed,1.0,exact normalized display-name group,2014-09-28T21:15:48+00:00,2026-07-15T06:53:50+00:00,8,7
+Shubham Arora,Shubham Arora,indology-author-156882425d,confirmed,1.0,exact normalized display-name group,2023-08-03T01:05:45+00:00,2026-12-29T19:17:22+00:00,8,7
 Som Dev Vasudeva,Som Dev Vasudeva,indology-author-a85d279529,confirmed,1.0,exact normalized display-name group,2006-12-11T07:53:57+00:00,2012-05-25T23:26:12+00:00,8,8
 Sreenivasa S. S. Nittala,Sreenivasa S. S. Nittala,indology-author-c978814d43,confirmed,1.0,exact normalized display-name group,1996-09-26T16:26:53+00:00,1998-05-04T13:23:16+00:00,8,7
 Sushil Jain,Sushil Jain,indology-author-cc21219855,confirmed,1.0,exact normalized display-name group,1996-05-20T22:27:38+00:00,2000-11-05T03:55:12+00:00,8,8
@@ -830,6 +831,7 @@ Andrea Marion Pinkney,Andrea Marion Pinkney,indology-author-c19b02a27f,confirmed
 Anne Monius,Anne Monius,indology-author-b38ac51f58,confirmed,1.0,exact normalized display-name group,1997-02-07T22:43:24+00:00,2000-02-21T22:27:27+00:00,7,6
 Anurupa IFP,Anurupa IFP,indology-author-9a4e2d87f3,confirmed,1.0,exact normalized display-name group,2013-09-23T07:37:23+00:00,2015-02-17T08:51:53+00:00,7,7
 Bal Prasad,Bal Prasad,indology-author-5d86a2cf1e,confirmed,1.0,exact normalized display-name group,1998-11-06T19:20:11+00:00,2000-09-05T22:50:55+00:00,7,7
+Borayin Larios,Borayin Larios,indology-author-f68c4aa3f7,confirmed,1.0,exact normalized display-name group,2012-05-17T04:29:34+00:00,2026-12-29T14:25:58+00:00,7,7
 Brendan S. Gillon,Brendan S. Gillon,indology-author-5e4b16f05e,confirmed,1.0,exact normalized display-name group,1990-11-30T03:52:48+00:00,1993-05-05T15:54:43+00:00,7,7
 Chlodwig H. Werba,Chlodwig H. Werba,indology-author-794a7256ed,confirmed,1.0,exact normalized display-name group,2015-01-05T14:02:19+00:00,2018-01-08T09:02:25+00:00,7,6
 Chris Austin,Chris Austin,indology-author-23507b611f,confirmed,1.0,exact normalized display-name group,1996-10-04T03:10:28+00:00,2002-12-04T11:55:46+00:00,7,7
@@ -869,6 +871,7 @@ Pathompong Bodhiprasiddhinand,Pathompong Bodhiprasiddhinand,indology-author-a6f6
 Peter Freund,Peter Freund,indology-author-0a1198af72,confirmed,1.0,exact normalized display-name group,1999-10-26T22:11:48+00:00,2000-10-11T01:45:10+00:00,7,7
 Peter Pasedach,Peter Pasedach,indology-author-6102830fd0,confirmed,1.0,exact normalized display-name group,2021-09-30T10:15:12+00:00,2022-12-06T17:24:19+00:00,7,5
 Prof. P. Kumar,Prof. P. Kumar,indology-author-b0a7944eb0,confirmed,1.0,exact normalized display-name group,1999-11-03T16:37:50+00:00,2001-04-17T07:29:14+00:00,7,7
+Radha Blinderman,Radha Blinderman,indology-author-ec80fecc3d,confirmed,1.0,exact normalized display-name group,2025-11-14T14:37:56+00:00,2026-12-29T11:21:55+00:00,7,6
 "Raven, E.M.","Raven, E.M.",indology-author-f923e0b889,confirmed,1.0,exact normalized display-name group,1998-12-26T02:44:59+00:00,1999-02-05T21:19:45+00:00,7,6
 Ravi R. Iyer,Ravi R. Iyer,indology-author-5f38228fbf,confirmed,1.0,exact normalized display-name group,1997-10-29T19:45:33+00:00,1998-01-07T22:24:31+00:00,7,7
 Richard G Salomon,Richard G Salomon,indology-author-24dc5ce228,confirmed,1.0,exact normalized display-name group,2007-06-11T03:26:07+00:00,2018-08-28T00:31:01+00:00,7,7
@@ -899,7 +902,6 @@ B. Hatcher,B. Hatcher,indology-author-45cd32aaf8,confirmed,1.0,exact normalized 
 B. Schlerath,B. Schlerath,indology-author-dc9917161e,confirmed,1.0,exact normalized display-name group,2000-10-31T04:18:16+00:00,2001-01-14T16:09:47+00:00,6,6
 Benjamin Preciado,Benjamin Preciado,indology-author-c31fa3227d,confirmed,1.0,exact normalized display-name group,1997-06-19T03:57:55+00:00,2001-02-15T23:11:57+00:00,6,6
 Bob Hueckstedt,Bob Hueckstedt,indology-author-0cb356e8ce,confirmed,1.0,exact normalized display-name group,2007-05-29T13:30:17+00:00,2011-05-04T11:35:40+00:00,6,6
-Borayin Larios,Borayin Larios,indology-author-f68c4aa3f7,confirmed,1.0,exact normalized display-name group,2012-05-17T04:29:34+00:00,2025-11-18T13:14:15+00:00,6,6
 Borayin M. Larios,Borayin M. Larios,indology-author-fea62c0257,confirmed,1.0,exact normalized display-name group,2019-09-16T07:58:21+00:00,2021-06-18T15:31:40+00:00,6,6
 "Bose, Mandakranta","Bose, Mandakranta",indology-author-039b374a0b,confirmed,1.0,exact normalized display-name group,2018-09-08T20:39:51+00:00,2023-10-01T22:44:23+00:00,6,4
 Bruno Galasek,Bruno Galasek,indology-author-5d400a4564,confirmed,1.0,exact normalized display-name group,2016-06-07T01:08:56+00:00,2019-08-27T20:33:40+00:00,6,5
@@ -941,12 +943,13 @@ Oleg Bendz,Oleg Bendz,indology-author-801b7a3b81,confirmed,1.0,exact normalized 
 Pankaj Jain पंकज जैन,Pankaj Jain पंकज जैन,indology-author-5039889fa9,confirmed,1.0,exact normalized display-name group,2016-11-01T15:42:13+00:00,2018-08-15T15:22:49+00:00,6,6
 "Quessel, Burkhard","Quessel, Burkhard",indology-author-f367721854,confirmed,1.0,exact normalized display-name group,2002-05-28T15:55:39+00:00,2019-09-19T09:12:43+00:00,6,6
 Ravi Chaudhary,Ravi Chaudhary,indology-author-a2e66fb999,confirmed,1.0,exact normalized display-name group,2000-10-28T03:28:03+00:00,2001-03-08T00:13:21+00:00,6,6
+Roy Tzohar,Roy Tzohar,indology-author-3e80f9cdad,confirmed,1.0,exact normalized display-name group,2014-03-31T11:27:53+00:00,2026-12-09T14:48:02+00:00,6,6
 SUBSCRIBE INDOLOGY ganapathi,SUBSCRIBE INDOLOGY ganapathi,indology-author-baeb03fea6,confirmed,1.0,exact normalized display-name group,2000-08-19T04:38:28+00:00,2000-08-28T09:38:57+00:00,6,5
+Sadananda Das,Sadananda Das,indology-author-f588ad7f29,confirmed,1.0,exact normalized display-name group,2020-09-20T19:32:00+00:00,2026-12-31T11:48:50+00:00,6,6
 Santosh Gokhale,Santosh Gokhale,indology-author-1c2ee8e9f4,confirmed,1.0,exact normalized display-name group,2017-02-21T12:35:16+00:00,2026-07-22T05:27:59+00:00,6,5
 Sergey S.Tawaststjerna,Sergey S.Tawaststjerna,indology-author-ff389a33a7,confirmed,1.0,exact normalized display-name group,1999-08-31T13:04:06+00:00,2000-06-13T11:06:28+00:00,6,6
 Shailendra Raj Mehta,Shailendra Raj Mehta,indology-author-105d0e936e,confirmed,1.0,exact normalized display-name group,2000-05-20T22:32:49+00:00,2001-02-14T17:49:31+00:00,6,6
 Shauna Singh Baldwin,Shauna Singh Baldwin,indology-author-b4accf3652,confirmed,1.0,exact normalized display-name group,1998-09-29T04:39:46+00:00,1999-11-18T17:36:48+00:00,6,6
-Shubham Arora,Shubham Arora,indology-author-156882425d,confirmed,1.0,exact normalized display-name group,2023-08-03T01:05:45+00:00,2026-09-16T19:16:27+00:00,6,5
 Sumit Guha,Sumit Guha,indology-author-75dab9f334,confirmed,1.0,exact normalized display-name group,2002-11-06T23:03:19+00:00,2003-06-23T15:57:36+00:00,6,5
 Tim Lighthiser,Tim Lighthiser,indology-author-9a49b19c4c,confirmed,1.0,exact normalized display-name group,1999-05-13T11:57:02+00:00,1999-06-09T00:06:42+00:00,6,6
 Toke L. Knudsen,Toke L. Knudsen,indology-author-a062100bc5,confirmed,1.0,exact normalized display-name group,2009-12-12T16:27:48+00:00,2013-06-27T14:21:14+00:00,6,6
@@ -1027,15 +1030,12 @@ Prof J Clayton,Prof J Clayton,indology-author-da8730026d,confirmed,1.0,exact nor
 Prof. Dr. Robert Zydenbos,Prof. Dr. Robert Zydenbos,indology-author-7cc582bdbd,confirmed,1.0,exact normalized display-name group,2007-12-20T01:24:51+00:00,2024-12-30T13:02:36+00:00,5,5
 Pullat Devadas Das Menon,Pullat Devadas Das Menon,indology-author-5cd8f726dc,confirmed,1.0,exact normalized display-name group,1996-08-19T05:24:04+00:00,1996-09-10T23:49:35+00:00,5,4
 Péter Száler,Péter Száler,indology-author-4bd2b13daf,confirmed,1.0,exact normalized display-name group,2021-08-19T14:50:40+00:00,2024-01-15T13:09:34+00:00,5,4
-Radha Blinderman,Radha Blinderman,indology-author-ec80fecc3d,confirmed,1.0,exact normalized display-name group,2025-11-14T14:37:56+00:00,2026-09-24T23:38:48+00:00,5,4
 Rafal Kleczek,Rafal Kleczek,indology-author-75d5065788,confirmed,1.0,exact normalized display-name group,2016-04-26T09:34:15+00:00,2017-03-17T00:06:34+00:00,5,4
 Rahul Arora,Rahul Arora,indology-author-dde18492db,confirmed,1.0,exact normalized display-name group,1997-09-19T21:00:11+00:00,1997-11-18T14:46:18+00:00,5,4
 Rahul Oka,Rahul Oka,indology-author-a055d8539a,confirmed,1.0,exact normalized display-name group,2000-03-17T01:55:50+00:00,2000-03-18T22:09:18+00:00,5,4
 Raynald Prevereau,Raynald Prevereau,indology-author-65c90a8a24,confirmed,1.0,exact normalized display-name group,1997-01-17T22:09:55+00:00,1997-04-18T21:28:36+00:00,5,4
 Rita Vimal-Pandey,Rita Vimal-Pandey,indology-author-7a1ff6289c,confirmed,1.0,exact normalized display-name group,1996-01-25T17:07:47+00:00,1996-12-20T17:20:33+00:00,5,5
-Roy Tzohar,Roy Tzohar,indology-author-3e80f9cdad,confirmed,1.0,exact normalized display-name group,2014-03-31T11:27:53+00:00,2024-11-16T19:59:22+00:00,5,5
 Ruzsa Ferenc,Ruzsa Ferenc,indology-author-05290fc84f,confirmed,1.0,exact normalized display-name group,2002-01-23T21:42:29+00:00,2007-05-21T12:40:14+00:00,5,4
-Sadananda Das,Sadananda Das,indology-author-f588ad7f29,confirmed,1.0,exact normalized display-name group,2020-09-20T19:32:00+00:00,2026-03-16T15:10:10+00:00,5,5
 Sanjeev Shankar,Sanjeev Shankar,indology-author-fac1aaa725,confirmed,1.0,exact normalized display-name group,1998-02-25T20:26:10+00:00,1999-05-02T02:00:04+00:00,5,5
 Shalini Sinha,Shalini Sinha,indology-author-740aa7933b,confirmed,1.0,exact normalized display-name group,2016-04-15T19:29:56+00:00,2020-03-09T18:14:18+00:00,5,5
 Shaman Hatley,Shaman Hatley,indology-author-8073c5a733,confirmed,1.0,exact normalized display-name group,2008-11-22T00:22:14+00:00,2023-11-20T05:41:39+00:00,5,5
@@ -1199,6 +1199,7 @@ Yuko Yokochi,Yuko Yokochi,indology-author-5916ea25c9,confirmed,1.0,exact normali
 a.a. slaczka,a.a. slaczka,indology-author-6e12ca3fde,confirmed,1.0,exact normalized display-name group,1997-12-15T16:18:08+00:00,1998-04-28T00:55:27+00:00,4,4
 aditya dev sood,aditya dev sood,indology-author-eafd049406,confirmed,1.0,exact normalized display-name group,1995-11-15T21:51:27+00:00,1995-12-11T23:43:14+00:00,4,4
 christopher lee,christopher lee,indology-author-9600c9b0c6,confirmed,1.0,exact normalized display-name group,1999-01-11T23:26:51+00:00,2000-01-14T12:21:34+00:00,4,4
+dipti tripathi,dipti tripathi,indology-author-c174cac80b,confirmed,1.0,exact normalized display-name group,2026-09-12T04:55:05+00:00,2026-12-29T11:08:45+00:00,4,4
 dory heilijgers,dory heilijgers,indology-author-c53391ca7f,confirmed,1.0,exact normalized display-name group,2022-02-10T08:51:29+00:00,2022-08-30T05:44:54+00:00,4,3
 petra kieffer-puelz,petra kieffer-puelz,indology-author-182a7b3bc1,confirmed,1.0,exact normalized display-name group,2017-06-15T13:20:48+00:00,2018-10-19T17:47:27+00:00,4,3
 rekha rani,rekha rani,indology-author-150d4d7e78,confirmed,1.0,exact normalized display-name group,2013-01-07T05:18:42+00:00,2014-11-03T08:40:06+00:00,4,4
@@ -1225,6 +1226,7 @@ Anya Golovkova,Anya Golovkova,indology-author-a839299db3,confirmed,1.0,exact nor
 Arup A. Bhanja,Arup A. Bhanja,indology-author-23a7f868c1,confirmed,1.0,exact normalized display-name group,1998-10-13T03:10:48+00:00,1998-10-25T14:18:01+00:00,3,3
 Asian Rare Books,Asian Rare Books,indology-author-ddff6d2262,confirmed,1.0,exact normalized display-name group,1998-01-26T15:49:50+00:00,1998-10-02T16:26:28+00:00,3,3
 Avanindra Prakash,Avanindra Prakash,indology-author-f522b92f9e,confirmed,1.0,exact normalized display-name group,2000-03-03T05:18:14+00:00,2000-04-30T04:40:44+00:00,3,3
+Ayelet Kotler,Ayelet Kotler,indology-author-920480da71,confirmed,1.0,exact normalized display-name group,2019-10-22T13:16:33+00:00,2026-12-10T13:24:22+00:00,3,2
 Birgit Mayer-König,Birgit Mayer-König,indology-author-04811914aa,confirmed,1.0,exact normalized display-name group,2000-02-10T07:56:38+00:00,2001-04-10T20:37:58+00:00,3,3
 Bob Thurman,Bob Thurman,indology-author-8259472199,confirmed,1.0,exact normalized display-name group,2003-01-03T23:43:22+00:00,2003-01-04T13:40:08+00:00,3,2
 Catherine Benkaim,Catherine Benkaim,indology-author-e81966726f,confirmed,1.0,exact normalized display-name group,1998-10-30T13:43:31+00:00,1998-12-26T01:35:08+00:00,3,3
@@ -1358,7 +1360,6 @@ Wayne Borody,Wayne Borody,indology-author-45771da8c9,confirmed,1.0,exact normali
 Will Tuladhar Douglas,Will Tuladhar Douglas,indology-author-c7c4998469,confirmed,1.0,exact normalized display-name group,2017-05-06T09:13:45+00:00,2018-09-15T04:41:53+00:00,3,3
 Zoe Slatoff,Zoe Slatoff,indology-author-0bc1e582dc,confirmed,1.0,exact normalized display-name group,2020-04-25T12:47:41+00:00,2021-05-15T00:03:06+00:00,3,2
 at ProfPankajJain PhD पंकज जैन,at ProfPankajJain PhD पंकज जैन,indology-author-bb99647f22,confirmed,1.0,exact normalized display-name group,2019-04-24T20:34:22+00:00,2019-12-04T19:13:55+00:00,3,3
-dipti tripathi,dipti tripathi,indology-author-c174cac80b,confirmed,1.0,exact normalized display-name group,2026-09-12T04:55:05+00:00,2026-10-17T03:42:59+00:00,3,3
 harsh v. singh,harsh v. singh,indology-author-c8d30d5aff,confirmed,1.0,exact normalized display-name group,2000-09-28T12:10:38+00:00,2001-01-31T12:39:52+00:00,3,3
 isabelle onians,isabelle onians,indology-author-d7a53a59b9,confirmed,1.0,exact normalized display-name group,2003-01-14T18:58:06+00:00,2009-07-03T13:08:34+00:00,3,3
 m m agrawal,m m agrawal,indology-author-bb2828c273,confirmed,1.0,exact normalized display-name group,1998-12-26T17:01:28+00:00,1998-12-28T19:27:46+00:00,3,3
@@ -1392,7 +1393,6 @@ Anusha Sudindra Rao,Anusha Sudindra Rao,indology-author-23877fb86c,confirmed,1.0
 Ashok Aklujkar (Interchange),Ashok Aklujkar (Interchange),indology-author-3c03fbd713,confirmed,1.0,exact normalized display-name group,2007-11-04T07:25:50+00:00,2007-11-04T07:26:13+00:00,2,2
 Ashwini Sharad Deo,Ashwini Sharad Deo,indology-author-2750cb1a16,confirmed,1.0,exact normalized display-name group,2004-11-15T20:55:56+00:00,2006-07-24T22:01:00+00:00,2,2
 Astrid Zotter,Astrid Zotter,indology-author-780c39cfad,confirmed,1.0,exact normalized display-name group,2012-06-29T08:17:31+00:00,2018-04-19T16:57:56+00:00,2,2
-Ayelet Kotler,Ayelet Kotler,indology-author-920480da71,confirmed,1.0,exact normalized display-name group,2019-10-22T13:16:33+00:00,2019-11-13T14:42:49+00:00,2,1
 BP Jonsson,BP Jonsson,indology-author-4967b4db2f,confirmed,1.0,exact normalized display-name group,2000-01-08T18:31:08+00:00,2000-08-18T23:33:00+00:00,2,2
 Barbora Sojkova,Barbora Sojkova,indology-author-45c1a7b411,confirmed,1.0,exact normalized display-name group,2022-01-26T14:26:33+00:00,2022-01-26T15:30:33+00:00,2,1
 Beatrice Reusch,Beatrice Reusch,indology-author-aacb00cdef,confirmed,1.0,exact normalized display-name group,2003-03-03T09:37:32+00:00,2003-03-03T17:43:16+00:00,2,1
@@ -1802,11 +1802,13 @@ Ellen Ambrosone,Ellen Ambrosone,indology-author-8ea9eac8e4,confirmed,1.0,exact n
 Ellen F. Prince,Ellen F. Prince,indology-author-300ab3ee0c,confirmed,1.0,exact normalized display-name group,1995-01-09T18:04:25+00:00,1995-01-09T18:04:25+00:00,1,1
 Emilie Aussant,Emilie Aussant,indology-author-a54fb7a879,confirmed,1.0,exact normalized display-name group,2024-03-01T09:35:34+00:00,2024-03-01T09:35:34+00:00,1,1
 Eric Huberman,Eric Huberman,indology-author-5a5038239e,confirmed,1.0,exact normalized display-name group,1998-04-06T23:08:58+00:00,1998-04-06T23:08:58+00:00,1,1
+Erika Caranti,Erika Caranti,indology-author-3a60e04711,confirmed,1.0,exact normalized display-name group,2026-12-09T17:02:45+00:00,2026-12-09T17:02:45+00:00,1,1
 Ermel Stepp,Ermel Stepp,indology-author-251de28ca5,confirmed,1.0,exact normalized display-name group,1993-03-18T00:50:00+00:00,1993-03-18T00:50:00+00:00,1,1
 Ernest Allan Rockwell Ernest Allan Rockwell Ernest Allan Rockwell Ernest Allan Rockwell Ernest Allan Rockwell Ernest Allan Rockwell WISC.EDU,Ernest Allan Rockwell Ernest Allan Rockwell Ernest Allan Rockwell Ernest Allan Rockwell Ernest Allan Rockwell Ernest Allan Rockwell WISC.EDU,indology-author-0fbcaebd98,confirmed,1.0,exact normalized display-name group,2005-03-07T17:23:41+00:00,2005-03-07T17:23:41+00:00,1,1
 Esther Bloch,Esther Bloch,indology-author-4949ab6c32,confirmed,1.0,exact normalized display-name group,2008-07-23T13:42:36+00:00,2008-07-23T13:42:36+00:00,1,1
 Eystein Dahl,Eystein Dahl,indology-author-1e39b5594b,confirmed,1.0,exact normalized display-name group,2025-10-28T08:39:41+00:00,2025-10-28T08:39:41+00:00,1,1
 F. Javier Martinez Garcia,F. Javier Martinez Garcia,indology-author-09257580b0,confirmed,1.0,exact normalized display-name group,1996-03-08T19:06:12+00:00,1996-03-08T19:06:12+00:00,1,1
+FRANCISCO JAVIER RUIZ CALDERON,FRANCISCO JAVIER RUIZ CALDERON,indology-author-64b3197c03,confirmed,1.0,exact normalized display-name group,2026-12-19T09:20:53+00:00,2026-12-19T09:20:53+00:00,1,1
 Fabian Sanders,Fabian Sanders,indology-author-217c4f5107,confirmed,1.0,exact normalized display-name group,2001-02-05T11:26:39+00:00,2001-02-05T11:26:39+00:00,1,1
 Fco. Javier Martinez Garcia,Fco. Javier Martinez Garcia,indology-author-85bb953097,confirmed,1.0,exact normalized display-name group,1995-03-22T17:45:46+00:00,1995-03-22T17:45:46+00:00,1,1
 Fernando Wulff,Fernando Wulff,indology-author-855f3ba2c0,confirmed,1.0,exact normalized display-name group,2026-01-01T13:55:02+00:00,2026-01-01T13:55:02+00:00,1,1
@@ -1862,6 +1864,7 @@ Hindustan Search,Hindustan Search,indology-author-57d6a040e4,confirmed,1.0,exact
 "Hoose, Anahita","Hoose, Anahita",indology-author-dcb085e362,confirmed,1.0,exact normalized display-name group,2022-08-14T19:13:34+00:00,2022-08-14T19:13:34+00:00,1,1
 Howard Gontovnick,Howard Gontovnick,indology-author-a92749f2d2,confirmed,1.0,exact normalized display-name group,1997-11-08T18:55:04+00:00,1997-11-08T18:55:04+00:00,1,1
 Hyoung Seok Ham,Hyoung Seok Ham,indology-author-9ee8f7645a,confirmed,1.0,exact normalized display-name group,2019-08-26T13:00:37+00:00,2019-08-26T13:00:37+00:00,1,1
+"Hüsken, Prof. Dr. Ute","Hüsken, Prof. Dr. Ute",indology-author-3c3bd35d43,confirmed,1.0,exact normalized display-name group,2026-12-10T19:38:16+00:00,2026-12-10T19:38:16+00:00,1,1
 Ian Goddard,Ian Goddard,indology-author-a9bed3f17a,confirmed,1.0,exact normalized display-name group,2001-01-14T06:22:52+00:00,2001-01-14T06:22:52+00:00,1,1
 Ilona V. Manevskaya,Ilona V. Manevskaya,indology-author-f393325f4a,confirmed,1.0,exact normalized display-name group,1999-06-08T00:34:15+00:00,1999-06-08T00:34:15+00:00,1,1
 Ilya Comet,Ilya Comet,indology-author-3807d86107,confirmed,1.0,exact normalized display-name group,2024-05-28T15:38:59+00:00,2024-05-28T15:38:59+00:00,1,1
@@ -1882,6 +1885,7 @@ Jan Seifert,Jan Seifert,indology-author-b58d96409c,confirmed,1.0,exact normalize
 Jan Vikalp,Jan Vikalp,indology-author-31c0855f13,confirmed,1.0,exact normalized display-name group,2018-01-31T06:27:28+00:00,2018-01-31T06:27:28+00:00,1,1
 Janet Freeman,Janet Freeman,indology-author-28218abf40,confirmed,1.0,exact normalized display-name group,2000-07-19T14:16:17+00:00,2000-07-19T14:16:17+00:00,1,1
 Jarrod L. Whitaker,Jarrod L. Whitaker,indology-author-82541a02c9,confirmed,1.0,exact normalized display-name group,2009-04-09T13:56:38+00:00,2009-04-09T13:56:38+00:00,1,1
+Jason Schwartz,Jason Schwartz,indology-author-5987b51877,confirmed,1.0,exact normalized display-name group,2026-12-19T04:29:11+00:00,2026-12-19T04:29:11+00:00,1,1
 Javier Martinez,Javier Martinez,indology-author-87ab7971eb,confirmed,1.0,exact normalized display-name group,1997-10-17T20:21:32+00:00,1997-10-17T20:21:32+00:00,1,1
 "Jenkins, Marguerite Farrell","Jenkins, Marguerite Farrell",indology-author-b0a0c8b115,confirmed,1.0,exact normalized display-name group,2021-06-09T15:22:08+00:00,2021-06-09T15:22:08+00:00,1,1
 Jerry Losty,Jerry Losty,indology-author-81534bb8fb,confirmed,1.0,exact normalized display-name group,1999-10-08T10:06:04+00:00,1999-10-08T10:06:04+00:00,1,1
@@ -2098,6 +2102,7 @@ Roberto Donatoni,Roberto Donatoni,indology-author-cb4ee0468e,confirmed,1.0,exact
 Roberto Morales,Roberto Morales,indology-author-fe701dc436,confirmed,1.0,exact normalized display-name group,2021-12-14T21:01:09+00:00,2021-12-14T21:01:09+00:00,1,1
 Rochelle Follender,Rochelle Follender,indology-author-5dcf36846e,confirmed,1.0,exact normalized display-name group,1995-12-22T12:15:09+00:00,1995-12-22T12:15:09+00:00,1,1
 Rohini Bakshi,Rohini Bakshi,indology-author-f14d62f089,confirmed,1.0,exact normalized display-name group,2015-09-21T09:29:01+00:00,2015-09-21T09:29:01+00:00,1,1
+Roland Ferenczi,Roland Ferenczi,indology-author-7530b0ac1d,confirmed,1.0,exact normalized display-name group,2026-12-23T09:16:26+00:00,2026-12-23T09:16:26+00:00,1,1
 Ronald E. Emmerick,Ronald E. Emmerick,indology-author-2782d997d1,confirmed,1.0,exact normalized display-name group,2000-05-04T14:52:31+00:00,2000-05-04T14:52:31+00:00,1,1
 Rosa EG Franco,Rosa EG Franco,indology-author-13ae2d2528,confirmed,1.0,exact normalized display-name group,2000-08-17T19:25:06+00:00,2000-08-17T19:25:06+00:00,1,1
 Ruicha Mishra,Ruicha Mishra,indology-author-3bb34b355a,confirmed,1.0,exact normalized display-name group,1997-06-01T11:52:56+00:00,1997-06-01T11:52:56+00:00,1,1
@@ -2110,6 +2115,7 @@ SABA MYLVAGANAM,SABA MYLVAGANAM,indology-author-3a4a109da1,confirmed,1.0,exact n
 SVADCHII Jean-Claude,SVADCHII Jean-Claude,indology-author-0981a20184,confirmed,1.0,exact normalized display-name group,1998-11-06T13:35:28+00:00,1998-11-06T13:35:28+00:00,1,1
 Sachsenmaier Verlag,Sachsenmaier Verlag,indology-author-d3c2ef6e65,confirmed,1.0,exact normalized display-name group,1997-02-06T11:24:08+00:00,1997-02-06T11:24:08+00:00,1,1
 Sally Sutherland Goldman,Sally Sutherland Goldman,indology-author-6f0a4d3587,confirmed,1.0,exact normalized display-name group,1999-06-10T09:56:21+00:00,1999-06-10T09:56:21+00:00,1,1
+Sampada Savardekar,Sampada Savardekar,indology-author-a04a3659f4,confirmed,1.0,exact normalized display-name group,2026-12-29T11:31:38+00:00,2026-12-29T11:31:38+00:00,1,1
 Samskrita Bharati,Samskrita Bharati,indology-author-6f064509c1,confirmed,1.0,exact normalized display-name group,1997-10-15T05:42:49+00:00,1997-10-15T05:42:49+00:00,1,1
 Sandapa Tambi Chinien,Sandapa Tambi Chinien,indology-author-3fcc22fa4b,confirmed,1.0,exact normalized display-name group,1995-10-17T05:46:10+00:00,1995-10-17T05:46:10+00:00,1,1
 Sandra Kisner,Sandra Kisner,indology-author-db3f980987,confirmed,1.0,exact normalized display-name group,1994-12-07T18:07:29+00:00,1994-12-07T18:07:29+00:00,1,1
@@ -2276,15 +2282,15 @@ Richard Mahoney,Richard MAHONEY,indology-author-a59fefaf88,inferred,0.85,case/sp
 jonathan silk,Jonathan Silk,indology-author-550a0c6084,inferred,0.85,case/spacing-only display-name variant,1997-09-04T17:47:32+00:00,1999-06-03T16:30:29+00:00,72,67
 Jean-Luc CHEVILLARD,Jean-Luc Chevillard,indology-author-b5b26cf6da,inferred,0.85,case/spacing-only display-name variant,1998-05-05T14:54:25+00:00,2014-11-28T08:54:54+00:00,65,55
 dhaval patel,Dhaval Patel,indology-author-aeb30ee0a9,inferred,0.85,case/spacing-only display-name variant,2014-06-06T16:44:52+00:00,2017-03-21T10:03:10+00:00,59,47
-adheesh sathaye,Adheesh Sathaye,indology-author-7310a1ff36,inferred,0.85,case/spacing-only display-name variant,1997-03-28T05:11:42+00:00,2025-10-14T03:46:56+00:00,51,48
+adheesh sathaye,Adheesh Sathaye,indology-author-7310a1ff36,inferred,0.85,case/spacing-only display-name variant,1997-03-28T05:11:42+00:00,2026-12-05T03:39:04+00:00,52,49
 girish jha,Girish Jha,indology-author-131b43c165,inferred,0.85,case/spacing-only display-name variant,2006-11-19T18:12:57+00:00,2017-02-19T15:04:25+00:00,47,39
 birgit kellner,Birgit Kellner,indology-author-c2e5322986,inferred,0.85,case/spacing-only display-name variant,1999-02-21T17:52:23+00:00,2001-02-14T04:36:51+00:00,36,34
 s. kalyanaraman,S. Kalyanaraman,indology-author-2aee2d6c79,inferred,0.85,case/spacing-only display-name variant,1995-02-10T09:18:18+00:00,1995-02-28T08:06:55+00:00,35,27
 veeranarayana Pandurangi,Veeranarayana Pandurangi,indology-author-32b0041730,inferred,0.85,case/spacing-only display-name variant,2005-12-10T23:54:58+00:00,2009-03-19T12:23:47+00:00,33,29
-Patricia SAUTHOFF,Patricia Sauthoff,indology-author-cb6b72be71,inferred,0.85,case/spacing-only display-name variant,2019-06-30T21:08:37+00:00,2026-09-18T18:22:04+00:00,29,21
+Patricia SAUTHOFF,Patricia Sauthoff,indology-author-cb6b72be71,inferred,0.85,case/spacing-only display-name variant,2019-06-30T21:08:37+00:00,2026-12-29T14:19:02+00:00,32,23
 FRITS STAAL,Frits Staal,indology-author-25f4781f5d,inferred,0.85,case/spacing-only display-name variant,2007-02-06T07:20:24+00:00,2011-03-08T15:42:17+00:00,20,20
+Elisa Freschi,elisa freschi,indology-author-a4750c1897,inferred,0.85,case/spacing-only display-name variant,2014-09-21T19:52:04+00:00,2026-12-31T15:07:44+00:00,19,17
 Muneo TOKUNAGA,Muneo Tokunaga,indology-author-977001c016,inferred,0.85,case/spacing-only display-name variant,1997-11-24T04:44:27+00:00,2005-01-05T07:20:16+00:00,19,16
-Elisa Freschi,elisa freschi,indology-author-a4750c1897,inferred,0.85,case/spacing-only display-name variant,2014-09-21T19:52:04+00:00,2026-08-01T17:52:10+00:00,18,16
 claude setzer,Claude Setzer,indology-author-d1b55a2e96,inferred,0.85,case/spacing-only display-name variant,1997-02-01T05:26:49+00:00,1997-08-03T20:45:50+00:00,16,16
 "Aditya, The Hindu Skeptic","Aditya, the Hindu Skeptic",indology-author-c639f1c110,inferred,0.85,case/spacing-only display-name variant,1995-01-31T04:42:37+00:00,1995-06-08T02:54:40+00:00,14,13
 Michio YANO,Michio Yano,indology-author-10587e33a8,inferred,0.85,case/spacing-only display-name variant,2001-09-12T01:18:10+00:00,2005-01-17T23:28:57+00:00,14,12
@@ -2362,6 +2368,7 @@ pslvax!sadhu at ucsd.edu,pslvax!sadhu at UCSD.EDU,indology-author-48a7b608dc,inf
 Anil K Gupta,anil k gupta,indology-author-2bcefb6966,inferred,0.85,case/spacing-only display-name variant,1998-11-15T04:25:08+00:00,1998-11-15T04:25:08+00:00,1,1
 CHRISTOPHER AUSTIN,Christopher Austin,indology-author-6aa38ca1b7,inferred,0.85,case/spacing-only display-name variant,1996-04-16T12:44:32+00:00,1996-04-16T12:44:32+00:00,1,1
 Catalin Buiu,Catalin BUIU,indology-author-51214f4388,inferred,0.85,case/spacing-only display-name variant,1997-05-10T10:50:26+00:00,1997-05-10T10:50:26+00:00,1,1
+Dory Heilijgers,dory heilijgers,indology-author-c53391ca7f,inferred,0.85,case/spacing-only display-name variant,2026-12-29T12:33:53+00:00,2026-12-29T12:33:53+00:00,1,1
 Elaine Fisher,ELAINE FISHER,indology-author-ce00cda0ce,inferred,0.85,case/spacing-only display-name variant,2026-01-04T18:55:28+00:00,2026-01-04T18:55:28+00:00,1,1
 Ernest Allan Rockwell,ERNEST ALLAN ROCKWELL,indology-author-277dcc004d,inferred,0.85,case/spacing-only display-name variant,2005-03-07T16:52:30+00:00,2005-03-07T16:52:30+00:00,1,1
 Frits STAAL,Frits Staal,indology-author-25f4781f5d,inferred,0.85,case/spacing-only display-name variant,2011-10-16T11:08:54+00:00,2011-10-16T11:08:54+00:00,1,1
@@ -2509,6 +2516,7 @@ Kalyans at aol.com,Kalyans at aol.com,indology-author-d25717fe1f,needs_review,0.
 R.Mayer at ukc.ac.uk,R.Mayer at ukc.ac.uk,indology-author-062e866bfa,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1994-09-08T15:44:43+00:00,1995-07-06T09:53:08+00:00,16,14
 VANITHA.KRISHNAMURTHY,VANITHA.KRISHNAMURTHY,indology-author-6de84b5e02,needs_review,0.5,short or single-token display name; retained without merge,1998-12-27T18:07:55+00:00,1999-03-26T00:49:59+00:00,16,16
 joe at sfbooks.com,joe at sfbooks.com,indology-author-aabc5a5c81,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1996-11-25T13:31:58+00:00,1997-03-18T21:22:34+00:00,16,16
+Himanshu,Himanshu,indology-author-c016f85c06,needs_review,0.5,short or single-token display name; retained without merge,2025-03-15T07:56:39+00:00,2026-12-29T17:44:48+00:00,15,6
 Johannes.Bronkhorst at orient.unil.ch,Johannes.Bronkhorst at orient.unil.ch,indology-author-e0a865768f,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1993-09-07T08:12:13+00:00,1997-08-14T08:55:28+00:00,15,15
 ZYSK at EDU.NYU.ACFCLUSTER,ZYSK at EDU.NYU.ACFCLUSTER,indology-author-5fe2119a3b,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1991-04-16T18:30:25+00:00,1992-03-08T22:27:00+00:00,15,13
 dean_anderson at SACARI.ORG,dean_anderson at SACARI.ORG,indology-author-b858232a1b,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,2002-10-03T18:47:39+00:00,2003-04-04T00:37:35+00:00,15,12
@@ -2540,7 +2548,6 @@ ARB,ARB,indology-author-12715960ca,needs_review,0.5,short or single-token displa
 Asko.Parpola at Helsinki.FI,Asko.Parpola at Helsinki.FI,indology-author-8a59e80fdb,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1995-11-01T14:31:03+00:00,1997-09-05T14:43:21+00:00,11,10
 Claude_Setzer at fcsmtp.mum.edu,Claude_Setzer at fcsmtp.mum.edu,indology-author-53787fca16,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1996-05-09T13:46:18+00:00,1996-12-17T17:59:49+00:00,11,11
 HR,HR,indology-author-51bd95353a,needs_review,0.5,short or single-token display name; retained without merge,2017-08-22T02:51:36+00:00,2018-01-21T14:44:33+00:00,11,5
-Himanshu,Himanshu,indology-author-c016f85c06,needs_review,0.5,short or single-token display name; retained without merge,2025-03-15T07:56:39+00:00,2026-05-02T09:35:03+00:00,11,5
 R.W.Perrett at massey.ac.nz,R.W.Perrett at massey.ac.nz,indology-author-a957843066,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1995-04-24T03:47:40+00:00,1997-05-14T22:57:33+00:00,11,11
 edbryant at rci.rutgers.edu,edbryant at rci.rutgers.edu,indology-author-c1b8e03e4f,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,2013-10-14T12:38:38+00:00,2017-05-22T07:37:29+00:00,11,10
 girish at mushika.wanet.com,girish at mushika.wanet.com,indology-author-d82df4ae0a,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1996-02-26T16:39:00+00:00,1997-01-28T01:11:18+00:00,11,11
@@ -2576,6 +2583,7 @@ LGoehler at aol.com,LGoehler at aol.com,indology-author-65d24d4f31,needs_review,
 Peter_Scharf at brown.edu,Peter_Scharf at brown.edu,indology-author-dacef5bf76,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1994-08-24T01:55:59+00:00,1995-03-30T04:52:43+00:00,9,9
 SIDDHARTHV at delphi.com,SIDDHARTHV at delphi.com,indology-author-57e2552daa,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1993-11-14T22:47:56+00:00,1994-11-03T17:24:23+00:00,9,9
 beitel,beitel,indology-author-597670caae,needs_review,0.5,short or single-token display name; retained without merge,1999-11-01T16:30:41+00:00,2003-02-10T22:25:34+00:00,9,7
+huet,huet,indology-author-7bfda3e7e1,needs_review,0.5,short or single-token display name; retained without merge,2019-12-23T18:24:48+00:00,2026-12-29T15:04:28+00:00,9,8
 mccomas,mccomas,indology-author-107290fb75,needs_review,0.5,short or single-token display name; retained without merge,2002-02-10T19:10:27+00:00,2002-11-26T07:49:18+00:00,9,9
 pf at cix.co.uk,pf at cix.co.uk,indology-author-922b99baca,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1997-02-14T16:29:08+00:00,1997-07-14T10:21:56+00:00,9,8
 phijag at zelacom.com,phijag at zelacom.com,indology-author-e92f377a89,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1996-07-07T23:17:55+00:00,1997-06-04T20:32:51+00:00,9,9
@@ -2597,8 +2605,8 @@ czm1 at cornell.edu,czm1 at cornell.edu,indology-author-e12493a38c,needs_review,
 dlusthau at mailer.fsu.edu,dlusthau at mailer.fsu.edu,indology-author-6c384eb7bd,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1996-10-02T03:52:32+00:00,1997-03-12T09:33:51+00:00,8,6
 falk,falk,indology-author-484ccb0bbb,needs_review,0.5,short or single-token display name; retained without merge,1990-11-29T20:09:50+00:00,2006-05-23T20:27:24+00:00,8,6
 gor05,gor05,indology-author-33c70a92e4,needs_review,0.5,short or single-token display name; retained without merge,1995-02-16T10:46:28+00:00,1996-03-03T22:48:57+00:00,8,8
-huet,huet,indology-author-7bfda3e7e1,needs_review,0.5,short or single-token display name; retained without merge,2019-12-23T18:24:48+00:00,2026-08-21T21:04:00+00:00,8,7
 rozehnal at praha1.ff.cuni.cz,rozehnal at praha1.ff.cuni.cz,indology-author-d68200c790,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1993-11-26T14:35:01+00:00,1995-06-28T09:54:05+00:00,8,7
+B,B,indology-author-e9d71f5ee7,needs_review,0.5,short or single-token display name; retained without merge,2013-05-12T19:50:40+00:00,2026-12-16T18:31:46+00:00,7,7
 B.Loturco at agora.stm.it,B.Loturco at agora.stm.it,indology-author-509a2a7899,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1995-05-12T08:08:27+00:00,1995-12-09T00:32:45+00:00,7,7
 Bridgman at aol.com,Bridgman at aol.com,indology-author-e00095a7d4,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1996-01-25T21:15:20+00:00,1996-02-29T07:05:22+00:00,7,6
 Gabriel,Gabriel,indology-author-18a98c35f4,needs_review,0.5,short or single-token display name; retained without merge,1999-08-27T22:21:45+00:00,2000-12-26T22:55:32+00:00,7,7
@@ -2622,7 +2630,6 @@ reusch at uclink4.berkeley.edu,reusch at uclink4.berkeley.edu,indology-author-f7
 wgw at dnai.com,wgw at dnai.com,indology-author-dbcb1b98af,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1997-01-27T23:11:07+00:00,1997-04-08T04:43:17+00:00,7,7
 yanom at EARN.JPNKSUVX,yanom at EARN.JPNKSUVX,indology-author-36b3adf640,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1992-03-11T14:43:26+00:00,1992-06-29T10:19:02+00:00,7,7
 AppuArchie,AppuArchie,indology-author-4cc5291390,needs_review,0.5,short or single-token display name; retained without merge,1997-12-13T14:41:26+00:00,1998-05-10T14:59:23+00:00,6,6
-B,B,indology-author-e9d71f5ee7,needs_review,0.5,short or single-token display name; retained without merge,2013-05-12T19:50:40+00:00,2026-06-22T14:24:41+00:00,6,6
 FO90030,FO90030,indology-author-b6df348188,needs_review,0.5,short or single-token display name; retained without merge,1991-07-31T17:22:41+00:00,1992-06-04T14:54:30+00:00,6,1
 Jean-Luc.Chevillard at linguist.jussieu.fr,Jean-Luc.Chevillard at linguist.jussieu.fr,indology-author-903836552b,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1994-08-17T12:51:42+00:00,1995-10-17T10:35:58+00:00,6,6
 Kalyanaraman,Kalyanaraman,indology-author-a7f574d28e,needs_review,0.5,short or single-token display name; retained without merge,1997-02-26T08:38:50+00:00,1997-03-05T21:40:20+00:00,6,6
@@ -3025,6 +3032,7 @@ LYAA101 at EARN.UTXVM,LYAA101 at EARN.UTXVM,indology-author-e9f333eb34,needs_rev
 LaDeane,LaDeane,indology-author-3dd0c78cc4,needs_review,0.5,short or single-token display name; retained without merge,1997-07-17T02:12:06+00:00,1997-07-17T02:12:06+00:00,1,1
 LeoFacq,LeoFacq,indology-author-c22987f4e0,needs_review,0.5,short or single-token display name; retained without merge,1997-02-25T16:52:57+00:00,1997-02-25T16:52:57+00:00,1,1
 Ludo,Ludo,indology-author-ae5a3c4fa3,needs_review,0.5,short or single-token display name; retained without merge,1995-11-30T21:04:56+00:00,1995-11-30T21:04:56+00:00,1,1
+M F,M F,indology-author-c6ac007aa1,needs_review,0.5,short or single-token display name; retained without merge,2026-12-29T11:25:41+00:00,2026-12-29T11:25:41+00:00,1,1
 MACDONALD.ANNE,MACDONALD.ANNE,indology-author-07084c8d0c,needs_review,0.5,short or single-token display name; retained without merge,1996-03-11T15:35:19+00:00,1996-03-11T15:35:19+00:00,1,1
 MC1 at AOL.COM,MC1 at AOL.COM,indology-author-3e39dd30c4,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1999-01-04T02:25:18+00:00,1999-01-04T02:25:18+00:00,1,1
 MERRY.B at EDU.UTEXAS.CC.UTXVM,MERRY.B at EDU.UTEXAS.CC.UTXVM,indology-author-3e0ea66fd1,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1992-07-13T22:16:06+00:00,1992-07-13T22:16:06+00:00,1,1
@@ -3173,6 +3181,7 @@ jeb2104,jeb2104,indology-author-c4789310b2,needs_review,0.5,short or single-toke
 jemhouben at gmail.com,jemhouben at gmail.com,indology-author-072f62c983,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,2017-04-17T11:32:41+00:00,2017-04-17T11:32:41+00:00,1,1
 jgoda at f47serv.mitre.org,jgoda at f47serv.mitre.org,indology-author-737d0d7541,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1993-08-05T19:19:44+00:00,1993-08-05T19:19:44+00:00,1,1
 joel,joel,indology-author-4816dabf8d,needs_review,0.5,short or single-token display name; retained without merge,2006-10-31T15:06:05+00:00,2006-10-31T15:06:05+00:00,1,1
+johnfreese at sakyauniversity.com,johnfreese at sakyauniversity.com,indology-author-3101616d97,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,2026-12-02T01:02:23+00:00,2026-12-02T01:02:23+00:00,1,1
 jp,jp,indology-author-0f41a0b3b7,needs_review,0.5,short or single-token display name; retained without merge,1999-05-30T03:00:17+00:00,1999-05-30T03:00:17+00:00,1,1
 jpeterson,jpeterson,indology-author-1fdae3360e,needs_review,0.5,short or single-token display name; retained without merge,2020-07-29T08:33:51+00:00,2020-07-29T08:33:51+00:00,1,1
 juvvadi at allegra.att.com,juvvadi at allegra.att.com,indology-author-646af04025,needs_review,0.4,email-like public archive author string; not merged to a real-name identity,1995-10-24T17:58:02+00:00,1995-10-24T17:58:02+00:00,1,1

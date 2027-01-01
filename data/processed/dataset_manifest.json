@@ -23,22 +23,22 @@
   {
     "file": "atlas_people_summary.csv",
     "relative_path": "data/processed/atlas_people_summary.csv",
-    "rows": 3161,
-    "bytes": 385840,
+    "rows": 3169,
+    "bytes": 386847,
     "description": "Conservative person-level participation summary using normalized author labels."
   },
   {
     "file": "atlas_reply_summary.csv",
     "relative_path": "data/processed/atlas_reply_summary.csv",
     "rows": 4,
-    "bytes": 170,
+    "bytes": 171,
     "description": "Directed reply reconstruction counts by confidence level."
   },
   {
     "file": "atlas_timeline.csv",
     "relative_path": "data/processed/atlas_timeline.csv",
     "rows": 37,
-    "bytes": 2945,
+    "bytes": 2946,
     "description": "Year-by-year atlas summary for volume, threads, authors, dominant topics, and list functions."
   },
   {
@@ -51,36 +51,36 @@
   {
     "file": "author_aliases.csv",
     "relative_path": "data/processed/author_aliases.csv",
-    "rows": 3294,
-    "bytes": 591025,
+    "rows": 3303,
+    "bytes": 592645,
     "description": "Public author-normalization audit table, one row per raw author string."
   },
   {
     "file": "author_eras.csv",
     "relative_path": "data/processed/author_eras.csv",
-    "rows": 4289,
-    "bytes": 110305,
+    "rows": 4301,
+    "bytes": 110627,
     "description": "Generated atlas output."
   },
   {
     "file": "author_participation_cohorts.csv",
     "relative_path": "data/processed/author_participation_cohorts.csv",
     "rows": 15,
-    "bytes": 527,
+    "bytes": 528,
     "description": "Generated atlas output."
   },
   {
     "file": "authors_needing_review.csv",
     "relative_path": "data/processed/authors_needing_review.csv",
-    "rows": 890,
-    "bytes": 188506,
+    "rows": 892,
+    "bytes": 188917,
     "description": "Ambiguous author strings retained without identity merging."
   },
   {
     "file": "case_review_queue.csv",
     "relative_path": "data/processed/case_review_queue.csv",
     "rows": 250,
-    "bytes": 91649,
+    "bytes": 91511,
     "description": "English-only review queue for all generated case-study candidates."
   },
   {
@@ -93,29 +93,29 @@
   {
     "file": "case_review_queue_philological.csv",
     "relative_path": "data/processed/case_review_queue_philological.csv",
-    "rows": 37,
-    "bytes": 16359,
+    "rows": 35,
+    "bytes": 15371,
     "description": "Review packet for case-study candidates suggested as philological substance."
   },
   {
     "file": "case_review_queue_unassigned.csv",
     "relative_path": "data/processed/case_review_queue_unassigned.csv",
-    "rows": 197,
-    "bytes": 69162,
+    "rows": 199,
+    "bytes": 70012,
     "description": "Review packet for case-study candidates without an automatic track suggestion."
   },
   {
     "file": "case_score_components.csv",
     "relative_path": "data/processed/case_score_components.csv",
     "rows": 250,
-    "bytes": 24673,
+    "bytes": 24670,
     "description": "Generated atlas output."
   },
   {
     "file": "case_study_candidates.csv",
     "relative_path": "data/processed/case_study_candidates.csv",
     "rows": 250,
-    "bytes": 118210,
+    "bytes": 118646,
     "description": "Data-driven thread candidates for close reading and human curation."
   },
   {
@@ -129,7 +129,7 @@
     "file": "curated_case_studies.csv",
     "relative_path": "data/processed/curated_case_studies.csv",
     "rows": 250,
-    "bytes": 35867,
+    "bytes": 35743,
     "description": "Review-ready curation table seeded from generated case-study candidates."
   },
   {
@@ -150,14 +150,14 @@
     "file": "first_review_shortlist.csv",
     "relative_path": "data/processed/first_review_shortlist.csv",
     "rows": 25,
-    "bytes": 10473,
+    "bytes": 10474,
     "description": "Balanced first-pass shortlist for starting human case-study review."
   },
   {
     "file": "human_review_index.csv",
     "relative_path": "data/processed/human_review_index.csv",
-    "rows": 1926,
-    "bytes": 485559,
+    "rows": 1928,
+    "bytes": 485894,
     "description": "Unified reviewer-facing queue for author, case-study, count, noisy-subject, and reply-network checks."
   },
   {
@@ -184,64 +184,64 @@
   {
     "file": "messages.csv",
     "relative_path": "data/processed/messages.csv",
-    "rows": 73255,
-    "bytes": 39183097,
+    "rows": 73527,
+    "bytes": 39292260,
     "description": "Analyzed message metadata with cleaned subjects, topic labels, thread length, and author display strings."
   },
   {
     "file": "messages_clean.csv",
     "relative_path": "data/processed/messages_clean.csv",
-    "rows": 73255,
-    "bytes": 46556352,
+    "rows": 73527,
+    "bytes": 46680826,
     "description": "Message metadata with conservative normalized author labels and author audit fields."
   },
   {
     "file": "messages_raw.csv",
     "relative_path": "data/processed/messages_raw.csv",
-    "rows": 73255,
-    "bytes": 31882169,
+    "rows": 73527,
+    "bytes": 31972892,
     "description": "Harvested message metadata aligned from Pipermail HTML indexes and monthly mbox headers."
   },
   {
     "file": "monthly_counts.csv",
     "relative_path": "data/processed/monthly_counts.csv",
-    "rows": 431,
-    "bytes": 4708,
+    "rows": 432,
+    "bytes": 4720,
     "description": "Message volume by archive month."
   },
   {
     "file": "months.csv",
     "relative_path": "data/processed/months.csv",
-    "rows": 431,
-    "bytes": 104235,
+    "rows": 432,
+    "bytes": 104488,
     "description": "Generated atlas output."
   },
   {
     "file": "named_coparticipation_network_summary.csv",
     "relative_path": "data/processed/named_coparticipation_network_summary.csv",
-    "rows": 47354,
-    "bytes": 6166795,
+    "rows": 47734,
+    "bytes": 6215816,
     "description": "Named co-participation network summary by topic."
   },
   {
     "file": "named_reply_network_summary.csv",
     "relative_path": "data/processed/named_reply_network_summary.csv",
-    "rows": 24718,
-    "bytes": 3870412,
+    "rows": 24785,
+    "bytes": 3880935,
     "description": "Named direct-reply network summary by decade, topic, and confidence."
   },
   {
     "file": "network_edges.csv",
     "relative_path": "data/processed/network_edges.csv",
-    "rows": 40909,
-    "bytes": 3707708,
+    "rows": 41275,
+    "bytes": 3739216,
     "description": "Undirected co-participation edges: two authors appear in the same thread."
   },
   {
     "file": "noisy_subjects.csv",
     "relative_path": "data/processed/noisy_subjects.csv",
-    "rows": 397,
-    "bytes": 52668,
+    "rows": 398,
+    "bytes": 52848,
     "description": "Generated atlas output."
   },
   {
@@ -268,15 +268,15 @@
   {
     "file": "renou_message_matches.csv",
     "relative_path": "data/processed/renou_message_matches.csv",
-    "rows": 9209,
-    "bytes": 4694451,
+    "rows": 9227,
+    "bytes": 4704124,
     "description": "Sparse message-level Renou state/register matches with matched terms and confidence."
   },
   {
     "file": "renou_messages.csv",
     "relative_path": "data/processed/renou_messages.csv",
-    "rows": 62531,
-    "bytes": 19486980,
+    "rows": 62665,
+    "bytes": 19530769,
     "description": "Row-per-message sparse Renou state/register index derived from subject-line evidence."
   },
   {
@@ -366,8 +366,8 @@
   {
     "file": "renou_register_epic_messages.csv",
     "relative_path": "data/processed/renou_register_epic_messages.csv",
-    "rows": 579,
-    "bytes": 253485,
+    "rows": 581,
+    "bytes": 254517,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
@@ -380,8 +380,8 @@
   {
     "file": "renou_register_epic_threads.csv",
     "relative_path": "data/processed/renou_register_epic_threads.csv",
-    "rows": 342,
-    "bytes": 125020,
+    "rows": 344,
+    "bytes": 125863,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
@@ -429,8 +429,8 @@
   {
     "file": "renou_register_jaina_messages.csv",
     "relative_path": "data/processed/renou_register_jaina_messages.csv",
-    "rows": 370,
-    "bytes": 166321,
+    "rows": 371,
+    "bytes": 166767,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
@@ -443,8 +443,8 @@
   {
     "file": "renou_register_jaina_threads.csv",
     "relative_path": "data/processed/renou_register_jaina_threads.csv",
-    "rows": 293,
-    "bytes": 101609,
+    "rows": 294,
+    "bytes": 101928,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
@@ -471,22 +471,22 @@
   {
     "file": "renou_register_katha_messages.csv",
     "relative_path": "data/processed/renou_register_katha_messages.csv",
-    "rows": 174,
-    "bytes": 75771,
+    "rows": 177,
+    "bytes": 77224,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_register_katha_summary.csv",
     "relative_path": "data/processed/renou_register_katha_summary.csv",
-    "rows": 49,
-    "bytes": 3958,
+    "rows": 52,
+    "bytes": 4179,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_register_katha_threads.csv",
     "relative_path": "data/processed/renou_register_katha_threads.csv",
-    "rows": 115,
-    "bytes": 35937,
+    "rows": 118,
+    "bytes": 37042,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
@@ -576,29 +576,29 @@
   {
     "file": "renou_register_smrti_messages.csv",
     "relative_path": "data/processed/renou_register_smrti_messages.csv",
-    "rows": 77,
-    "bytes": 33213,
+    "rows": 79,
+    "bytes": 34164,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_register_smrti_summary.csv",
     "relative_path": "data/processed/renou_register_smrti_summary.csv",
-    "rows": 23,
-    "bytes": 1980,
+    "rows": 24,
+    "bytes": 2062,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_register_smrti_threads.csv",
     "relative_path": "data/processed/renou_register_smrti_threads.csv",
-    "rows": 41,
-    "bytes": 12842,
+    "rows": 42,
+    "bytes": 13297,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_register_summary.csv",
     "relative_path": "data/processed/renou_register_summary.csv",
-    "rows": 949,
-    "bytes": 76210,
+    "rows": 954,
+    "bytes": 76604,
     "description": "Renou register-axis summary by year, topic, and list function."
   },
   {
@@ -667,22 +667,22 @@
   {
     "file": "renou_register_vyakarana_messages.csv",
     "relative_path": "data/processed/renou_register_vyakarana_messages.csv",
-    "rows": 649,
-    "bytes": 299885,
+    "rows": 650,
+    "bytes": 300420,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_register_vyakarana_summary.csv",
     "relative_path": "data/processed/renou_register_vyakarana_summary.csv",
-    "rows": 81,
-    "bytes": 7454,
+    "rows": 82,
+    "bytes": 7545,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_register_vyakarana_threads.csv",
     "relative_path": "data/processed/renou_register_vyakarana_threads.csv",
-    "rows": 324,
-    "bytes": 130003,
+    "rows": 325,
+    "bytes": 130426,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
@@ -709,8 +709,8 @@
   {
     "file": "renou_state_i_messages.csv",
     "relative_path": "data/processed/renou_state_i_messages.csv",
-    "rows": 1535,
-    "bytes": 637404,
+    "rows": 1538,
+    "bytes": 638631,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
@@ -723,57 +723,57 @@
   {
     "file": "renou_state_i_threads.csv",
     "relative_path": "data/processed/renou_state_i_threads.csv",
-    "rows": 877,
-    "bytes": 265009,
+    "rows": 878,
+    "bytes": 265388,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_state_ii_messages.csv",
     "relative_path": "data/processed/renou_state_ii_messages.csv",
-    "rows": 724,
-    "bytes": 331608,
+    "rows": 725,
+    "bytes": 332143,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_state_ii_summary.csv",
     "relative_path": "data/processed/renou_state_ii_summary.csv",
-    "rows": 91,
-    "bytes": 7366,
+    "rows": 92,
+    "bytes": 7446,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_state_ii_threads.csv",
     "relative_path": "data/processed/renou_state_ii_threads.csv",
-    "rows": 365,
-    "bytes": 142095,
+    "rows": 366,
+    "bytes": 142518,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_state_iii_messages.csv",
     "relative_path": "data/processed/renou_state_iii_messages.csv",
-    "rows": 1237,
-    "bytes": 530680,
+    "rows": 1240,
+    "bytes": 532139,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_state_iii_summary.csv",
     "relative_path": "data/processed/renou_state_iii_summary.csv",
-    "rows": 141,
-    "bytes": 12319,
+    "rows": 142,
+    "bytes": 12409,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_state_iii_threads.csv",
     "relative_path": "data/processed/renou_state_iii_threads.csv",
-    "rows": 645,
-    "bytes": 228459,
+    "rows": 647,
+    "bytes": 229374,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_state_iv_messages.csv",
     "relative_path": "data/processed/renou_state_iv_messages.csv",
-    "rows": 335,
-    "bytes": 146236,
+    "rows": 336,
+    "bytes": 146744,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
@@ -786,22 +786,22 @@
   {
     "file": "renou_state_iv_threads.csv",
     "relative_path": "data/processed/renou_state_iv_threads.csv",
-    "rows": 184,
-    "bytes": 64688,
+    "rows": 185,
+    "bytes": 65148,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_state_summary.csv",
     "relative_path": "data/processed/renou_state_summary.csv",
-    "rows": 591,
-    "bytes": 46301,
+    "rows": 593,
+    "bytes": 46471,
     "description": "Renou I-V state-axis summary by year, topic, and list function."
   },
   {
     "file": "renou_state_v_messages.csv",
     "relative_path": "data/processed/renou_state_v_messages.csv",
-    "rows": 758,
-    "bytes": 327882,
+    "rows": 759,
+    "bytes": 328328,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
@@ -814,15 +814,15 @@
   {
     "file": "renou_state_v_threads.csv",
     "relative_path": "data/processed/renou_state_v_threads.csv",
-    "rows": 536,
-    "bytes": 174444,
+    "rows": 537,
+    "bytes": 174763,
     "description": "Filtered Renou state/register CSV export used by the clickable dashboard tables."
   },
   {
     "file": "renou_thread_matches.csv",
     "relative_path": "data/processed/renou_thread_matches.csv",
-    "rows": 3335,
-    "bytes": 1063268,
+    "rows": 3342,
+    "bytes": 1065949,
     "description": "Thread-level rollup of sparse Renou state/register matches."
   },
   {
@@ -835,15 +835,15 @@
   {
     "file": "reply_edges.csv",
     "relative_path": "data/processed/reply_edges.csv",
-    "rows": 43029,
-    "bytes": 18880171,
+    "rows": 43120,
+    "bytes": 18922919,
     "description": "Directed reply edges resolved from In-Reply-To, References, or conservative thread inference."
   },
   {
     "file": "reply_network_edges.csv",
     "relative_path": "data/processed/reply_network_edges.csv",
-    "rows": 20922,
-    "bytes": 1101495,
+    "rows": 20978,
+    "bytes": 1104439,
     "description": "Aggregated directed reply edge weights by source, target, and confidence."
   },
   {
@@ -863,22 +863,22 @@
   {
     "file": "search_authors.json",
     "relative_path": "data/processed/search_authors.json",
-    "rows": 3161,
-    "bytes": 1724297,
+    "rows": 3169,
+    "bytes": 1728347,
     "description": "Static search index for conservative author summaries."
   },
   {
     "file": "search_messages_sample.json",
     "relative_path": "data/processed/search_messages_sample.json",
     "rows": 4068,
-    "bytes": 1533891,
+    "bytes": 1535255,
     "description": "Compact metadata-only message sample for static search."
   },
   {
     "file": "search_threads.json",
     "relative_path": "data/processed/search_threads.json",
     "rows": 250,
-    "bytes": 184930,
+    "bytes": 184809,
     "description": "Static search index for generated thread pages and case-study candidate status."
   },
   {
@@ -899,21 +899,21 @@
     "file": "thread_explorer_index.csv",
     "relative_path": "data/processed/thread_explorer_index.csv",
     "rows": 250,
-    "bytes": 70958,
+    "bytes": 70949,
     "description": "Index of generated static thread explorer pages for case-study candidates."
   },
   {
     "file": "thread_typology.csv",
     "relative_path": "data/processed/thread_typology.csv",
-    "rows": 24199,
-    "bytes": 2511908,
+    "rows": 24248,
+    "bytes": 2518462,
     "description": "Generated atlas output."
   },
   {
     "file": "threads.csv",
     "relative_path": "data/processed/threads.csv",
-    "rows": 24199,
-    "bytes": 3109011,
+    "rows": 24248,
+    "bytes": 3117201,
     "description": "Reconstructed thread-level metadata."
   },
   {
@@ -927,21 +927,21 @@
     "file": "topic_decade_share.csv",
     "relative_path": "data/processed/topic_decade_share.csv",
     "rows": 48,
-    "bytes": 1951,
+    "bytes": 1954,
     "description": "Generated atlas output."
   },
   {
     "file": "topic_year_counts.csv",
     "relative_path": "data/processed/topic_year_counts.csv",
-    "rows": 405,
-    "bytes": 12602,
+    "rows": 406,
+    "bytes": 12633,
     "description": "Topic message counts by year."
   },
   {
     "file": "yearly_counts.csv",
     "relative_path": "data/processed/yearly_counts.csv",
     "rows": 37,
-    "bytes": 377,
+    "bytes": 378,
     "description": "Message volume by year."
   }
 ]

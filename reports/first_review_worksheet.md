@@ -250,7 +250,7 @@ Reviewer fields:
 - Topic: General scholarly discussion
 - List function: general discussion
 - Messages/authors/replies: 45/14/44
-- Local thread page: `threads/031-013052-early-excommunications-from-inclusions-into-vedic.html`
+- Local thread page: `threads/032-013052-early-excommunications-from-inclusions-into-vedic.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/1998-July/013052.html
 - Generated evidence: long thread; multi-author; resolved replies
 
@@ -276,7 +276,7 @@ Reviewer fields:
 - Topic: General scholarly discussion
 - List function: identification/help request
 - Messages/authors/replies: 30/24/29
-- Local thread page: `threads/039-038062-question-for-european-indologists.html`
+- Local thread page: `threads/040-038062-question-for-european-indologists.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/2013-June/038062.html
 - Generated evidence: long thread; multi-author; resolved replies; request/help language
 
@@ -302,7 +302,7 @@ Reviewer fields:
 - Topic: General scholarly discussion
 - List function: identification/help request
 - Messages/authors/replies: 45/5/44
-- Local thread page: `threads/044-050859-query-on-verse-forms.html`
+- Local thread page: `threads/045-050859-query-on-verse-forms.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/2019-September/050859.html
 - Generated evidence: long thread; multi-author; resolved replies; request/help language
 
@@ -380,7 +380,7 @@ Reviewer fields:
 - Topic: General scholarly discussion
 - List function: general discussion
 - Messages/authors/replies: 27/14/26
-- Local thread page: `threads/070-006442-vedic-website.html`
+- Local thread page: `threads/071-006442-vedic-website.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/1996-December/006442.html
 - Generated evidence: long thread; multi-author; resolved replies; request/help language
 
@@ -406,7 +406,7 @@ Reviewer fields:
 - Topic: General scholarly discussion
 - List function: general discussion
 - Messages/authors/replies: 29/12/28
-- Local thread page: `threads/073-016462-insa-email-address.html`
+- Local thread page: `threads/078-016462-insa-email-address.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/1999-April/016462.html
 - Generated evidence: long thread; multi-author; resolved replies; debate language
 
@@ -432,7 +432,7 @@ Reviewer fields:
 - Topic: Manuscripts and epigraphy
 - List function: philological discussion
 - Messages/authors/replies: 28/14/27
-- Local thread page: `threads/082-057928-manuscript-collections-on-archive-org.html`
+- Local thread page: `threads/083-057928-manuscript-collections-on-archive-org.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/2023-July/057928.html
 - Generated evidence: long thread; multi-author; resolved replies; thanks/correction language
 
@@ -458,7 +458,7 @@ Reviewer fields:
 - Topic: General scholarly discussion
 - List function: general discussion
 - Messages/authors/replies: 35/10/33
-- Local thread page: `threads/066-014354-vicious-debate.html`
+- Local thread page: `threads/067-014354-vicious-debate.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/1998-December/014386.html
 - Generated evidence: long thread; multi-author; resolved replies; debate language
 
@@ -484,7 +484,7 @@ Reviewer fields:
 - Topic: General scholarly discussion
 - List function: philological discussion
 - Messages/authors/replies: 23/15/21
-- Local thread page: `threads/090-032536-samsara-meaning-life.html`
+- Local thread page: `threads/091-032536-samsara-meaning-life.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/2009-February/032539.html
 - Generated evidence: long thread; multi-author; resolved replies; request/help language
 
@@ -510,7 +510,7 @@ Reviewer fields:
 - Topic: General scholarly discussion
 - List function: general discussion
 - Messages/authors/replies: 26/14/25
-- Local thread page: `threads/110-015333-references-to-tulu-language-in-ancient-tamil-text.html`
+- Local thread page: `threads/111-015333-references-to-tulu-language-in-ancient-tamil-text.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/1999-January/015333.html
 - Generated evidence: long thread; multi-author; resolved replies
 
@@ -562,7 +562,7 @@ Reviewer fields:
 - Topic: General scholarly discussion
 - List function: general discussion
 - Messages/authors/replies: 21/13/19
-- Local thread page: `threads/097-005629-event-announcement-testing-workshop.html`
+- Local thread page: `threads/101-005629-event-announcement-testing-workshop.html`
 - Public archive URL: https://list.indology.info/pipermail/indology/1996-August/005632.html
 - Generated evidence: long thread; multi-author; resolved replies; request/help language
 

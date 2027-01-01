@@ -2,43 +2,43 @@ file,relative_path,rows,bytes,description
 first_review_notes.csv,data/curation/first_review_notes.csv,25,1228,Human-editable review intake for importing first-review notes.
 renou_subject_rules.csv,data/curation/renou_subject_rules.csv,25,8039,Human-editable Renou state/register subject matching rules.
 atlas_list_functions.csv,data/processed/atlas_list_functions.csv,44,1674,Readable categories for what work the mailing list performed by decade.
-atlas_people_summary.csv,data/processed/atlas_people_summary.csv,3161,385840,Conservative person-level participation summary using normalized author labels.
-atlas_reply_summary.csv,data/processed/atlas_reply_summary.csv,4,170,Directed reply reconstruction counts by confidence level.
-atlas_timeline.csv,data/processed/atlas_timeline.csv,37,2945,"Year-by-year atlas summary for volume, threads, authors, dominant topics, and list functions."
+atlas_people_summary.csv,data/processed/atlas_people_summary.csv,3169,386847,Conservative person-level participation summary using normalized author labels.
+atlas_reply_summary.csv,data/processed/atlas_reply_summary.csv,4,171,Directed reply reconstruction counts by confidence level.
+atlas_timeline.csv,data/processed/atlas_timeline.csv,37,2946,"Year-by-year atlas summary for volume, threads, authors, dominant topics, and list functions."
 atlas_topic_profiles.csv,data/processed/atlas_topic_profiles.csv,12,1033,"Topic profiles with time span, thread counts, author counts, and dominant list functions."
-author_aliases.csv,data/processed/author_aliases.csv,3294,591025,"Public author-normalization audit table, one row per raw author string."
-author_eras.csv,data/processed/author_eras.csv,4289,110305,Generated atlas output.
-author_participation_cohorts.csv,data/processed/author_participation_cohorts.csv,15,527,Generated atlas output.
-authors_needing_review.csv,data/processed/authors_needing_review.csv,890,188506,Ambiguous author strings retained without identity merging.
-case_review_queue.csv,data/processed/case_review_queue.csv,250,91649,English-only review queue for all generated case-study candidates.
+author_aliases.csv,data/processed/author_aliases.csv,3303,592645,"Public author-normalization audit table, one row per raw author string."
+author_eras.csv,data/processed/author_eras.csv,4301,110627,Generated atlas output.
+author_participation_cohorts.csv,data/processed/author_participation_cohorts.csv,15,528,Generated atlas output.
+authors_needing_review.csv,data/processed/authors_needing_review.csv,892,188917,Ambiguous author strings retained without identity merging.
+case_review_queue.csv,data/processed/case_review_queue.csv,250,91511,English-only review queue for all generated case-study candidates.
 case_review_queue_infrastructure.csv,data/processed/case_review_queue_infrastructure.csv,16,6844,Review packet for case-study candidates suggested as infrastructure history.
-case_review_queue_philological.csv,data/processed/case_review_queue_philological.csv,37,16359,Review packet for case-study candidates suggested as philological substance.
-case_review_queue_unassigned.csv,data/processed/case_review_queue_unassigned.csv,197,69162,Review packet for case-study candidates without an automatic track suggestion.
-case_score_components.csv,data/processed/case_score_components.csv,250,24673,Generated atlas output.
-case_study_candidates.csv,data/processed/case_study_candidates.csv,250,118210,Data-driven thread candidates for close reading and human curation.
+case_review_queue_philological.csv,data/processed/case_review_queue_philological.csv,35,15371,Review packet for case-study candidates suggested as philological substance.
+case_review_queue_unassigned.csv,data/processed/case_review_queue_unassigned.csv,199,70012,Review packet for case-study candidates without an automatic track suggestion.
+case_score_components.csv,data/processed/case_score_components.csv,250,24670,Generated atlas output.
+case_study_candidates.csv,data/processed/case_study_candidates.csv,250,118646,Data-driven thread candidates for close reading and human curation.
 count_mismatch_audit.csv,data/processed/count_mismatch_audit.csv,11,2323,Documentation of months where archive index and mbox counts differ.
-curated_case_studies.csv,data/processed/curated_case_studies.csv,250,35867,Review-ready curation table seeded from generated case-study candidates.
+curated_case_studies.csv,data/processed/curated_case_studies.csv,250,35743,Review-ready curation table seeded from generated case-study candidates.
 curated_case_summary.csv,data/processed/curated_case_summary.csv,14,707,"Aggregate counts by curation status, track, and case type."
 excluded_author_artifacts.csv,data/processed/excluded_author_artifacts.csv,2,401,Mail-client/list artifacts excluded from person-level analysis.
-first_review_shortlist.csv,data/processed/first_review_shortlist.csv,25,10473,Balanced first-pass shortlist for starting human case-study review.
-human_review_index.csv,data/processed/human_review_index.csv,1926,485559,"Unified reviewer-facing queue for author, case-study, count, noisy-subject, and reply-network checks."
+first_review_shortlist.csv,data/processed/first_review_shortlist.csv,25,10474,Balanced first-pass shortlist for starting human case-study review.
+human_review_index.csv,data/processed/human_review_index.csv,1928,485894,"Unified reviewer-facing queue for author, case-study, count, noisy-subject, and reply-network checks."
 human_review_summary.json,data/processed/human_review_summary.json,5,500,Machine-readable summary of the unified human review index.
 interpretive_guardrails.csv,data/processed/interpretive_guardrails.csv,7,2812,"Responsible-claims guardrails for interpreting reply, co-participation, volume, archive, and author-normalization outputs."
 list_function_decade_share.csv,data/processed/list_function_decade_share.csv,44,1674,Generated atlas output.
-messages.csv,data/processed/messages.csv,73255,39183097,"Analyzed message metadata with cleaned subjects, topic labels, thread length, and author display strings."
-messages_clean.csv,data/processed/messages_clean.csv,73255,46556352,Message metadata with conservative normalized author labels and author audit fields.
-messages_raw.csv,data/processed/messages_raw.csv,73255,31882169,Harvested message metadata aligned from Pipermail HTML indexes and monthly mbox headers.
-monthly_counts.csv,data/processed/monthly_counts.csv,431,4708,Message volume by archive month.
-months.csv,data/processed/months.csv,431,104235,Generated atlas output.
-named_coparticipation_network_summary.csv,data/processed/named_coparticipation_network_summary.csv,47354,6166795,Named co-participation network summary by topic.
-named_reply_network_summary.csv,data/processed/named_reply_network_summary.csv,24718,3870412,"Named direct-reply network summary by decade, topic, and confidence."
-network_edges.csv,data/processed/network_edges.csv,40909,3707708,Undirected co-participation edges: two authors appear in the same thread.
-noisy_subjects.csv,data/processed/noisy_subjects.csv,397,52668,Generated atlas output.
+messages.csv,data/processed/messages.csv,73527,39292260,"Analyzed message metadata with cleaned subjects, topic labels, thread length, and author display strings."
+messages_clean.csv,data/processed/messages_clean.csv,73527,46680826,Message metadata with conservative normalized author labels and author audit fields.
+messages_raw.csv,data/processed/messages_raw.csv,73527,31972892,Harvested message metadata aligned from Pipermail HTML indexes and monthly mbox headers.
+monthly_counts.csv,data/processed/monthly_counts.csv,432,4720,Message volume by archive month.
+months.csv,data/processed/months.csv,432,104488,Generated atlas output.
+named_coparticipation_network_summary.csv,data/processed/named_coparticipation_network_summary.csv,47734,6215816,Named co-participation network summary by topic.
+named_reply_network_summary.csv,data/processed/named_reply_network_summary.csv,24785,3880935,"Named direct-reply network summary by decade, topic, and confidence."
+network_edges.csv,data/processed/network_edges.csv,41275,3739216,Undirected co-participation edges: two authors appear in the same thread.
+noisy_subjects.csv,data/processed/noisy_subjects.csv,398,52848,Generated atlas output.
 parse_issues.csv,data/processed/parse_issues.csv,11,436,Generated atlas output.
 renou_coverage.csv,data/processed/renou_coverage.csv,2,284,Coverage counts for the sparse Renou subject-line layer.
 renou_export_index.csv,data/processed/renou_export_index.csv,75,6394,Index of filtered Renou state/register CSV downloads.
-renou_message_matches.csv,data/processed/renou_message_matches.csv,9209,4694451,Sparse message-level Renou state/register matches with matched terms and confidence.
-renou_messages.csv,data/processed/renou_messages.csv,62531,19486980,Row-per-message sparse Renou state/register index derived from subject-line evidence.
+renou_message_matches.csv,data/processed/renou_message_matches.csv,9227,4704124,Sparse message-level Renou state/register matches with matched terms and confidence.
+renou_messages.csv,data/processed/renou_messages.csv,62665,19530769,Row-per-message sparse Renou state/register index derived from subject-line evidence.
 renou_register_atharva_messages.csv,data/processed/renou_register_atharva_messages.csv,66,28635,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_atharva_summary.csv,data/processed/renou_register_atharva_summary.csv,22,1869,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_atharva_threads.csv,data/processed/renou_register_atharva_threads.csv,46,15268,Filtered Renou state/register CSV export used by the clickable dashboard tables.
@@ -51,24 +51,24 @@ renou_register_bhasya_threads.csv,data/processed/renou_register_bhasya_threads.c
 renou_register_brahmana_messages.csv,data/processed/renou_register_brahmana_messages.csv,98,44298,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_brahmana_summary.csv,data/processed/renou_register_brahmana_summary.csv,24,2119,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_brahmana_threads.csv,data/processed/renou_register_brahmana_threads.csv,49,19363,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_epic_messages.csv,data/processed/renou_register_epic_messages.csv,579,253485,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_epic_messages.csv,data/processed/renou_register_epic_messages.csv,581,254517,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_epic_summary.csv,data/processed/renou_register_epic_summary.csv,109,8223,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_epic_threads.csv,data/processed/renou_register_epic_threads.csv,342,125020,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_epic_threads.csv,data/processed/renou_register_epic_threads.csv,344,125863,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_epig_messages.csv,data/processed/renou_register_epig_messages.csv,356,152821,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_epig_summary.csv,data/processed/renou_register_epig_summary.csv,89,7456,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_epig_threads.csv,data/processed/renou_register_epig_threads.csv,209,65959,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_hors_inde_messages.csv,data/processed/renou_register_hors_inde_messages.csv,13,5950,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_hors_inde_summary.csv,data/processed/renou_register_hors_inde_summary.csv,5,564,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_hors_inde_threads.csv,data/processed/renou_register_hors_inde_threads.csv,12,3640,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_jaina_messages.csv,data/processed/renou_register_jaina_messages.csv,370,166321,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_jaina_messages.csv,data/processed/renou_register_jaina_messages.csv,371,166767,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_jaina_summary.csv,data/processed/renou_register_jaina_summary.csv,101,7712,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_jaina_threads.csv,data/processed/renou_register_jaina_threads.csv,293,101609,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_jaina_threads.csv,data/processed/renou_register_jaina_threads.csv,294,101928,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_karika_messages.csv,data/processed/renou_register_karika_messages.csv,17,7373,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_karika_summary.csv,data/processed/renou_register_karika_summary.csv,3,359,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_karika_threads.csv,data/processed/renou_register_karika_threads.csv,8,2514,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_katha_messages.csv,data/processed/renou_register_katha_messages.csv,174,75771,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_katha_summary.csv,data/processed/renou_register_katha_summary.csv,49,3958,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_katha_threads.csv,data/processed/renou_register_katha_threads.csv,115,35937,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_katha_messages.csv,data/processed/renou_register_katha_messages.csv,177,77224,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_katha_summary.csv,data/processed/renou_register_katha_summary.csv,52,4179,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_katha_threads.csv,data/processed/renou_register_katha_threads.csv,118,37042,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_kavya_messages.csv,data/processed/renou_register_kavya_messages.csv,527,226725,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_kavya_summary.csv,data/processed/renou_register_kavya_summary.csv,103,8525,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_kavya_threads.csv,data/processed/renou_register_kavya_threads.csv,257,86449,Filtered Renou state/register CSV export used by the clickable dashboard tables.
@@ -81,10 +81,10 @@ renou_register_purana_threads.csv,data/processed/renou_register_purana_threads.c
 renou_register_rgveda_messages.csv,data/processed/renou_register_rgveda_messages.csv,524,223371,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_rgveda_summary.csv,data/processed/renou_register_rgveda_summary.csv,62,4997,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_rgveda_threads.csv,data/processed/renou_register_rgveda_threads.csv,284,91492,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_smrti_messages.csv,data/processed/renou_register_smrti_messages.csv,77,33213,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_smrti_summary.csv,data/processed/renou_register_smrti_summary.csv,23,1980,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_smrti_threads.csv,data/processed/renou_register_smrti_threads.csv,41,12842,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_summary.csv,data/processed/renou_register_summary.csv,949,76210,"Renou register-axis summary by year, topic, and list function."
+renou_register_smrti_messages.csv,data/processed/renou_register_smrti_messages.csv,79,34164,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_smrti_summary.csv,data/processed/renou_register_smrti_summary.csv,24,2062,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_smrti_threads.csv,data/processed/renou_register_smrti_threads.csv,42,13297,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_summary.csv,data/processed/renou_register_summary.csv,954,76604,"Renou register-axis summary by year, topic, and list function."
 renou_register_sutra_messages.csv,data/processed/renou_register_sutra_messages.csv,111,48228,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_sutra_summary.csv,data/processed/renou_register_sutra_summary.csv,26,2106,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_sutra_threads.csv,data/processed/renou_register_sutra_threads.csv,69,22804,Filtered Renou state/register CSV export used by the clickable dashboard tables.
@@ -94,43 +94,43 @@ renou_register_tantra_threads.csv,data/processed/renou_register_tantra_threads.c
 renou_register_upanisad_messages.csv,data/processed/renou_register_upanisad_messages.csv,145,64781,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_upanisad_summary.csv,data/processed/renou_register_upanisad_summary.csv,29,2442,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_upanisad_threads.csv,data/processed/renou_register_upanisad_threads.csv,80,31470,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_vyakarana_messages.csv,data/processed/renou_register_vyakarana_messages.csv,649,299885,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_vyakarana_summary.csv,data/processed/renou_register_vyakarana_summary.csv,81,7454,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_register_vyakarana_threads.csv,data/processed/renou_register_vyakarana_threads.csv,324,130003,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_vyakarana_messages.csv,data/processed/renou_register_vyakarana_messages.csv,650,300420,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_vyakarana_summary.csv,data/processed/renou_register_vyakarana_summary.csv,82,7545,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_register_vyakarana_threads.csv,data/processed/renou_register_vyakarana_threads.csv,325,130426,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_yajus_messages.csv,data/processed/renou_register_yajus_messages.csv,24,10633,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_yajus_summary.csv,data/processed/renou_register_yajus_summary.csv,9,773,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_register_yajus_threads.csv,data/processed/renou_register_yajus_threads.csv,13,5105,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_i_messages.csv,data/processed/renou_state_i_messages.csv,1535,637404,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_i_messages.csv,data/processed/renou_state_i_messages.csv,1538,638631,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_state_i_summary.csv,data/processed/renou_state_i_summary.csv,148,10211,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_i_threads.csv,data/processed/renou_state_i_threads.csv,877,265009,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_ii_messages.csv,data/processed/renou_state_ii_messages.csv,724,331608,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_ii_summary.csv,data/processed/renou_state_ii_summary.csv,91,7366,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_ii_threads.csv,data/processed/renou_state_ii_threads.csv,365,142095,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_iii_messages.csv,data/processed/renou_state_iii_messages.csv,1237,530680,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_iii_summary.csv,data/processed/renou_state_iii_summary.csv,141,12319,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_iii_threads.csv,data/processed/renou_state_iii_threads.csv,645,228459,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_iv_messages.csv,data/processed/renou_state_iv_messages.csv,335,146236,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_i_threads.csv,data/processed/renou_state_i_threads.csv,878,265388,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_ii_messages.csv,data/processed/renou_state_ii_messages.csv,725,332143,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_ii_summary.csv,data/processed/renou_state_ii_summary.csv,92,7446,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_ii_threads.csv,data/processed/renou_state_ii_threads.csv,366,142518,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_iii_messages.csv,data/processed/renou_state_iii_messages.csv,1240,532139,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_iii_summary.csv,data/processed/renou_state_iii_summary.csv,142,12409,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_iii_threads.csv,data/processed/renou_state_iii_threads.csv,647,229374,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_iv_messages.csv,data/processed/renou_state_iv_messages.csv,336,146744,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_state_iv_summary.csv,data/processed/renou_state_iv_summary.csv,70,5414,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_iv_threads.csv,data/processed/renou_state_iv_threads.csv,184,64688,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_summary.csv,data/processed/renou_state_summary.csv,591,46301,"Renou I-V state-axis summary by year, topic, and list function."
-renou_state_v_messages.csv,data/processed/renou_state_v_messages.csv,758,327882,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_iv_threads.csv,data/processed/renou_state_iv_threads.csv,185,65148,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_state_summary.csv,data/processed/renou_state_summary.csv,593,46471,"Renou I-V state-axis summary by year, topic, and list function."
+renou_state_v_messages.csv,data/processed/renou_state_v_messages.csv,759,328328,Filtered Renou state/register CSV export used by the clickable dashboard tables.
 renou_state_v_summary.csv,data/processed/renou_state_v_summary.csv,141,11419,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_state_v_threads.csv,data/processed/renou_state_v_threads.csv,536,174444,Filtered Renou state/register CSV export used by the clickable dashboard tables.
-renou_thread_matches.csv,data/processed/renou_thread_matches.csv,3335,1063268,Thread-level rollup of sparse Renou state/register matches.
+renou_state_v_threads.csv,data/processed/renou_state_v_threads.csv,537,174763,Filtered Renou state/register CSV export used by the clickable dashboard tables.
+renou_thread_matches.csv,data/processed/renou_thread_matches.csv,3342,1065949,Thread-level rollup of sparse Renou state/register matches.
 reply_confidence_year_counts.csv,data/processed/reply_confidence_year_counts.csv,94,3175,Generated atlas output.
-reply_edges.csv,data/processed/reply_edges.csv,43029,18880171,"Directed reply edges resolved from In-Reply-To, References, or conservative thread inference."
-reply_network_edges.csv,data/processed/reply_network_edges.csv,20922,1101495,"Aggregated directed reply edge weights by source, target, and confidence."
+reply_edges.csv,data/processed/reply_edges.csv,43120,18922919,"Directed reply edges resolved from In-Reply-To, References, or conservative thread inference."
+reply_network_edges.csv,data/processed/reply_network_edges.csv,20978,1104439,"Aggregated directed reply edge weights by source, target, and confidence."
 review_import_audit.csv,data/processed/review_import_audit.csv,25,2618,Audit trail for importing human review notes into curated case metadata.
 review_queue_summary.csv,data/processed/review_queue_summary.csv,6,533,Generated atlas output.
-search_authors.json,data/processed/search_authors.json,3161,1724297,Static search index for conservative author summaries.
-search_messages_sample.json,data/processed/search_messages_sample.json,4068,1533891,Compact metadata-only message sample for static search.
-search_threads.json,data/processed/search_threads.json,250,184930,Static search index for generated thread pages and case-study candidate status.
+search_authors.json,data/processed/search_authors.json,3169,1728347,Static search index for conservative author summaries.
+search_messages_sample.json,data/processed/search_messages_sample.json,4068,1535255,Compact metadata-only message sample for static search.
+search_threads.json,data/processed/search_threads.json,250,184809,Static search index for generated thread pages and case-study candidate status.
 search_topics.json,data/processed/search_topics.json,12,3177,Static search index for topic profiles.
 skipped_mbox_rows.csv,data/processed/skipped_mbox_rows.csv,15,2293,Extra mbox rows skipped during subject-based archive alignment.
-thread_explorer_index.csv,data/processed/thread_explorer_index.csv,250,70958,Index of generated static thread explorer pages for case-study candidates.
-thread_typology.csv,data/processed/thread_typology.csv,24199,2511908,Generated atlas output.
-threads.csv,data/processed/threads.csv,24199,3109011,Reconstructed thread-level metadata.
+thread_explorer_index.csv,data/processed/thread_explorer_index.csv,250,70949,Index of generated static thread explorer pages for case-study candidates.
+thread_typology.csv,data/processed/thread_typology.csv,24248,2518462,Generated atlas output.
+threads.csv,data/processed/threads.csv,24248,3117201,Reconstructed thread-level metadata.
 topic_decade_counts.csv,data/processed/topic_decade_counts.csv,48,1609,Topic message counts by decade.
-topic_decade_share.csv,data/processed/topic_decade_share.csv,48,1951,Generated atlas output.
-topic_year_counts.csv,data/processed/topic_year_counts.csv,405,12602,Topic message counts by year.
-yearly_counts.csv,data/processed/yearly_counts.csv,37,377,Message volume by year.
+topic_decade_share.csv,data/processed/topic_decade_share.csv,48,1954,Generated atlas output.
+topic_year_counts.csv,data/processed/topic_year_counts.csv,406,12633,Topic message counts by year.
+yearly_counts.csv,data/processed/yearly_counts.csv,37,378,Message volume by year.
